@@ -8,7 +8,17 @@ const IS_WIN = process.platform === "win32";
 // Jarayon tayyorlanishi uchun chegara (standart 20 soniya). Sekin serverda (masalan bepul reja) oshiriladi.
 const BOOT_MS = Number(process.env.JUDGE_BOOT_MS || 20000);
 // DENO_BIN — deno dasturining o'ziga yo'l. Berilmasa npm paketidagisi olinadi.
-const DENO = process.env.DENO_BIN || path.join(HERE, "node_modules/@deno", IS_WIN ? "win32-x64/deno.exe" : "linux-x64/deno");
+// npm paketi platformaga mos ikkilik faylni alohida paketda beradi (Linux'da `linux-x64-glibc`).
+function findDeno() {
+  if (process.env.DENO_BIN) return process.env.DENO_BIN;
+  const dirs = IS_WIN ? ["win32-x64", "win32-arm64"] : process.platform === "darwin" ? ["darwin-arm64", "darwin-x64"] : ["linux-x64-glibc", "linux-arm64-glibc", "linux-x64", "linux-arm64"];
+  for (const d of dirs) {
+    const f = path.join(HERE, "node_modules/@deno", d, IS_WIN ? "deno.exe" : "deno");
+    if (fs.existsSync(f)) return f;
+  }
+  return "deno"; // PATH'dan
+}
+const DENO = findDeno();
 const PYODIDE = fs.existsSync(path.join(HERE, "node_modules/pyodide")) ? fs.realpathSync(path.join(HERE, "node_modules/pyodide")) : path.join(HERE, "node_modules/pyodide");
 
 export function runJob({ language, code, fn, args, timeLimitMs = 2000, memoryLimitMb = 400 }) {
@@ -31,7 +41,7 @@ export function runJob({ language, code, fn, args, timeLimitMs = 2000, memoryLim
         if (mb > memoryLimitMb) stop("memory_limit");
       } catch {}
     }, 50);
-    child.on("error", () => {});
+    child.on("error", (e) => { err += `spawn: ${e.message}`; console.error("judge spawn xatosi:", e.message, "DENO=", DENO); });
     child.stderr.on("data", (d) => { if (err.length < 2000) err += d; });
     child.stdout.on("data", (d) => {
       size += d.length; if (size > 1_000_000) return stop("output_limit");
