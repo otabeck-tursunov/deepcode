@@ -32,12 +32,14 @@ export async function judgeSubmission(sub, judge = callJudge) {
   let judged;
   try {
     judged = await judge({ language: sub.language, code: sub.code, fn: problem.fn[sub.language], args: tests.map((t) => t.args), timeLimitMs: problem.timeLimitMs });
-  } catch {
+  } catch (e) {
+    console.warn(`judge so'rovi muvaffaqiyatsiz (yechim ${sub.id}): ${e.message}`);
     await query("update submissions set judge_tries = judge_tries + 1 where id = $1", [sub.id]);
     return { retry: true };
   }
   const out = evaluate(judged, tests);
   if (!out) { // judge tayyorlanmasdan yiqildi: navbatda qoladi
+    console.warn(`judge natijasi noaniq (yechim ${sub.id}): status=${judged.status} ${judged.err || ""}`);
     await query("update submissions set judge_tries = judge_tries + 1 where id = $1", [sub.id]);
     return { retry: true };
   }
