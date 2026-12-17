@@ -5,6 +5,8 @@ import os from "node:os";
 
 const HERE = import.meta.dirname;
 const IS_WIN = process.platform === "win32";
+// Jarayon tayyorlanishi uchun chegara (standart 20 soniya). Sekin serverda (masalan bepul reja) oshiriladi.
+const BOOT_MS = Number(process.env.JUDGE_BOOT_MS || 20000);
 // DENO_BIN — deno dasturining o'ziga yo'l. Berilmasa npm paketidagisi olinadi.
 const DENO = process.env.DENO_BIN || path.join(HERE, "node_modules/@deno", IS_WIN ? "win32-x64/deno.exe" : "linux-x64/deno");
 const PYODIDE = fs.existsSync(path.join(HERE, "node_modules/pyodide")) ? fs.realpathSync(path.join(HERE, "node_modules/pyodide")) : path.join(HERE, "node_modules/pyodide");
@@ -20,7 +22,7 @@ export function runJob({ language, code, fn, args, timeLimitMs = 2000, memoryLim
     const results = []; let buf = ""; let size = 0; let timer; let status = "crashed"; let err = ""; let started = false;
     const stop = (s) => { status = s; child.kill("SIGKILL"); };
     const arm = (ms, s) => { clearTimeout(timer); timer = setTimeout(() => stop(s), ms); };
-    arm(20000, "crashed");
+    arm(BOOT_MS, "crashed");
     // Xotira nazorati faqat Linux'da (/proc). Windows'da o'chiq, vaqt chegarasi ishlaydi.
     const watch = setInterval(() => {
       try {

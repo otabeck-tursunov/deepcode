@@ -35,7 +35,7 @@ export async function judgeSubmission(sub, judge = callJudge) {
   } catch (e) {
     console.warn(`judge so'rovi muvaffaqiyatsiz (yechim ${sub.id}): ${e.message}`);
     await query("update submissions set judge_tries = judge_tries + 1 where id = $1", [sub.id]);
-    return { retry: true };
+    return { retry: true, unreachable: true };
   }
   const out = evaluate(judged, tests);
   if (!out) { // judge tayyorlanmasdan yiqildi: navbatda qoladi
@@ -57,11 +57,13 @@ export async function drainQueue() {
   if (busy || !judgeEnabled()) return;
   busy = true;
   try {
+    let last = 0;   // bir o'tishda har yechim bir marta: qotgan yechim keyingilarini to'smasin
     for (;;) {
-      const { rows } = await query("select * from submissions where status = 'pending' and judge_tries < $1 order by id limit 1", [MAX_TRIES]);
+      const { rows } = await query("select * from submissions where status = 'pending' and judge_tries < $1 and id > $2 order by id limit 1", [MAX_TRIES, last]);
       if (!rows[0]) break;
+      last = rows[0].id;
       const r = await judgeSubmission(rows[0]);
-      if (r.retry) break; // judge ishlamayapti: keyinroq
+      if (r.unreachable) break; // judge ishlamayapti: keyinroq
       if (r.skipped) await query("update submissions set judge_tries = $2 where id = $1", [rows[0].id, MAX_TRIES]);
     }
   } catch (e) { console.error("judge navbati:", e.message); }
