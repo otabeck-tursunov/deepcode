@@ -1,0 +1,221 @@
+[
+  {
+    "id": "py-sikl-001",
+    "type": "term",
+    "language": "python",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "`range(1, 5)` qaysi sonlarni beradi?",
+    "back": "1, 2, 3, 4. Oxirgi son kirmaydi."
+  },
+  {
+    "id": "py-sikl-002",
+    "type": "term",
+    "language": "python",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Cheksiz sikl nima?",
+    "back": "Sharti hech qachon yolg'on bo'lmaydigan sikl. Odatda `while` ichida o'zgaruvchi o'zgartirilmasa shunday bo'ladi.",
+    "code": "i = 0\nwhile i < 3:\n    i += 1  # shu qator bo'lmasa, cheksiz"
+  },
+  {
+    "id": "py-sikl-003",
+    "type": "output",
+    "language": "python",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "s = 0\nfor i in range(1, 5):\n    s += i\nprint(s)",
+    "back": "10",
+    "explanation": "1 + 2 + 3 + 4 = 10. 5 hisobga kirmaydi."
+  },
+  {
+    "id": "py-sikl-004",
+    "type": "output",
+    "language": "python",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "n = 10\nk = 0\nwhile n > 1:\n    n = n // 2\n    k += 1\nprint(k)",
+    "back": "3",
+    "explanation": "10 → 5 → 2 → 1: uch marta ikkiga bo'lindi."
+  },
+  {
+    "id": "py-sikl-005",
+    "type": "blank",
+    "language": "python",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "for i in ___(3):\n    print(i)",
+    "back": "for i in range(3):\n    print(i)",
+    "explanation": "`range(3)` — 0, 1, 2."
+  },
+  {
+    "id": "py-sikl-006",
+    "type": "blank",
+    "language": "python",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "i = 0\nwhile i < 3:\n    print(i)\n    ___",
+    "back": "i = 0\nwhile i < 3:\n    print(i)\n    i += 1",
+    "explanation": "`i` o'zgarmasa, sikl cheksiz bo'lib qoladi."
+  },
+  {
+    "id": "js-sikl-001",
+    "type": "term",
+    "language": "javascript",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "`i++` nima qiladi?",
+    "back": "`i` qiymatini bittaga oshiradi. `i += 1` bilan bir xil."
+  },
+  {
+    "id": "js-sikl-002",
+    "type": "term",
+    "language": "javascript",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "`break` nima qiladi?",
+    "back": "Siklni darhol to'xtatadi. Qidirishda kerakli narsa topilgach ishlatiladi."
+  },
+  {
+    "id": "js-sikl-003",
+    "type": "output",
+    "language": "javascript",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "let s = 0;\nfor (let i = 1; i < 5; i++) {\n  s += i;\n}\nconsole.log(s);",
+    "back": "10",
+    "explanation": "1 + 2 + 3 + 4 = 10. 5 hisobga kirmaydi, chunki `i < 5`."
+  },
+  {
+    "id": "js-sikl-004",
+    "type": "output",
+    "language": "javascript",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "let n = 10;\nlet k = 0;\nwhile (n > 1) {\n  n = Math.floor(n / 2);\n  k++;\n}\nconsole.log(k);",
+    "back": "3",
+    "explanation": "10 → 5 → 2 → 1: uch marta ikkiga bo'lindi."
+  },
+  {
+    "id": "js-sikl-005",
+    "type": "blank",
+    "language": "javascript",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "for (let i = 0; i < 3; ___) {\n  console.log(i);\n}",
+    "back": "for (let i = 0; i < 3; i++) {\n  console.log(i);\n}",
+    "explanation": "Har aylanishdan keyin `i` oshishi kerak."
+  },
+  {
+    "id": "js-sikl-006",
+    "type": "blank",
+    "language": "javascript",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "let i = 0;\nwhile (i < 3) {\n  console.log(i);\n  ___\n}",
+    "back": "let i = 0;\nwhile (i < 3) {\n  console.log(i);\n  i++;\n}",
+    "explanation": "`i` o'zgarmasa, sikl cheksiz bo'lib qoladi."
+  },
+  {
+    "id": "cmp-sikl-001",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "s = 0\nfor i in range(1, 6):\n    s += i\nprint(s)",
+    "back": "let s = 0;\nfor (let i = 1; i <= 5; i++) {\n  s += i;\n}\nconsole.log(s);",
+    "explanation": "`range(1, 6)` ↔ `i = 1; i <= 5`. Chegarani adashtirmang."
+  },
+  {
+    "id": "cmp-sikl-002",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "n = 10\nwhile n > 1:\n    n = n // 2\nprint(n)",
+    "back": "let n = 10;\nwhile (n > 1) {\n  n = Math.floor(n / 2);\n}\nconsole.log(n);",
+    "explanation": "`while` ikkala tilda ham bir xil ishlaydi. Butun bo'linma: `//` ↔ `Math.floor(... / ...)`."
+  },
+  {
+    "id": "cmp-sikl-003",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "for (let i = 2; i < 20; i++) {\n  if (i * i > 50) {\n    console.log(i);\n    break;\n  }\n}",
+    "back": "for i in range(2, 20):\n    if i * i > 50:\n        print(i)\n        break",
+    "explanation": "`break` ikkala tilda bir xil."
+  },
+  {
+    "id": "cmp-sikl-004",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "f = 1\nfor i in range(2, 6):\n    f *= i\nprint(f)",
+    "back": "let f = 1;\nfor (let i = 2; i <= 5; i++) {\n  f *= i;\n}\nconsole.log(f);",
+    "explanation": "Faktorial: to'plovchi 1 dan boshlanadi."
+  },
+  {
+    "id": "cmp-sikl-005",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "sikl",
+    "tags": [
+      "sikl"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "let k = 0;\nfor (let i = 0; i < 10; i++) {\n  if (i % 3 === 0) k++;\n}\nconsole.log(k);",
+    "back": "k = 0\nfor i in range(10):\n    if i % 3 == 0:\n        k += 1\nprint(k)",
+    "explanation": "Pythonda `k++` yo'q: `k += 1` yoziladi."
+  }
+]

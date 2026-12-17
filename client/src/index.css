@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- Ranglar tizimi: ma'noli nomlar, yorug' va qorong'i rejim ---------- */
+:root {
+  --canvas: #f5f6f8; --surface: #ffffff; --sunken: #eef0f4;
+  --line: #e2e6ec; --line-strong: #cdd4de;
+  --ink: #0f172a; --muted: #566274;
+  --brand: #047857; --brand-hover: #065f46; --brand-soft: #e7f7ef; --brand-text: #047857;
+  --ok-text: #047857; --ok-soft: #e7f7ef;
+  --warn-text: #a8480a; --warn-soft: #fff4e0;
+  --bad-text: #be123c; --bad-soft: #ffeef1;
+  --info-text: #0b6aa5; --info-soft: #e8f4fd;
+  --editor-bg: #fbfcfd;
+  --cal-0: #E9EEF2; --cal-1: #B7E4C7; --cal-2: #74C69D; --cal-3: #2D9C6B; --cal-4: #14663F;
+  --syn-kw: #7c3aed; --syn-str: #0f766e; --syn-num: #c2410c; --syn-com: #6b7a90; --syn-fn: #1d4ed8; --syn-type: #b45309;
+  --shadow: 0 1px 2px rgb(15 23 42 / .05), 0 1px 3px rgb(15 23 42 / .06);
+  --shadow-lg: 0 10px 30px -8px rgb(15 23 42 / .18);
+  color-scheme: light;
+}
+.dark {
+  --canvas: #0a0f16; --surface: #111823; --sunken: #0d141d;
+  --line: #222d3d; --line-strong: #324057;
+  --ink: #e7ecf3; --muted: #9aa7ba;
+  --brand: #059669; --brand-hover: #10b981; --brand-soft: #0e2a22; --brand-text: #4ade9c;
+  --ok-text: #6ee7b7; --ok-soft: #0e2a22;
+  --warn-text: #fcc66b; --warn-soft: #2c2008;
+  --bad-text: #fda4af; --bad-soft: #31121b;
+  --info-text: #7dc8f5; --info-soft: #0c2434;
+  --editor-bg: #0d141d;
+  --cal-0: #1C232B; --cal-1: #12412C; --cal-2: #1C6B47; --cal-3: #2FA56F; --cal-4: #63DBA0;
+  --syn-kw: #c4b5fd; --syn-str: #5eead4; --syn-num: #fdba74; --syn-com: #7d8ba1; --syn-fn: #93c5fd; --syn-type: #fcd34d;
+  --shadow: 0 1px 2px rgb(0 0 0 / .3);
+  --shadow-lg: 0 14px 34px -8px rgb(0 0 0 / .55);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono Variable", ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --color-canvas: var(--canvas); --color-surface: var(--surface); --color-sunken: var(--sunken);
+  --color-line: var(--line); --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink); --color-muted: var(--muted);
+  --color-brand: var(--brand); --color-brand-hover: var(--brand-hover); --color-brand-soft: var(--brand-soft); --color-brand-text: var(--brand-text);
+  --color-ok-text: var(--ok-text); --color-ok-soft: var(--ok-soft);
+  --color-warn-text: var(--warn-text); --color-warn-soft: var(--warn-soft);
+  --color-bad-text: var(--bad-text); --color-bad-soft: var(--bad-soft);
+  --color-info-text: var(--info-text); --color-info-soft: var(--info-soft);
+  --shadow-card: var(--shadow); --shadow-pop: var(--shadow-lg);
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scroll-padding-top: 5rem; }
+  body {
+    background: var(--canvas); color: var(--ink);
+    font-family: var(--font-sans); font-size: 15px; line-height: 1.6;
+    font-feature-settings: "cv11", "ss03"; /* Inter: ochiq 'a', yumaloq belgilar */
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3 { letter-spacing: -0.015em; line-height: 1.25; font-weight: 650; }
+  h1 { font-size: 1.625rem; } h2 { font-size: 1.125rem; } h3 { font-size: 1rem; }
+  code, pre, kbd { font-family: var(--font-mono); font-variant-ligatures: none; font-size: .875em; }
+  a { text-underline-offset: 3px; }
+  :focus-visible { outline: 2px solid var(--brand-text); outline-offset: 2px; border-radius: 6px; }
+  ::selection { background: color-mix(in srgb, var(--brand) 28%, transparent); }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  table { border-collapse: collapse; }
+}
+
+@layer components {
+  .btn { @apply inline-flex min-h-10 items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium whitespace-nowrap transition-colors select-none disabled:opacity-50; }
+  .btn-primary { @apply bg-brand text-white shadow-card hover:bg-brand-hover; }
+  .btn-ghost { @apply border border-line-strong bg-surface text-ink hover:bg-sunken; }
+  .btn-quiet { @apply text-muted hover:bg-sunken hover:text-ink; }
+  .btn-danger { @apply border border-line-strong bg-surface text-bad-text hover:bg-bad-soft; }
+  .btn-sm { @apply min-h-8 px-3 py-1 text-[13px]; }
+  .input { @apply min-h-11 w-full rounded-lg border border-line-strong bg-surface px-3 py-2 text-ink placeholder:text-muted/70 transition-colors hover:border-muted focus:border-brand-text focus:outline-none; }
+  .input:focus { box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 22%, transparent); }
+  .card { @apply rounded-xl border border-line bg-surface p-5 shadow-card; }
+  .label { @apply flex flex-col gap-1.5 text-sm font-medium; }
+  .help { @apply text-[13px] font-normal text-muted; }
+  .badge { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+  .chip { @apply inline-flex min-h-8 items-center gap-1.5 rounded-full border border-line-strong bg-surface px-3 text-[13px] font-medium text-ink transition-colors hover:bg-sunken; }
+  .chip[aria-pressed="true"] { @apply border-brand bg-brand text-white hover:bg-brand-hover; }
+  .seg { @apply inline-flex rounded-lg border border-line-strong bg-sunken p-0.5; }
+  .seg > button { @apply min-h-8 rounded-md px-3 text-[13px] font-medium text-muted transition-colors hover:text-ink; }
+  .seg > button[aria-pressed="true"], .seg > button[aria-selected="true"] { @apply bg-surface text-ink shadow-card; }
+  .prose-uz { @apply text-[15px] leading-7; }
+  .prose-uz p { @apply my-2; }
+  .prose-uz code { @apply rounded bg-sunken px-1 py-px text-[.86em]; }
+  .pre { @apply overflow-x-auto rounded-lg border border-line bg-sunken p-3 text-[13px] leading-6; }
+  .eyebrow { @apply text-xs font-semibold tracking-wider text-muted uppercase; }
+}
+
+/* ---------- CodeMirror ---------- */
+.cm-editor { height: 100%; font-size: 14.5px; border-radius: 10px; }
+.cm-editor.cm-focused { outline: none; box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 25%, transparent); }
+.cm-scroller { font-family: var(--font-mono) !important; line-height: 1.65 !important; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

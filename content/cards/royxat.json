@@ -1,0 +1,221 @@
+[
+  {
+    "id": "py-royxat-001",
+    "type": "term",
+    "language": "python",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Ro'yxatning birinchi elementi qaysi indeksda?",
+    "back": "0-indeksda. Oxirgisi `r[-1]` yoki `r[len(r) - 1]`."
+  },
+  {
+    "id": "py-royxat-002",
+    "type": "term",
+    "language": "python",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "`b = a` ro'yxatdan nusxa oladimi?",
+    "back": "Yo'q. Ikkala nom bitta ro'yxatga ishora qiladi: `b` ni o'zgartirsangiz, `a` ham o'zgaradi. Nusxa uchun `a.copy()`."
+  },
+  {
+    "id": "py-royxat-003",
+    "type": "output",
+    "language": "python",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)",
+    "back": "[1, 2, 3]",
+    "explanation": "`b` yangi ro'yxat emas, `a` bilan bitta ro'yxatga ishora qiladi."
+  },
+  {
+    "id": "py-royxat-004",
+    "type": "output",
+    "language": "python",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "r = [5, 2, 9]\nr[1] = 7\nprint(len(r), r[1])",
+    "back": "3 7",
+    "explanation": "Ro'yxat elementini indeks bilan o'zgartirish mumkin. Uzunlik o'zgarmaydi."
+  },
+  {
+    "id": "py-royxat-005",
+    "type": "blank",
+    "language": "python",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "sonlar = [1, 2]\nsonlar.___(3)\nprint(sonlar)",
+    "back": "sonlar = [1, 2]\nsonlar.append(3)\nprint(sonlar)",
+    "explanation": "`append` elementni oxiriga qo'shadi."
+  },
+  {
+    "id": "py-royxat-006",
+    "type": "blank",
+    "language": "python",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "r = [4, 5, 6]\nprint(r[___])",
+    "back": "r = [4, 5, 6]\nprint(r[-1])",
+    "explanation": "`-1` — oxirgi element."
+  },
+  {
+    "id": "js-royxat-001",
+    "type": "term",
+    "language": "javascript",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Massivga element qo'shish usuli qaysi?",
+    "back": "`push`. U elementni massiv oxiriga qo'shadi.",
+    "code": "const r = [1, 2];\nr.push(3);"
+  },
+  {
+    "id": "js-royxat-002",
+    "type": "term",
+    "language": "javascript",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Massivning oxirgi elementi qanday olinadi?",
+    "back": "`r[r.length - 1]`. Manfiy indeks ishlamaydi."
+  },
+  {
+    "id": "js-royxat-003",
+    "type": "output",
+    "language": "javascript",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const a = [1, 2];\nconst b = a;\nb.push(3);\nconsole.log(a.length);",
+    "back": "3",
+    "explanation": "`b` yangi massiv emas, `a` bilan bitta massivga ishora qiladi."
+  },
+  {
+    "id": "js-royxat-004",
+    "type": "output",
+    "language": "javascript",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const r = [5, 2, 9];\nr[1] = 7;\nconsole.log(r.length, r[1]);",
+    "back": "3 7",
+    "explanation": "Massiv elementini indeks bilan o'zgartirish mumkin (`const` bo'lsa ham)."
+  },
+  {
+    "id": "js-royxat-005",
+    "type": "blank",
+    "language": "javascript",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const sonlar = [1, 2];\nsonlar.___(3);\nconsole.log(sonlar.length);",
+    "back": "const sonlar = [1, 2];\nsonlar.push(3);\nconsole.log(sonlar.length);",
+    "explanation": "`push` elementni oxiriga qo'shadi."
+  },
+  {
+    "id": "js-royxat-006",
+    "type": "blank",
+    "language": "javascript",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const r = [4, 5, 6];\nconsole.log(r[r.length - ___]);",
+    "back": "const r = [4, 5, 6];\nconsole.log(r[r.length - 1]);",
+    "explanation": "Oxirgi indeks — `length - 1`."
+  },
+  {
+    "id": "cmp-royxat-001",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "r = [1, 2]\nr.append(3)\nprint(len(r))",
+    "back": "const r = [1, 2];\nr.push(3);\nconsole.log(r.length);",
+    "explanation": "`append` ↔ `push`, `len(r)` ↔ `r.length`."
+  },
+  {
+    "id": "cmp-royxat-002",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "s = 0\nfor x in [3, 4, 5]:\n    s += x\nprint(s)",
+    "back": "let s = 0;\nfor (const x of [3, 4, 5]) {\n  s += x;\n}\nconsole.log(s);",
+    "explanation": "`for x in ...` ↔ `for (const x of ...)`."
+  },
+  {
+    "id": "cmp-royxat-003",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "const juft = [];\nfor (const x of [1, 2, 3, 4]) {\n  if (x % 2 === 0) juft.push(x);\n}\nconsole.log(juft.length);",
+    "back": "juft = []\nfor x in [1, 2, 3, 4]:\n    if x % 2 == 0:\n        juft.append(x)\nprint(len(juft))",
+    "explanation": "Filtrlash: shartga mos elementlarni yangi ro'yxatga yig'ish."
+  },
+  {
+    "id": "cmp-royxat-004",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "r = [3, 9, 4]\nm = r[0]\nfor x in r:\n    if x > m:\n        m = x\nprint(m)",
+    "back": "const r = [3, 9, 4];\nlet m = r[0];\nfor (const x of r) {\n  if (x > m) m = x;\n}\nconsole.log(m);",
+    "explanation": "Eng katta qiymatni topish usuli ikkala tilda bir xil."
+  },
+  {
+    "id": "cmp-royxat-005",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "royxat",
+    "tags": [
+      "royxat"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "r = [10, 20, 30]\nprint(r[-1])",
+    "back": "const r = [10, 20, 30];\nconsole.log(r[r.length - 1]);",
+    "explanation": "Pythonda manfiy indeks bor, JavaScript'da `length - 1`."
+  }
+]

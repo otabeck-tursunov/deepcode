@@ -1,0 +1,82 @@
+{
+  "slug": "bolinma-va-qoldiq",
+  "title": "Bo'linma va qoldiq",
+  "step": "asoslar",
+  "order": 3,
+  "difficulty": "easy",
+  "tags": [
+    "asoslar",
+    "amallar"
+  ],
+  "fn": {
+    "python": "bolinma_va_qoldiq",
+    "javascript": "bolinmaVaQoldiq"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        17,
+        5
+      ],
+      "expected": [
+        3,
+        2
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        10,
+        2
+      ],
+      "expected": [
+        5,
+        0
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        3,
+        7
+      ],
+      "expected": [
+        0,
+        3
+      ]
+    },
+    {
+      "args": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        0
+      ]
+    },
+    {
+      "args": [
+        100,
+        7
+      ],
+      "expected": [
+        14,
+        2
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        999,
+        10
+      ],
+      "expected": [
+        99,
+        9
+      ],
+      "secret": true
+    }
+  ]
+}

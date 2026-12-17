@@ -1,0 +1,58 @@
+{
+  "slug": "fibonachchi",
+  "title": "Fibonachchi soni",
+  "step": "sikl",
+  "order": 2,
+  "difficulty": "medium",
+  "tags": [
+    "sikl",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "fibonachchi",
+    "javascript": "fibonachchi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        7
+      ],
+      "expected": 13,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        2
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        20
+      ],
+      "expected": 6765,
+      "secret": true
+    },
+    {
+      "args": [
+        30
+      ],
+      "expected": 832040,
+      "secret": true
+    }
+  ]
+}

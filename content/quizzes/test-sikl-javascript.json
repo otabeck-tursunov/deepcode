@@ -1,0 +1,124 @@
+{
+  "slug": "test-sikl-javascript",
+  "title": "Sikl: qadam testi (JavaScript)",
+  "step": "sikl",
+  "language": "javascript",
+  "questions": [
+    {
+      "id": "js-sikl-001",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let s = 0;\nfor (let i = 0; i < 4; i++) {\n  s += i;\n}\nconsole.log(s);",
+      "options": [
+        "10",
+        "4",
+        "6",
+        "3"
+      ],
+      "correct": 2,
+      "explanation": "`i` 0, 1, 2, 3 qiymat oladi. Yig'indi 6.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-sikl-002",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "`for (let i = 0; i < 5; i++)` necha marta takrorlanadi?",
+      "options": [
+        "4",
+        "6",
+        "Cheksiz",
+        "5"
+      ],
+      "correct": 3,
+      "explanation": "`i` 0, 1, 2, 3, 4 bo'lganda ishlaydi: 5 marta.",
+      "seconds": 20
+    },
+    {
+      "id": "js-sikl-003",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let k = 0;\nwhile (k < 10) {\n  k += 3;\n}\nconsole.log(k);",
+      "options": [
+        "12",
+        "9",
+        "10",
+        "3"
+      ],
+      "correct": 0,
+      "explanation": "k: 0, 3, 6, 9, 12. `12 < 10` yolg'on, sikl to'xtaydi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-sikl-004",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Cheksiz sikl ko'pincha nimadan chiqadi?",
+      "options": [
+        "`for` ishlatilganidan",
+        "Shart hech qachon yolg'on bo'lmasligidan",
+        "`console.log` yozilganidan",
+        "Funksiya borligidan"
+      ],
+      "correct": 1,
+      "explanation": "`while` ichida shartni o'zgartiradigan qator unutilsa, sikl tugamaydi.",
+      "seconds": 20
+    },
+    {
+      "id": "js-sikl-005",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let t = \"\";\nfor (let i = 1; i < 4; i++) {\n  t += i * i;\n}\nconsole.log(t);",
+      "options": [
+        "14",
+        "9",
+        "149",
+        "1 4 9"
+      ],
+      "correct": 2,
+      "explanation": "Kvadratlar 1, 4, 9 matnga ketma-ket ulanadi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-sikl-006",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let n = 0;\nfor (let i = 0; i < 10; i++) {\n  if (i === 4) break;\n  n++;\n}\nconsole.log(n);",
+      "options": [
+        "10",
+        "5",
+        "3",
+        "4"
+      ],
+      "correct": 3,
+      "explanation": "`i` 0, 1, 2, 3 da `n` oshadi, 4 da `break` siklni to'xtatadi.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "harflar-soni",
+  "title": "Harflar sanog'i",
+  "step": "lugat",
+  "order": 1,
+  "difficulty": "easy",
+  "tags": [
+    "lugat",
+    "sanash",
+    "matn"
+  ],
+  "fn": {
+    "python": "harflar_soni",
+    "javascript": "harflarSoni"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "aab"
+      ],
+      "expected": {
+        "a": 2,
+        "b": 1
+      },
+      "sample": true
+    },
+    {
+      "args": [
+        "salom"
+      ],
+      "expected": {
+        "s": 1,
+        "a": 1,
+        "l": 1,
+        "o": 1,
+        "m": 1
+      },
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": {}
+    },
+    {
+      "args": [
+        "zzz"
+      ],
+      "expected": {
+        "z": 3
+      }
+    },
+    {
+      "args": [
+        "a b a"
+      ],
+      "expected": {
+        "a": 2,
+        " ": 2,
+        "b": 1
+      },
+      "secret": true
+    },
+    {
+      "args": [
+        "Aa"
+      ],
+      "expected": {
+        "A": 1,
+        "a": 1
+      },
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "unlilar-soni",
+  "title": "Unli harflar soni",
+  "step": "matn",
+  "order": 1,
+  "difficulty": "easy",
+  "tags": [
+    "matn",
+    "sanash"
+  ],
+  "fn": {
+    "python": "unlilar_soni",
+    "javascript": "unlilarSoni"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "Salom Dunyo"
+      ],
+      "expected": 4,
+      "sample": true
+    },
+    {
+      "args": [
+        "xyz"
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        "AEIOU"
+      ],
+      "expected": 5
+    },
+    {
+      "args": [
+        "Programmalash"
+      ],
+      "expected": 4,
+      "secret": true
+    },
+    {
+      "args": [
+        "bcdfg"
+      ],
+      "expected": 0,
+      "secret": true
+    }
+  ]
+}

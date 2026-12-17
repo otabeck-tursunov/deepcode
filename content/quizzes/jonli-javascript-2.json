@@ -1,0 +1,208 @@
+{
+  "slug": "jonli-javascript-2",
+  "kind": "live",
+  "title": "Sikl va Matn (JavaScript)",
+  "language": "javascript",
+  "steps": [
+    "sikl",
+    "matn"
+  ],
+  "questions": [
+    {
+      "id": "js-sikl-101",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let s = 1;\nfor (let i = 1; i < 4; i++) {\n  s *= i + 1;\n}\nconsole.log(s);",
+      "options": [
+        "6",
+        "12",
+        "24",
+        "120"
+      ],
+      "correct": 2,
+      "explanation": "s: 1·2 = 2, 2·3 = 6, 6·4 = 24.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-sikl-102",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let i = 5;\nwhile (i > 0) {\n  i -= 2;\n}\nconsole.log(i);",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "-2"
+      ],
+      "correct": 1,
+      "explanation": "i: 5, 3, 1, -1.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-sikl-103",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let k = 0;\nfor (let i = 1; i <= 10; i++) {\n  if (i % 2 === 0 && i % 3 === 0) k++;\n}\nconsole.log(k);",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "correct": 0,
+      "explanation": "Faqat 6 ham 2 ga, ham 3 ga bo'linadi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-sikl-104",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "`for (let i = 2; i < 6; i++)` necha marta takrorlanadi?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 3,
+      "explanation": "i = 2, 3, 4, 5 — to'rt marta.",
+      "seconds": 15
+    },
+    {
+      "id": "js-sikl-105",
+      "step": "sikl",
+      "language": "javascript",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let n = 20;\nlet c = 0;\nwhile (n > 1) {\n  n = Math.floor(n / 3);\n  c++;\n}\nconsole.log(c);",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "correct": 2,
+      "explanation": "20 → 6 → 2 → 0: uch marta.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-matn-101",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const s = \"Dastur\";\nconsole.log(s[0] + s[s.length - 1]);",
+      "options": [
+        "Da",
+        "Dr",
+        "rD",
+        "Dt"
+      ],
+      "correct": 1,
+      "explanation": "Birinchi belgi D, oxirgisi r.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-matn-102",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const s = \"o'zbek tili\";\nconsole.log(s.length);",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "9"
+      ],
+      "correct": 0,
+      "explanation": "Bo'shliq va tutuq belgisi ham belgi hisoblanadi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-matn-103",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "console.log(\"  salom \".trim().toUpperCase());",
+      "options": [
+        "  SALOM ",
+        "salom",
+        "SALOM ",
+        "SALOM"
+      ],
+      "correct": 3,
+      "explanation": "`trim()` chetdagi bo'shliqlarni olib tashlaydi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-matn-104",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "`\"A\" === \"a\"` natijasi qanday?",
+      "options": [
+        "true: farqlanmaydi",
+        "Xato beradi",
+        "false: katta-kichik harf farqlanadi",
+        "undefined"
+      ],
+      "correct": 2,
+      "explanation": "Katta va kichik harf — turli belgilar.",
+      "seconds": 15
+    },
+    {
+      "id": "js-matn-105",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const s = \"a-b-c\";\nconsole.log(s.replaceAll(\"-\", \"\"));",
+      "options": [
+        "a b c",
+        "abc",
+        "a-b-c",
+        "abc-"
+      ],
+      "correct": 1,
+      "explanation": "`replaceAll` hamma chiziqchani bo'sh matnga almashtiradi.",
+      "seconds": 20,
+      "verify": true
+    }
+  ]
+}

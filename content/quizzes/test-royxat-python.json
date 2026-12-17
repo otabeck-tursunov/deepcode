@@ -1,0 +1,124 @@
+{
+  "slug": "test-royxat-python",
+  "title": "Ro'yxat / massiv: qadam testi (Python)",
+  "step": "royxat",
+  "language": "python",
+  "questions": [
+    {
+      "id": "py-royxat-001",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "r = [4, 8, 1]\nprint(len(r), r[0])",
+      "options": [
+        "3 4",
+        "3 1",
+        "4 8",
+        "2 4"
+      ],
+      "correct": 0,
+      "explanation": "Uzunlik 3, birinchi element 4.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-royxat-002",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Ro'yxat oxiriga element qo'shish usuli qaysi?",
+      "options": [
+        "add",
+        "append",
+        "push",
+        "insert_end"
+      ],
+      "correct": 1,
+      "explanation": "Python'da `append`. `push` JavaScript'da.",
+      "seconds": 20
+    },
+    {
+      "id": "py-royxat-003",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "r = [1, 2, 3]\nr.append(4)\nprint(r[-1])",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "[4]"
+      ],
+      "correct": 2,
+      "explanation": "`-1` — oxirgi element, endi u 4.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-royxat-004",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Bo'sh ro'yxatning birinchi elementini olsak nima bo'ladi?",
+      "options": [
+        "None",
+        "0",
+        "Bo'sh matn",
+        "IndexError"
+      ],
+      "correct": 3,
+      "explanation": "Bo'sh ro'yxatda 0-indeks yo'q.",
+      "seconds": 20
+    },
+    {
+      "id": "py-royxat-005",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "r = [5, 6, 7]\ns = 0\nfor x in r:\n    s += x\nprint(s)",
+      "options": [
+        "18",
+        "7",
+        "11",
+        "56"
+      ],
+      "correct": 0,
+      "explanation": "5 + 6 + 7 = 18.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-royxat-006",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "a = [1, 2]\nb = a\nb.append(9)\nprint(len(a))",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "9"
+      ],
+      "correct": 1,
+      "explanation": "`b` va `a` bitta ro'yxat, shuning uchun `a` ham uzaydi.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

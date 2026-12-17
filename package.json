@@ -1,0 +1,23 @@
+{
+  "name": "yechim",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "npm-run-all2 --parallel dev:server dev:client",
+    "dev:server": "npm run dev -w server",
+    "dev:client": "npm run dev -w client",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "migrate": "npm run migrate -w server",
+    "test": "npm test -w server",
+    "check:content": "node scripts/check-content.js",
+    "create-admin": "node --env-file-if-exists=.env scripts/create-admin.js"
+  },
+  "devDependencies": {
+    "npm-run-all2": "^9.1.0"
+  }
+}

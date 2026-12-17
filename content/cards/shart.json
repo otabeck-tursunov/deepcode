@@ -1,0 +1,208 @@
+[
+  {
+    "id": "py-shart-001",
+    "type": "term",
+    "language": "python",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "`=` va `==` farqi nima?",
+    "back": "`=` qiymat beradi, `==` esa ikki qiymatni solishtiradi va `True` yoki `False` beradi."
+  },
+  {
+    "id": "py-shart-002",
+    "type": "term",
+    "language": "python",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "`elif` nima uchun kerak?",
+    "back": "Oldingi shart bajarilmasa, keyingisini tekshirish uchun. Birinchi to'g'ri shart bajariladi, qolganlari tekshirilmaydi.",
+    "code": "if x > 10:\n    ...\nelif x > 5:\n    ...\nelse:\n    ..."
+  },
+  {
+    "id": "py-shart-003",
+    "type": "output",
+    "language": "python",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "x = 15\nif x > 10:\n    print(\"katta\")\nelse:\n    print(\"kichik\")",
+    "back": "katta",
+    "explanation": "15 > 10 to'g'ri, shuning uchun birinchi blok bajariladi."
+  },
+  {
+    "id": "py-shart-004",
+    "type": "output",
+    "language": "python",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "a = 5\nb = 8\nif a > 3 and b < 8:\n    print(\"ha\")\nelse:\n    print(\"yo'q\")",
+    "back": "yo'q",
+    "explanation": "`and` ikkala shart to'g'ri bo'lsagina ishlaydi. `b < 8` esa yolg'on (8 < 8 emas)."
+  },
+  {
+    "id": "py-shart-005",
+    "type": "blank",
+    "language": "python",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "yosh = 20\nif yosh ___ 18:\n    print(\"katta\")",
+    "back": "yosh = 20\nif yosh >= 18:\n    print(\"katta\")",
+    "explanation": "18 yosh ham katta hisoblansin desak, `>=` kerak."
+  },
+  {
+    "id": "py-shart-006",
+    "type": "blank",
+    "language": "python",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "x = 7\nif x % 2 == 0:\n    print(\"juft\")\n___:\n    print(\"toq\")",
+    "back": "x = 7\nif x % 2 == 0:\n    print(\"juft\")\nelse:\n    print(\"toq\")",
+    "explanation": "Hech qaysi shart to'g'ri kelmasa, `else` bloki bajariladi."
+  },
+  {
+    "id": "js-shart-001",
+    "type": "term",
+    "language": "javascript",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "`==` va `===` farqi nima?",
+    "back": "`===` turni o'zgartirmasdan solishtiradi, `==` esa turlarni o'zgartirib. Doim `===` ishlating."
+  },
+  {
+    "id": "js-shart-002",
+    "type": "term",
+    "language": "javascript",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Shartlar qaysi tartibda tekshiriladi?",
+    "back": "Yuqoridan pastga. Birinchi to'g'ri shartning bloki bajariladi, qolganlariga qaralmaydi.",
+    "code": "if (x > 10) {\n} else if (x > 5) {\n} else {\n}"
+  },
+  {
+    "id": "js-shart-003",
+    "type": "output",
+    "language": "javascript",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const x = 15;\nif (x > 10) {\n  console.log(\"katta\");\n} else {\n  console.log(\"kichik\");\n}",
+    "back": "katta",
+    "explanation": "15 > 10 to'g'ri, shuning uchun birinchi blok bajariladi."
+  },
+  {
+    "id": "js-shart-004",
+    "type": "output",
+    "language": "javascript",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const a = 5;\nconst b = 8;\nif (a > 3 && b < 8) {\n  console.log(\"ha\");\n} else {\n  console.log(\"yo'q\");\n}",
+    "back": "yo'q",
+    "explanation": "`&&` ikkala shart to'g'ri bo'lsagina ishlaydi. `b < 8` yolg'on."
+  },
+  {
+    "id": "js-shart-005",
+    "type": "blank",
+    "language": "javascript",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const yosh = 20;\nif (yosh ___ 18) {\n  console.log(\"katta\");\n}",
+    "back": "const yosh = 20;\nif (yosh >= 18) {\n  console.log(\"katta\");\n}",
+    "explanation": "18 yosh ham katta hisoblansin desak, `>=` kerak."
+  },
+  {
+    "id": "js-shart-006",
+    "type": "blank",
+    "language": "javascript",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const x = 7;\nif (x % 2 === 0) {\n  console.log(\"juft\");\n} ___ {\n  console.log(\"toq\");\n}",
+    "back": "const x = 7;\nif (x % 2 === 0) {\n  console.log(\"juft\");\n} else {\n  console.log(\"toq\");\n}",
+    "explanation": "Hech qaysi shart to'g'ri kelmasa, `else` bloki bajariladi."
+  },
+  {
+    "id": "cmp-shart-001",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "x = 15\nif x > 10:\n    print(\"katta\")\nelse:\n    print(\"kichik\")",
+    "back": "const x = 15;\nif (x > 10) {\n  console.log(\"katta\");\n} else {\n  console.log(\"kichik\");\n}",
+    "explanation": "Pythonda shart qavssiz, ikki nuqta bilan; JavaScript'da shart qavs ichida, blok figurali qavsda."
+  },
+  {
+    "id": "cmp-shart-002",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "a = 5\nb = 8\nif a > 3 and b > 6:\n    print(\"ikkalasi\")",
+    "back": "const a = 5;\nconst b = 8;\nif (a > 3 && b > 6) {\n  console.log(\"ikkalasi\");\n}",
+    "explanation": "`and` ↔ `&&`."
+  },
+  {
+    "id": "cmp-shart-003",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "const ochiq = false;\nif (!ochiq) {\n  console.log(\"yopiq\");\n}",
+    "back": "ochiq = False\nif not ochiq:\n    print(\"yopiq\")",
+    "explanation": "`!` ↔ `not`. Mantiqiy qiymatlar: `true`/`false` ↔ `True`/`False`."
+  },
+  {
+    "id": "cmp-shart-004",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "shart",
+    "tags": [
+      "shart"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "n = 0\nif n > 0:\n    print(\"musbat\")\nelif n < 0:\n    print(\"manfiy\")\nelse:\n    print(\"nol\")",
+    "back": "const n = 0;\nif (n > 0) {\n  console.log(\"musbat\");\n} else if (n < 0) {\n  console.log(\"manfiy\");\n} else {\n  console.log(\"nol\");\n}",
+    "explanation": "`elif` ↔ `else if`."
+  }
+]

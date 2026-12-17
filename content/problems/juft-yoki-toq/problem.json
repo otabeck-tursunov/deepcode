@@ -1,0 +1,58 @@
+{
+  "slug": "juft-yoki-toq",
+  "title": "Juft yoki toq",
+  "step": "shart",
+  "order": 1,
+  "difficulty": "easy",
+  "tags": [
+    "shart",
+    "amallar"
+  ],
+  "fn": {
+    "python": "juft_yoki_toq",
+    "javascript": "juftYokiToq"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        4
+      ],
+      "expected": "juft",
+      "sample": true
+    },
+    {
+      "args": [
+        7
+      ],
+      "expected": "toq",
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": "juft"
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": "toq"
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": "juft",
+      "secret": true
+    },
+    {
+      "args": [
+        99999
+      ],
+      "expected": "toq",
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "test-matn-javascript",
+  "title": "Matn: qadam testi (JavaScript)",
+  "step": "matn",
+  "language": "javascript",
+  "questions": [
+    {
+      "id": "js-matn-001",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const s = \"kitob\";\nconsole.log(s.length);",
+      "options": [
+        "4",
+        "6",
+        "kitob",
+        "5"
+      ],
+      "correct": 3,
+      "explanation": "`length` belgilar sonini beradi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-matn-002",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Matnning birinchi belgisi qaysi indeksda?",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "s.length"
+      ],
+      "correct": 0,
+      "explanation": "Indekslar noldan boshlanadi.",
+      "seconds": 20
+    },
+    {
+      "id": "js-matn-003",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "console.log(\"Salom\".toUpperCase());",
+      "options": [
+        "salom",
+        "SALOM",
+        "Salom",
+        "sALOM"
+      ],
+      "correct": 1,
+      "explanation": "`toUpperCase()` hamma harfni katta qiladi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-matn-004",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "console.log(\"abcdef\".slice(2, 5));",
+      "options": [
+        "bcde",
+        "cdef",
+        "cde",
+        "bcd"
+      ],
+      "correct": 2,
+      "explanation": "Kesim 2-indeksdan boshlab, 5-indeks kirmaydi: c, d, e.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-matn-005",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "`trim()` nima qiladi?",
+      "options": [
+        "Hamma bo'shliqni o'chiradi",
+        "Harflarni katta qiladi",
+        "Matnni teskari qiladi",
+        "Chetdagi bo'shliqlarni olib tashlaydi"
+      ],
+      "correct": 3,
+      "explanation": "Faqat boshi va oxiridagi bo'shliqlar olinadi.",
+      "seconds": 20
+    },
+    {
+      "id": "js-matn-006",
+      "step": "matn",
+      "language": "javascript",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "console.log(\"a,b,c\".split(\",\")[1]);",
+      "options": [
+        "b",
+        "a",
+        "c",
+        "a,b,c"
+      ],
+      "correct": 0,
+      "explanation": "`split(\",\")` massiv beradi: a, b, c. 1-indeks — b.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

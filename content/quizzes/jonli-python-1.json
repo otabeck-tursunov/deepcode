@@ -1,0 +1,208 @@
+{
+  "slug": "jonli-python-1",
+  "kind": "live",
+  "title": "Asoslar va Shart (Python)",
+  "language": "python",
+  "steps": [
+    "asoslar",
+    "shart"
+  ],
+  "questions": [
+    {
+      "id": "py-asoslar-101",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "a = 2\nb = a + 3\na = 10\nprint(b)",
+      "options": [
+        "13",
+        "5",
+        "10",
+        "2"
+      ],
+      "correct": 1,
+      "explanation": "`b` hisoblangan paytdagi qiymat (5) bilan qoladi. `a` keyin o'zgargani `b` ga ta'sir qilmaydi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-asoslar-102",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "print(15 % 4, 2 ** 3)",
+      "options": [
+        "3 8",
+        "3 6",
+        "0 8",
+        "11 8"
+      ],
+      "correct": 0,
+      "explanation": "15 ni 4 ga bo'lganda qoldiq 3. `2 ** 3` — 2 ning 3-darajasi, 8.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-asoslar-103",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def kub(n):\n    return n * n * n\n\nprint(kub(2) + 1)",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "9"
+      ],
+      "correct": 3,
+      "explanation": "`kub(2)` = 8, unga 1 qo'shilsa 9.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-asoslar-104",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Qaysi nom o'zgaruvchi uchun to'g'ri?",
+      "options": [
+        "2narx",
+        "narx somda",
+        "narx_somda",
+        "narx-somda"
+      ],
+      "correct": 2,
+      "explanation": "Nom raqam bilan boshlanmaydi, bo'shliq va chiziqcha bo'lmaydi.",
+      "seconds": 15
+    },
+    {
+      "id": "py-asoslar-105",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def f(a, b):\n    a + b\n\nprint(f(1, 2))",
+      "options": [
+        "3",
+        "None",
+        "0",
+        "xato"
+      ],
+      "correct": 1,
+      "explanation": "Funksiyada `return` yo'q, shuning uchun u `None` qaytaradi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-shart-101",
+      "step": "shart",
+      "language": "python",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "x = 5\nif x > 3:\n    x = x * 2\nif x > 8:\n    x = x + 1\nprint(x)",
+      "options": [
+        "11",
+        "10",
+        "5",
+        "12"
+      ],
+      "correct": 0,
+      "explanation": "5 > 3, shuning uchun x = 10. Keyin 10 > 8, x = 11. Ikkala `if` alohida tekshiriladi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-shart-102",
+      "step": "shart",
+      "language": "python",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "a = 4\nb = 4\nif a > b:\n    print(\"a\")\nelif a == b:\n    print(\"teng\")\nelse:\n    print(\"b\")",
+      "options": [
+        "a",
+        "b",
+        "xato",
+        "teng"
+      ],
+      "correct": 3,
+      "explanation": "`a > b` yolg'on, `a == b` to'g'ri.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-shart-103",
+      "step": "shart",
+      "language": "python",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "t = 25\nif t < 10 or t > 20:\n    print(\"noqulay\")\nelse:\n    print(\"qulay\")",
+      "options": [
+        "qulay",
+        "25",
+        "noqulay",
+        "xato"
+      ],
+      "correct": 2,
+      "explanation": "`or` da bitta shart to'g'ri bo'lsa yetadi: 25 > 20.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-shart-104",
+      "step": "shart",
+      "language": "python",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "`yosh >= 18` ifodasi yosh 18 bo'lganda nima beradi?",
+      "options": [
+        "False",
+        "True",
+        "18",
+        "Xato"
+      ],
+      "correct": 1,
+      "explanation": "`>=` — katta yoki teng, 18 >= 18 to'g'ri.",
+      "seconds": 15
+    },
+    {
+      "id": "py-shart-105",
+      "step": "shart",
+      "language": "python",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def toifa(n):\n    if n < 0:\n        return \"manfiy\"\n    if n == 0:\n        return \"nol\"\n    return \"musbat\"\n\nprint(toifa(0))",
+      "options": [
+        "nol",
+        "manfiy",
+        "musbat",
+        "None"
+      ],
+      "correct": 0,
+      "explanation": "Birinchi shart yolg'on, ikkinchisi to'g'ri — `return` darhol \"nol\" ni qaytaradi.",
+      "seconds": 20,
+      "verify": true
+    }
+  ]
+}

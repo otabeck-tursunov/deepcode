@@ -1,0 +1,59 @@
+{
+  "slug": "eng-kop-soz",
+  "title": "Eng ko'p uchragan so'z",
+  "step": "lugat",
+  "order": 1,
+  "difficulty": "hard",
+  "tags": [
+    "lugat",
+    "matn",
+    "sanash"
+  ],
+  "fn": {
+    "python": "eng_kop_soz",
+    "javascript": "engKopSoz"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "a b a c b a"
+      ],
+      "expected": "a",
+      "sample": true
+    },
+    {
+      "args": [
+        "x y"
+      ],
+      "expected": "x",
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": ""
+    },
+    {
+      "args": [
+        "bir bir"
+      ],
+      "expected": "bir"
+    },
+    {
+      "args": [
+        "y x y x z"
+      ],
+      "expected": "y",
+      "secret": true
+    },
+    {
+      "args": [
+        "Kod kod kod Kod Kod"
+      ],
+      "expected": "Kod",
+      "secret": true
+    }
+  ]
+}

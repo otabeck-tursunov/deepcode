@@ -1,0 +1,88 @@
+{
+  "slug": "ikkinchi-eng-katta",
+  "title": "Ikkinchi eng katta son",
+  "step": "royxat",
+  "order": 1,
+  "difficulty": "hard",
+  "tags": [
+    "royxat",
+    "qidirish",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "ikkinchi_eng_katta",
+    "javascript": "ikkinchiEngKatta"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          3,
+          9,
+          9,
+          5
+        ]
+      ],
+      "expected": 5,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          4,
+          4
+        ]
+      ],
+      "expected": null,
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": null
+    },
+    {
+      "args": [
+        [
+          7
+        ]
+      ],
+      "expected": null
+    },
+    {
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          -5,
+          -1,
+          -3
+        ]
+      ],
+      "expected": -3,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          10,
+          10,
+          9,
+          9,
+          1
+        ]
+      ],
+      "expected": 9,
+      "secret": true
+    }
+  ]
+}

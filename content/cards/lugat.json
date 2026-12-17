@@ -1,0 +1,220 @@
+[
+  {
+    "id": "py-lugat-001",
+    "type": "term",
+    "language": "python",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Lug'atda mavjud bo'lmagan kalitni so'rasak nima bo'ladi?",
+    "back": "`KeyError` xatosi. Avval `in` bilan tekshiring yoki `get` ishlating."
+  },
+  {
+    "id": "py-lugat-002",
+    "type": "term",
+    "language": "python",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "`d.get(k, 0)` nima qiladi?",
+    "back": "`k` kalit bo'lsa qiymatini, bo'lmasa 0 ni qaytaradi. Xato bermaydi. Sanashda juda qulay."
+  },
+  {
+    "id": "py-lugat-003",
+    "type": "output",
+    "language": "python",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "d = {\"a\": 1}\nd[\"b\"] = 2\nprint(len(d))",
+    "back": "2",
+    "explanation": "Yangi kalitga qiymat berilsa, juftlik qo'shiladi."
+  },
+  {
+    "id": "py-lugat-004",
+    "type": "output",
+    "language": "python",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "d = {}\nfor c in \"aba\":\n    d[c] = d.get(c, 0) + 1\nprint(d[\"a\"])",
+    "back": "2",
+    "explanation": "\"a\" harfi ikki marta uchraydi."
+  },
+  {
+    "id": "py-lugat-005",
+    "type": "blank",
+    "language": "python",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "narx = {\"olma\": 10}\nprint(narx[___])",
+    "back": "narx = {\"olma\": 10}\nprint(narx[\"olma\"])",
+    "explanation": "Kalit matn bo'lgani uchun qo'shtirnoq kerak."
+  },
+  {
+    "id": "py-lugat-006",
+    "type": "blank",
+    "language": "python",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "d = {\"x\": 1}\nif \"x\" ___ d:\n    print(\"bor\")",
+    "back": "d = {\"x\": 1}\nif \"x\" in d:\n    print(\"bor\")",
+    "explanation": "`in` kalit borligini tekshiradi."
+  },
+  {
+    "id": "js-lugat-001",
+    "type": "term",
+    "language": "javascript",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Obyektda mavjud bo'lmagan kalit qiymati nima?",
+    "back": "`undefined`. Xato chiqmaydi, shuning uchun ehtiyot bo'ling."
+  },
+  {
+    "id": "js-lugat-002",
+    "type": "term",
+    "language": "javascript",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "`in` operatori obyektda nimani tekshiradi?",
+    "back": "Kalit borligini: `\"a\" in d`. Qiymatni emas, aynan kalitni."
+  },
+  {
+    "id": "js-lugat-003",
+    "type": "output",
+    "language": "javascript",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const d = { a: 1 };\nd[\"b\"] = 2;\nconsole.log(Object.keys(d).length);",
+    "back": "2",
+    "explanation": "Yangi kalitga qiymat berilsa, juftlik qo'shiladi."
+  },
+  {
+    "id": "js-lugat-004",
+    "type": "output",
+    "language": "javascript",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const d = {};\nfor (const c of \"aba\") {\n  d[c] = (d[c] || 0) + 1;\n}\nconsole.log(d[\"a\"]);",
+    "back": "2",
+    "explanation": "\"a\" harfi ikki marta uchraydi. `d[c] || 0` kalit yo'q bo'lsa 0 beradi."
+  },
+  {
+    "id": "js-lugat-005",
+    "type": "blank",
+    "language": "javascript",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const narx = { olma: 10 };\nconsole.log(narx[___]);",
+    "back": "const narx = { olma: 10 };\nconsole.log(narx[\"olma\"]);",
+    "explanation": "Kalit matn bo'lgani uchun qo'shtirnoq kerak."
+  },
+  {
+    "id": "js-lugat-006",
+    "type": "blank",
+    "language": "javascript",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const d = { x: 1 };\nif (\"x\" ___ d) {\n  console.log(\"bor\");\n}",
+    "back": "const d = { x: 1 };\nif (\"x\" in d) {\n  console.log(\"bor\");\n}",
+    "explanation": "`in` kalit borligini tekshiradi."
+  },
+  {
+    "id": "cmp-lugat-001",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "d = {\"a\": 1, \"b\": 2}\nprint(d[\"b\"])",
+    "back": "const d = { a: 1, b: 2 };\nconsole.log(d[\"b\"]);",
+    "explanation": "JavaScript'da kalitni qo'shtirnoqsiz yozish mumkin."
+  },
+  {
+    "id": "cmp-lugat-002",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "const d = {};\nd[\"x\"] = 5;\nconsole.log(d[\"x\"]);",
+    "back": "d = {}\nd[\"x\"] = 5\nprint(d[\"x\"])",
+    "explanation": "Yangi kalit qo'shish ikkala tilda bir xil."
+  },
+  {
+    "id": "cmp-lugat-003",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "d = {\"a\": 1}\nprint(d.get(\"z\", 0))",
+    "back": "const d = { a: 1 };\nconsole.log(d[\"z\"] || 0);",
+    "explanation": "`get(k, 0)` ↔ `d[k] || 0`."
+  },
+  {
+    "id": "cmp-lugat-004",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "soni = {}\nfor c in \"kok\":\n    soni[c] = soni.get(c, 0) + 1\nprint(soni[\"k\"])",
+    "back": "const soni = {};\nfor (const c of \"kok\") {\n  soni[c] = (soni[c] || 0) + 1;\n}\nconsole.log(soni[\"k\"]);",
+    "explanation": "Sanash namunasi."
+  },
+  {
+    "id": "cmp-lugat-005",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "lugat",
+    "tags": [
+      "lugat"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "const ball = { Ali: 7, Vali: 9 };\nlet t = 0;\nfor (const k in ball) {\n  t += ball[k];\n}\nconsole.log(t);",
+    "back": "ball = {\"Ali\": 7, \"Vali\": 9}\nt = 0\nfor k in ball:\n    t += ball[k]\nprint(t)",
+    "explanation": "`for (k in obj)` ↔ `for k in d`. Ikkalasi ham kalitlarni beradi."
+  }
+]

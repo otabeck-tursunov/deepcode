@@ -1,0 +1,124 @@
+{
+  "slug": "test-asoslar-javascript",
+  "title": "Asoslar: qadam testi (JavaScript)",
+  "step": "asoslar",
+  "language": "javascript",
+  "questions": [
+    {
+      "id": "js-asoslar-001",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const a = 4;\nconst b = 3;\nconsole.log(a * b - 2);",
+      "options": [
+        "10",
+        "14",
+        "6",
+        "12"
+      ],
+      "correct": 0,
+      "explanation": "Avval ko'paytirish: 4 * 3 = 12, keyin 12 - 2 = 10.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-asoslar-002",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Funksiya hisoblagan natijani boshqa joyda ishlatish uchun nima yozish kerak?",
+      "options": [
+        "console.log",
+        "return",
+        "function",
+        "let"
+      ],
+      "correct": 1,
+      "explanation": "`return` qiymatni qaytaradi. `console.log` faqat ekranga chiqaradi.",
+      "seconds": 20
+    },
+    {
+      "id": "js-asoslar-003",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let x = 10;\nx = x - 4;\nconsole.log(x);",
+      "options": [
+        "10",
+        "4",
+        "6",
+        "14"
+      ],
+      "correct": 2,
+      "explanation": "`x` ning yangi qiymati eskisidan hisoblanadi: 10 - 4 = 6.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-asoslar-004",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "console.log(Math.floor(9 / 2), 9 % 2);",
+      "options": [
+        "4.5 1",
+        "4 0",
+        "5 1",
+        "4 1"
+      ],
+      "correct": 3,
+      "explanation": "Butun bo'linma 4, qoldiq 1.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-asoslar-005",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "`const` bilan e'lon qilingan o'zgaruvchiga keyin nima qilib bo'lmaydi?",
+      "options": [
+        "Qayta qiymat berib",
+        "O'qib",
+        "Ekranga chiqarib",
+        "Funksiyaga berib"
+      ],
+      "correct": 0,
+      "explanation": "`const` qiymatni o'zgartirishga yo'l qo'ymaydi.",
+      "seconds": 20
+    },
+    {
+      "id": "js-asoslar-006",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function f(n) {\n  return n + 1;\n}\nconsole.log(f(f(1)));",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correct": 1,
+      "explanation": "Ichki `f(1)` = 2, tashqi `f(2)` = 3.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

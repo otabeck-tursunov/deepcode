@@ -1,0 +1,7 @@
+{
+  "name": "judge",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.mjs", "test": "node --test test/" },
+  "dependencies": { "deno": "^2.0.0", "pyodide": "314.0.8" }
+}

@@ -1,0 +1,208 @@
+{
+  "slug": "jonli-javascript-1",
+  "kind": "live",
+  "title": "Asoslar va Shart (JavaScript)",
+  "language": "javascript",
+  "steps": [
+    "asoslar",
+    "shart"
+  ],
+  "questions": [
+    {
+      "id": "js-asoslar-101",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let a = 2;\nconst b = a + 3;\na = 10;\nconsole.log(b);",
+      "options": [
+        "13",
+        "5",
+        "10",
+        "2"
+      ],
+      "correct": 1,
+      "explanation": "`b` hisoblangan paytdagi qiymat (5) bilan qoladi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-asoslar-102",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "console.log(15 % 4, 2 ** 3);",
+      "options": [
+        "3 8",
+        "3 6",
+        "0 8",
+        "11 8"
+      ],
+      "correct": 0,
+      "explanation": "Qoldiq 3, `2 ** 3` = 8.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-asoslar-103",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function kub(n) {\n  return n * n * n;\n}\nconsole.log(kub(2) + 1);",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "9"
+      ],
+      "correct": 3,
+      "explanation": "`kub(2)` = 8, unga 1 qo'shilsa 9.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-asoslar-104",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Qaysi nom o'zgaruvchi uchun to'g'ri?",
+      "options": [
+        "2narx",
+        "narx somda",
+        "narxSomda",
+        "narx-somda"
+      ],
+      "correct": 2,
+      "explanation": "Nom raqam bilan boshlanmaydi, bo'shliq va chiziqcha bo'lmaydi.",
+      "seconds": 15
+    },
+    {
+      "id": "js-asoslar-105",
+      "step": "asoslar",
+      "language": "javascript",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function f(a, b) {\n  a + b;\n}\nconsole.log(f(1, 2));",
+      "options": [
+        "3",
+        "undefined",
+        "0",
+        "null"
+      ],
+      "correct": 1,
+      "explanation": "Funksiyada `return` yo'q, shuning uchun `undefined` qaytadi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-shart-101",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "let x = 5;\nif (x > 3) {\n  x = x * 2;\n}\nif (x > 8) {\n  x = x + 1;\n}\nconsole.log(x);",
+      "options": [
+        "11",
+        "10",
+        "5",
+        "12"
+      ],
+      "correct": 0,
+      "explanation": "5 > 3, x = 10. Keyin 10 > 8, x = 11.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-shart-102",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const a = 4;\nconst b = 4;\nif (a > b) {\n  console.log(\"a\");\n} else if (a === b) {\n  console.log(\"teng\");\n} else {\n  console.log(\"b\");\n}",
+      "options": [
+        "a",
+        "b",
+        "xato",
+        "teng"
+      ],
+      "correct": 3,
+      "explanation": "`a > b` yolg'on, `a === b` to'g'ri.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-shart-103",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const t = 25;\nif (t < 10 || t > 20) {\n  console.log(\"noqulay\");\n} else {\n  console.log(\"qulay\");\n}",
+      "options": [
+        "qulay",
+        "25",
+        "noqulay",
+        "xato"
+      ],
+      "correct": 2,
+      "explanation": "`||` da bitta shart to'g'ri bo'lsa yetadi: 25 > 20.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-shart-104",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "`yosh >= 18` ifodasi yosh 18 bo'lganda nima beradi?",
+      "options": [
+        "false",
+        "true",
+        "18",
+        "Xato"
+      ],
+      "correct": 1,
+      "explanation": "`>=` — katta yoki teng, 18 >= 18 to'g'ri.",
+      "seconds": 15
+    },
+    {
+      "id": "js-shart-105",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function toifa(n) {\n  if (n < 0) return \"manfiy\";\n  if (n === 0) return \"nol\";\n  return \"musbat\";\n}\nconsole.log(toifa(0));",
+      "options": [
+        "nol",
+        "manfiy",
+        "musbat",
+        "undefined"
+      ],
+      "correct": 0,
+      "explanation": "Birinchi shart yolg'on, ikkinchisi to'g'ri — `return` darhol \"nol\" ni qaytaradi.",
+      "seconds": 20,
+      "verify": true
+    }
+  ]
+}

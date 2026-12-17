@@ -1,0 +1,124 @@
+{
+  "slug": "test-asoslar-python",
+  "title": "Asoslar: qadam testi (Python)",
+  "step": "asoslar",
+  "language": "python",
+  "questions": [
+    {
+      "id": "py-asoslar-001",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "a = 4\nb = 3\nprint(a * b - 2)",
+      "options": [
+        "10",
+        "14",
+        "6",
+        "12"
+      ],
+      "correct": 0,
+      "explanation": "Avval ko'paytirish: 4 * 3 = 12, keyin 12 - 2 = 10.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-asoslar-002",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Funksiya hisoblagan natijani boshqa joyda ishlatish uchun nima yozish kerak?",
+      "options": [
+        "print",
+        "return",
+        "def",
+        "input"
+      ],
+      "correct": 1,
+      "explanation": "`return` qiymatni funksiyadan qaytaradi. `print` esa faqat ekranga chiqaradi.",
+      "seconds": 20
+    },
+    {
+      "id": "py-asoslar-003",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "x = 10\nx = x - 4\nprint(x)",
+      "options": [
+        "10",
+        "4",
+        "6",
+        "14"
+      ],
+      "correct": 2,
+      "explanation": "`x` ning yangi qiymati eskisidan hisoblanadi: 10 - 4 = 6.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-asoslar-004",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "print(9 // 2, 9 % 2)",
+      "options": [
+        "4.5 1",
+        "4 0",
+        "5 1",
+        "4 1"
+      ],
+      "correct": 3,
+      "explanation": "`//` butun bo'linma (4), `%` qoldiq (1).",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-asoslar-005",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "`yosh = 5` qatori nima qiladi?",
+      "options": [
+        "`yosh` ga 5 qiymatini beradi",
+        "`yosh` ni 5 bilan solishtiradi",
+        "5 ni ekranga chiqaradi",
+        "Funksiya yaratadi"
+      ],
+      "correct": 0,
+      "explanation": "Bitta `=` qiymat beradi, solishtirish uchun `==` ishlatiladi.",
+      "seconds": 20
+    },
+    {
+      "id": "py-asoslar-006",
+      "step": "asoslar",
+      "language": "python",
+      "tags": [
+        "asoslar"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def f(n):\n    return n + 1\n\nprint(f(f(1)))",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "correct": 1,
+      "explanation": "Ichki `f(1)` = 2, tashqi `f(2)` = 3.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

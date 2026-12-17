@@ -1,0 +1,124 @@
+{
+  "slug": "test-lugat-javascript",
+  "title": "Lug'at / obyekt: qadam testi (JavaScript)",
+  "step": "lugat",
+  "language": "javascript",
+  "questions": [
+    {
+      "id": "js-lugat-001",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const d = { a: 1, b: 2 };\nconsole.log(d[\"b\"]);",
+      "options": [
+        "1",
+        "2",
+        "b",
+        "xato"
+      ],
+      "correct": 1,
+      "explanation": "Kalit \"b\" ning qiymati 2.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-lugat-002",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Obyektda mavjud bo'lmagan kalitni so'rasak nima bo'ladi?",
+      "options": [
+        "Xato chiqadi",
+        "0 qaytadi",
+        "undefined qaytadi",
+        "Bo'sh matn qaytadi"
+      ],
+      "correct": 2,
+      "explanation": "Xato bermaydi, shuning uchun ehtiyot bo'ling.",
+      "seconds": 20
+    },
+    {
+      "id": "js-lugat-003",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const d = { a: 1 };\nd[\"a\"] += 5;\nconsole.log(d[\"a\"]);",
+      "options": [
+        "5",
+        "1",
+        "15",
+        "6"
+      ],
+      "correct": 3,
+      "explanation": "Mavjud qiymatga 5 qo'shildi: 1 + 5.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-lugat-004",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const d = { x: 3 };\nconsole.log(d[\"y\"] || 0);",
+      "options": [
+        "0",
+        "undefined",
+        "3",
+        "xato"
+      ],
+      "correct": 0,
+      "explanation": "\"y\" kaliti yo'q → `undefined` yolg'on qiymat, `||` o'ng tomonni oladi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-lugat-005",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Obyektdagi kalitlar haqida qaysi gap to'g'ri?",
+      "options": [
+        "Takrorlanishi mumkin",
+        "Takrorlanmaydi",
+        "Faqat son bo'ladi",
+        "Faqat massiv bo'ladi"
+      ],
+      "correct": 1,
+      "explanation": "Bir xil kalitga qayta qiymat berilsa, eskisi almashadi.",
+      "seconds": 20
+    },
+    {
+      "id": "js-lugat-006",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const s = {};\nfor (const c of \"kokos\") {\n  s[c] = (s[c] || 0) + 1;\n}\nconsole.log(Object.keys(s).length);",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 2,
+      "explanation": "Turli belgilar: k, o, s — uchta kalit.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

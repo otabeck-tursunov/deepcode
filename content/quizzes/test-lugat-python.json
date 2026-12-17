@@ -1,0 +1,124 @@
+{
+  "slug": "test-lugat-python",
+  "title": "Lug'at / obyekt: qadam testi (Python)",
+  "step": "lugat",
+  "language": "python",
+  "questions": [
+    {
+      "id": "py-lugat-001",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "d = {\"a\": 1, \"b\": 2}\nprint(d[\"b\"])",
+      "options": [
+        "1",
+        "2",
+        "b",
+        "xato"
+      ],
+      "correct": 1,
+      "explanation": "Kalit \"b\" ning qiymati 2.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-lugat-002",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Lug'atda mavjud bo'lmagan kalitni so'rasak nima bo'ladi?",
+      "options": [
+        "None qaytadi",
+        "0 qaytadi",
+        "KeyError",
+        "Bo'sh matn qaytadi"
+      ],
+      "correct": 2,
+      "explanation": "Xavfsiz usul: `d.get(kalit, boshlang'ich)`.",
+      "seconds": 20
+    },
+    {
+      "id": "py-lugat-003",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "d = {\"a\": 1}\nd[\"a\"] += 5\nprint(d[\"a\"])",
+      "options": [
+        "5",
+        "1",
+        "15",
+        "6"
+      ],
+      "correct": 3,
+      "explanation": "Mavjud qiymatga 5 qo'shildi: 1 + 5.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-lugat-004",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "d = {\"x\": 3}\nprint(d.get(\"y\", 0))",
+      "options": [
+        "0",
+        "None",
+        "3",
+        "xato"
+      ],
+      "correct": 0,
+      "explanation": "\"y\" kaliti yo'q, shuning uchun `get` ikkinchi qiymatni qaytaradi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-lugat-005",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Lug'atdagi kalitlar haqida qaysi gap to'g'ri?",
+      "options": [
+        "Takrorlanishi mumkin",
+        "Takrorlanmaydi",
+        "Faqat son bo'ladi",
+        "Faqat matn bo'ladi"
+      ],
+      "correct": 1,
+      "explanation": "Bir xil kalitga qayta qiymat berilsa, eskisi almashadi.",
+      "seconds": 20
+    },
+    {
+      "id": "py-lugat-006",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "s = {}\nfor c in \"kokos\":\n    s[c] = s.get(c, 0) + 1\nprint(len(s))",
+      "options": [
+        "5",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": 2,
+      "explanation": "Turli belgilar: k, o, s — uchta kalit.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

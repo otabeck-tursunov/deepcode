@@ -1,0 +1,124 @@
+{
+  "slug": "test-shart-javascript",
+  "title": "Shart: qadam testi (JavaScript)",
+  "step": "shart",
+  "language": "javascript",
+  "questions": [
+    {
+      "id": "js-shart-001",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const x = 7;\nif (x % 2 === 0) {\n  console.log(\"juft\");\n} else {\n  console.log(\"toq\");\n}",
+      "options": [
+        "juft",
+        "toq",
+        "7",
+        "xato"
+      ],
+      "correct": 1,
+      "explanation": "7 ni 2 ga bo'lganda qoldiq 1, shart yolg'on, `else` bajariladi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-shart-002",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Qaysi belgi qiymat va turni birga solishtiradi?",
+      "options": [
+        "=",
+        "=>",
+        "===",
+        "=="
+      ],
+      "correct": 2,
+      "explanation": "`===` turni o'zgartirmaydi. `=` esa qiymat beradi.",
+      "seconds": 20
+    },
+    {
+      "id": "js-shart-003",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const a = 3;\nif (a > 5) {\n  console.log(\"A\");\n} else if (a > 2) {\n  console.log(\"B\");\n} else {\n  console.log(\"C\");\n}",
+      "options": [
+        "A",
+        "C",
+        "B C",
+        "B"
+      ],
+      "correct": 3,
+      "explanation": "Birinchi shart yolg'on, ikkinchisi (3 > 2) to'g'ri.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-shart-004",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "`if / else if / else` zanjirida birinchi to'g'ri shart bajarilgach, qolganlari nima bo'ladi?",
+      "options": [
+        "Tekshirilmaydi",
+        "Ham bajariladi",
+        "Xato beradi",
+        "Qayta tekshiriladi"
+      ],
+      "correct": 0,
+      "explanation": "Birinchi to'g'ri shartning bloki bajariladi, qolganlariga qaralmaydi.",
+      "seconds": 20
+    },
+    {
+      "id": "js-shart-005",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const n = 10;\nif (n >= 10 && n < 20) {\n  console.log(\"oraliqda\");\n} else {\n  console.log(\"tashqarida\");\n}",
+      "options": [
+        "tashqarida",
+        "oraliqda",
+        "10",
+        "xato"
+      ],
+      "correct": 1,
+      "explanation": "`&&` ikkala shart to'g'ri bo'lganda ishlaydi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-shart-006",
+      "step": "shart",
+      "language": "javascript",
+      "tags": [
+        "shart"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const yil = 1900;\nif (yil % 100 === 0 && yil % 400 !== 0) {\n  console.log(\"oddiy\");\n} else {\n  console.log(\"kabisa\");\n}",
+      "options": [
+        "kabisa",
+        "1900",
+        "oddiy",
+        "xato"
+      ],
+      "correct": 2,
+      "explanation": "1900 yil 100 ga bo'linadi, lekin 400 ga bo'linmaydi.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

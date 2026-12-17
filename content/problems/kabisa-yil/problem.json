@@ -1,0 +1,58 @@
+{
+  "slug": "kabisa-yil",
+  "title": "Kabisa yil",
+  "step": "shart",
+  "order": 1,
+  "difficulty": "medium",
+  "tags": [
+    "shart",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "kabisa_yil",
+    "javascript": "kabisaYil"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        2024
+      ],
+      "expected": true,
+      "sample": true
+    },
+    {
+      "args": [
+        1900
+      ],
+      "expected": false,
+      "sample": true
+    },
+    {
+      "args": [
+        2000
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        2023
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        2100
+      ],
+      "expected": false,
+      "secret": true
+    },
+    {
+      "args": [
+        1600
+      ],
+      "expected": true,
+      "secret": true
+    }
+  ]
+}

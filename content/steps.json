@@ -1,0 +1,32 @@
+[
+  {
+    "id": "asoslar",
+    "title": "Asoslar",
+    "about": "O'zgaruvchi, amal, return"
+  },
+  {
+    "id": "shart",
+    "title": "Shart",
+    "about": "if / else"
+  },
+  {
+    "id": "sikl",
+    "title": "Sikl",
+    "about": "for va while"
+  },
+  {
+    "id": "matn",
+    "title": "Matn",
+    "about": "Satrlar bilan ishlash"
+  },
+  {
+    "id": "royxat",
+    "title": "Ro'yxat / massiv",
+    "about": "Ro'yxatlar"
+  },
+  {
+    "id": "lugat",
+    "title": "Lug'at / obyekt",
+    "about": "Kalit-qiymat"
+  }
+]

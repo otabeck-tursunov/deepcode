@@ -1,0 +1,208 @@
+{
+  "slug": "jonli-python-2",
+  "kind": "live",
+  "title": "Sikl va Matn (Python)",
+  "language": "python",
+  "steps": [
+    "sikl",
+    "matn"
+  ],
+  "questions": [
+    {
+      "id": "py-sikl-101",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "s = 1\nfor i in range(1, 4):\n    s *= i + 1\nprint(s)",
+      "options": [
+        "6",
+        "12",
+        "24",
+        "120"
+      ],
+      "correct": 2,
+      "explanation": "s: 1·2 = 2, 2·3 = 6, 6·4 = 24.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-sikl-102",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "i = 5\nwhile i > 0:\n    i -= 2\nprint(i)",
+      "options": [
+        "0",
+        "-1",
+        "1",
+        "-2"
+      ],
+      "correct": 1,
+      "explanation": "i: 5, 3, 1, -1. -1 > 0 yolg'on, sikl to'xtaydi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-sikl-103",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "k = 0\nfor i in range(1, 11):\n    if i % 2 == 0 and i % 3 == 0:\n        k += 1\nprint(k)",
+      "options": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "correct": 0,
+      "explanation": "Faqat 6 ham 2 ga, ham 3 ga bo'linadi (12 oraliqdan tashqarida).",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-sikl-104",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "`range(2, 6)` nechta son beradi?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 3,
+      "explanation": "2, 3, 4, 5 — to'rtta. Oxirgi son kirmaydi.",
+      "seconds": 15
+    },
+    {
+      "id": "py-sikl-105",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "n = 20\nc = 0\nwhile n > 1:\n    n //= 3\n    c += 1\nprint(c)",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "6"
+      ],
+      "correct": 2,
+      "explanation": "20 → 6 → 2 → 0: uch marta bo'lindi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-matn-101",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "s = \"Dastur\"\nprint(s[0] + s[-1])",
+      "options": [
+        "Da",
+        "Dr",
+        "rD",
+        "Dt"
+      ],
+      "correct": 1,
+      "explanation": "Birinchi belgi D, oxirgisi r.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-matn-102",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "s = \"o'zbek tili\"\nprint(len(s))",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "9"
+      ],
+      "correct": 0,
+      "explanation": "Bo'shliq va tutuq belgisi ham belgi hisoblanadi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-matn-103",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "print(\"  salom \".strip().upper())",
+      "options": [
+        "  SALOM ",
+        "salom",
+        "SALOM ",
+        "SALOM"
+      ],
+      "correct": 3,
+      "explanation": "`strip()` chetdagi bo'shliqlarni olib tashlaydi, `upper()` katta harf qiladi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-matn-104",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "`\"A\" == \"a\"` natijasi qanday?",
+      "options": [
+        "True: farqlanmaydi",
+        "Xato beradi",
+        "False: katta-kichik harf farqlanadi",
+        "None"
+      ],
+      "correct": 2,
+      "explanation": "Katta va kichik harf — turli belgilar.",
+      "seconds": 15
+    },
+    {
+      "id": "py-matn-105",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "s = \"a-b-c\"\nprint(s.replace(\"-\", \"\"))",
+      "options": [
+        "a b c",
+        "abc",
+        "a-b-c",
+        "abc-"
+      ],
+      "correct": 1,
+      "explanation": "`replace` chiziqchalarni bo'sh matnga almashtiradi.",
+      "seconds": 20,
+      "verify": true
+    }
+  ]
+}

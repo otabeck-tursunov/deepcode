@@ -1,0 +1,208 @@
+{
+  "slug": "jonli-python-3",
+  "kind": "live",
+  "title": "Ro'yxat va Lug'at (Python)",
+  "language": "python",
+  "steps": [
+    "royxat",
+    "lugat"
+  ],
+  "questions": [
+    {
+      "id": "py-royxat-101",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "r = [3, 1, 2]\nr.append(r[0])\nprint(r)",
+      "options": [
+        "[3, 1, 2]",
+        "[3, 1, 2, 1]",
+        "[1, 2, 3]",
+        "[3, 1, 2, 3]"
+      ],
+      "correct": 3,
+      "explanation": "`r[0]` = 3, u oxiriga qo'shiladi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-royxat-102",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "r = [10, 20, 30, 40]\nprint(r[1:3])",
+      "options": [
+        "[10, 20]",
+        "[20, 30, 40]",
+        "[20, 30]",
+        "[10, 20, 30]"
+      ],
+      "correct": 2,
+      "explanation": "Kesim 1-indeksdan 3-indeksgacha, 3 kirmaydi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-royxat-103",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "r = [2, 4, 6]\nt = 0\nfor x in r:\n    if x > 3:\n        t += x\nprint(t)",
+      "options": [
+        "12",
+        "10",
+        "6",
+        "4"
+      ],
+      "correct": 1,
+      "explanation": "3 dan kattalar: 4 va 6. Yig'indi 10.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-royxat-104",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Ro'yxat uzunligi 5 bo'lsa, oxirgi element indeksi nechchi?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "-5"
+      ],
+      "correct": 0,
+      "explanation": "Indeks 0 dan boshlanadi: 0, 1, 2, 3, 4.",
+      "seconds": 15
+    },
+    {
+      "id": "py-royxat-105",
+      "step": "royxat",
+      "language": "python",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "a = [1, 2]\nb = a.copy()\nb.append(3)\nprint(len(a))",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "2"
+      ],
+      "correct": 3,
+      "explanation": "`copy()` nusxa yasaydi, `a` o'zgarmaydi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-lugat-101",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "d = {\"a\": 1, \"b\": 2}\ns = 0\nfor k in d:\n    s += d[k]\nprint(s)",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "ab"
+      ],
+      "correct": 2,
+      "explanation": "Sikl kalitlarni beradi, `d[k]` qiymatni: 1 + 2.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-lugat-102",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "d = {\"x\": 1}\nd[\"y\"] = d[\"x\"] + 1\nprint(d[\"y\"])",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "x"
+      ],
+      "correct": 1,
+      "explanation": "Yangi kalit \"y\" ga 1 + 1 = 2 yozildi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-lugat-103",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Mavjud kalitga qayta qiymat yozsak nima bo'ladi?",
+      "options": [
+        "Eski qiymat yangisiga almashadi",
+        "Ikkala qiymat saqlanadi",
+        "Xato beradi",
+        "Yangi kalit paydo bo'ladi"
+      ],
+      "correct": 0,
+      "explanation": "Lug'atda kalit takrorlanmaydi.",
+      "seconds": 15
+    },
+    {
+      "id": "py-lugat-104",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "sozlar = [\"a\", \"b\", \"a\", \"c\", \"a\"]\nd = {}\nfor s in sozlar:\n    d[s] = d.get(s, 0) + 1\nprint(d[\"a\"])",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "correct": 3,
+      "explanation": "\"a\" uch marta uchraydi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-lugat-105",
+      "step": "lugat",
+      "language": "python",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "d = {\"a\": 1}\nprint(\"b\" in d, \"a\" in d)",
+      "options": [
+        "True True",
+        "False False",
+        "False True",
+        "True False"
+      ],
+      "correct": 2,
+      "explanation": "`in` kalit borligini tekshiradi.",
+      "seconds": 20,
+      "verify": true
+    }
+  ]
+}

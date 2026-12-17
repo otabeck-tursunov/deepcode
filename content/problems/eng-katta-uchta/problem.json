@@ -1,0 +1,70 @@
+{
+  "slug": "eng-katta-uchta",
+  "title": "Uchta sondan eng kattasi",
+  "step": "shart",
+  "order": 2,
+  "difficulty": "easy",
+  "tags": [
+    "shart",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "eng_katta_uchta",
+    "javascript": "engKattaUchta"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        3,
+        9,
+        5
+      ],
+      "expected": 9,
+      "sample": true
+    },
+    {
+      "args": [
+        1,
+        2,
+        3
+      ],
+      "expected": 3,
+      "sample": true
+    },
+    {
+      "args": [
+        5,
+        5,
+        5
+      ],
+      "expected": 5
+    },
+    {
+      "args": [
+        -1,
+        -2,
+        -3
+      ],
+      "expected": -1
+    },
+    {
+      "args": [
+        10,
+        10,
+        2
+      ],
+      "expected": 10,
+      "secret": true
+    },
+    {
+      "args": [
+        0,
+        -4,
+        0
+      ],
+      "expected": 0,
+      "secret": true
+    }
+  ]
+}

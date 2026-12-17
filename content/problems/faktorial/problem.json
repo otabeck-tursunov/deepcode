@@ -1,0 +1,58 @@
+{
+  "slug": "faktorial",
+  "title": "Faktorial",
+  "step": "sikl",
+  "order": 2,
+  "difficulty": "easy",
+  "tags": [
+    "sikl",
+    "amallar"
+  ],
+  "fn": {
+    "python": "faktorial",
+    "javascript": "faktorial"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        5
+      ],
+      "expected": 120,
+      "sample": true
+    },
+    {
+      "args": [
+        3
+      ],
+      "expected": 6,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        10
+      ],
+      "expected": 3628800,
+      "secret": true
+    },
+    {
+      "args": [
+        12
+      ],
+      "expected": 479001600,
+      "secret": true
+    }
+  ]
+}

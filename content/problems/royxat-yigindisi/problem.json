@@ -1,0 +1,76 @@
+{
+  "slug": "royxat-yigindisi",
+  "title": "Ro'yxat yig'indisi",
+  "step": "royxat",
+  "order": 2,
+  "difficulty": "easy",
+  "tags": [
+    "royxat",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "royxat_yigindisi",
+    "javascript": "royxatYigindisi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": 6,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          10
+        ]
+      ],
+      "expected": 10,
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        [
+          -1,
+          1
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        [
+          5,
+          5,
+          5,
+          5
+        ]
+      ],
+      "expected": 20,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          -3,
+          -4,
+          -5
+        ]
+      ],
+      "expected": -12,
+      "secret": true
+    }
+  ]
+}

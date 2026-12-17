@@ -1,0 +1,66 @@
+{
+  "slug": "tub-son-mi",
+  "title": "Tub son",
+  "step": "sikl",
+  "order": 1,
+  "difficulty": "medium",
+  "tags": [
+    "sikl",
+    "qidirish",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "tub_son_mi",
+    "javascript": "tubSonMi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        7
+      ],
+      "expected": true,
+      "sample": true
+    },
+    {
+      "args": [
+        9
+      ],
+      "expected": false,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        2
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": false,
+      "secret": true
+    },
+    {
+      "args": [
+        97
+      ],
+      "expected": true,
+      "secret": true
+    },
+    {
+      "args": [
+        91
+      ],
+      "expected": false,
+      "secret": true
+    }
+  ]
+}

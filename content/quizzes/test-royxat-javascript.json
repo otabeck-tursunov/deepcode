@@ -1,0 +1,124 @@
+{
+  "slug": "test-royxat-javascript",
+  "title": "Ro'yxat / massiv: qadam testi (JavaScript)",
+  "step": "royxat",
+  "language": "javascript",
+  "questions": [
+    {
+      "id": "js-royxat-001",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const r = [4, 8, 1];\nconsole.log(r.length, r[0]);",
+      "options": [
+        "3 4",
+        "3 1",
+        "4 8",
+        "2 4"
+      ],
+      "correct": 0,
+      "explanation": "Uzunlik 3, birinchi element 4.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-royxat-002",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Massiv oxiriga element qo'shish usuli qaysi?",
+      "options": [
+        "append",
+        "push",
+        "add",
+        "insert"
+      ],
+      "correct": 1,
+      "explanation": "JavaScript'da `push`. `append` Python'da.",
+      "seconds": 20
+    },
+    {
+      "id": "js-royxat-003",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const r = [1, 2, 3];\nr.push(4);\nconsole.log(r[r.length - 1]);",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "undefined"
+      ],
+      "correct": 2,
+      "explanation": "`push` 4 ni oxiriga qo'shdi, oxirgi element — 4.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-royxat-004",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Bo'sh massivning `[0]` elementi nima?",
+      "options": [
+        "0",
+        "null",
+        "Xato beradi",
+        "undefined"
+      ],
+      "correct": 3,
+      "explanation": "JavaScript'da mavjud bo'lmagan indeks xato bermaydi, `undefined` qaytaradi.",
+      "seconds": 20
+    },
+    {
+      "id": "js-royxat-005",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const r = [5, 6, 7];\nlet s = 0;\nfor (const x of r) {\n  s += x;\n}\nconsole.log(s);",
+      "options": [
+        "18",
+        "7",
+        "11",
+        "56"
+      ],
+      "correct": 0,
+      "explanation": "5 + 6 + 7 = 18.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-royxat-006",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const a = [1, 2];\nconst b = a;\nb.push(9);\nconsole.log(a.length);",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "9"
+      ],
+      "correct": 1,
+      "explanation": "`b` va `a` bitta massiv, shuning uchun `a` ham uzaydi.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

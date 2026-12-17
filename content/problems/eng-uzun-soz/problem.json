@@ -1,0 +1,86 @@
+{
+  "slug": "eng-uzun-soz",
+  "title": "Eng uzun so'z",
+  "step": "royxat",
+  "order": 1,
+  "difficulty": "easy",
+  "tags": [
+    "royxat",
+    "matn",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "eng_uzun_soz",
+    "javascript": "engUzunSoz"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          "olma",
+          "anor",
+          "tarvuz"
+        ]
+      ],
+      "expected": "tarvuz",
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          "kod",
+          "bit"
+        ]
+      ],
+      "expected": "kod",
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": ""
+    },
+    {
+      "args": [
+        [
+          "a"
+        ]
+      ],
+      "expected": "a"
+    },
+    {
+      "args": [
+        [
+          "uy",
+          "hovli",
+          "ko'cha"
+        ]
+      ],
+      "expected": "ko'cha"
+    },
+    {
+      "args": [
+        [
+          "",
+          "",
+          "x"
+        ]
+      ],
+      "expected": "x",
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          "uzoq",
+          "yaqin",
+          "keyin"
+        ]
+      ],
+      "expected": "yaqin",
+      "secret": true
+    }
+  ]
+}

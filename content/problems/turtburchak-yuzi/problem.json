@@ -1,0 +1,64 @@
+{
+  "slug": "turtburchak-yuzi",
+  "title": "To'g'ri to'rtburchak yuzi",
+  "step": "asoslar",
+  "order": 2,
+  "difficulty": "easy",
+  "tags": [
+    "asoslar",
+    "amallar"
+  ],
+  "fn": {
+    "python": "turtburchak_yuzi",
+    "javascript": "turtburchakYuzi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        4,
+        5
+      ],
+      "expected": 20,
+      "sample": true
+    },
+    {
+      "args": [
+        1,
+        1
+      ],
+      "expected": 1,
+      "sample": true
+    },
+    {
+      "args": [
+        0,
+        10
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        7,
+        3
+      ],
+      "expected": 21
+    },
+    {
+      "args": [
+        100,
+        200
+      ],
+      "expected": 20000,
+      "secret": true
+    },
+    {
+      "args": [
+        1,
+        999
+      ],
+      "expected": 999,
+      "secret": true
+    }
+  ]
+}

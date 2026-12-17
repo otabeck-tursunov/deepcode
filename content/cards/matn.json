@@ -1,0 +1,220 @@
+[
+  {
+    "id": "py-matn-001",
+    "type": "term",
+    "language": "python",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "`len(\"salom\")` nima beradi?",
+    "back": "5 — belgilar soni. Bo'shliq ham belgi hisoblanadi."
+  },
+  {
+    "id": "py-matn-002",
+    "type": "term",
+    "language": "python",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Python matnini belgi bo'yicha o'zgartirib bo'ladimi?",
+    "back": "Yo'q. Matn o'zgarmas: `s[0] = \"S\"` xato beradi. Yangi matn yasash kerak."
+  },
+  {
+    "id": "py-matn-003",
+    "type": "output",
+    "language": "python",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "s = \"salom\"\nprint(s[0], s[-1])",
+    "back": "s m",
+    "explanation": "`s[0]` — birinchi, `s[-1]` — oxirgi belgi."
+  },
+  {
+    "id": "py-matn-004",
+    "type": "output",
+    "language": "python",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "s = \"Python\"\nprint(s[1:4])",
+    "back": "yth",
+    "explanation": "Kesim 1-indeksdan 4-indeksgacha, 4 kirmaydi."
+  },
+  {
+    "id": "py-matn-005",
+    "type": "blank",
+    "language": "python",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "s = \"salom\"\nprint(s.___())",
+    "back": "s = \"salom\"\nprint(s.upper())",
+    "explanation": "`upper()` katta harfga o'tkazadi."
+  },
+  {
+    "id": "py-matn-006",
+    "type": "blank",
+    "language": "python",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "soz = \"kod yozish\"\nprint(___(soz))",
+    "back": "soz = \"kod yozish\"\nprint(len(soz))",
+    "explanation": "Uzunlik: `len`."
+  },
+  {
+    "id": "js-matn-001",
+    "type": "term",
+    "language": "javascript",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "`\"salom\".length` nima beradi?",
+    "back": "5 — belgilar soni. Bo'shliq ham belgi hisoblanadi."
+  },
+  {
+    "id": "js-matn-002",
+    "type": "term",
+    "language": "javascript",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "`slice(1, 3)` nima qiladi?",
+    "back": "1-indeksdan 3-indeksgacha (3 kirmaydi) qismni qaytaradi. Asl matn o'zgarmaydi."
+  },
+  {
+    "id": "js-matn-003",
+    "type": "output",
+    "language": "javascript",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const s = \"salom\";\nconsole.log(s[0], s[s.length - 1]);",
+    "back": "s m",
+    "explanation": "Oxirgi belgi `length - 1` indeksda turadi."
+  },
+  {
+    "id": "js-matn-004",
+    "type": "output",
+    "language": "javascript",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const s = \"Python\";\nconsole.log(s.slice(1, 4));",
+    "back": "yth",
+    "explanation": "Kesim 1-indeksdan 4-indeksgacha, 4 kirmaydi."
+  },
+  {
+    "id": "js-matn-005",
+    "type": "blank",
+    "language": "javascript",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const s = \"salom\";\nconsole.log(s.___());",
+    "back": "const s = \"salom\";\nconsole.log(s.toUpperCase());",
+    "explanation": "`toUpperCase()` katta harfga o'tkazadi."
+  },
+  {
+    "id": "js-matn-006",
+    "type": "blank",
+    "language": "javascript",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const soz = \"kod yozish\";\nconsole.log(soz.___);",
+    "back": "const soz = \"kod yozish\";\nconsole.log(soz.length);",
+    "explanation": "Uzunlik: `length` (qavssiz xususiyat)."
+  },
+  {
+    "id": "cmp-matn-001",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "s = \"salom\"\nprint(len(s))",
+    "back": "const s = \"salom\";\nconsole.log(s.length);",
+    "explanation": "`len(s)` ↔ `s.length`."
+  },
+  {
+    "id": "cmp-matn-002",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "s = \"salom\"\nprint(s[0] + s[-1])",
+    "back": "const s = \"salom\";\nconsole.log(s[0] + s[s.length - 1]);",
+    "explanation": "JavaScript'da manfiy indeks yo'q: oxirgi belgi `length - 1`."
+  },
+  {
+    "id": "cmp-matn-003",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "console.log(\"Kod\".toUpperCase());",
+    "back": "print(\"Kod\".upper())",
+    "explanation": "`toUpperCase()` ↔ `upper()`."
+  },
+  {
+    "id": "cmp-matn-004",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "print(\"-\".join(\"a b c\".split(\" \")))",
+    "back": "console.log(\"a b c\".split(\" \").join(\"-\"));",
+    "explanation": "Pythonda `join` ajratgich matnning usuli, JavaScript'da ro'yxat (massiv) usuli."
+  },
+  {
+    "id": "cmp-matn-005",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "matn",
+    "tags": [
+      "matn"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "if \"oz\" in \"kod yozish\":\n    print(\"bor\")",
+    "back": "if (\"kod yozish\".includes(\"oz\")) {\n  console.log(\"bor\");\n}",
+    "explanation": "`in` ↔ `includes`."
+  }
+]

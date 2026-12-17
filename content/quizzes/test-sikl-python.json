@@ -1,0 +1,124 @@
+{
+  "slug": "test-sikl-python",
+  "title": "Sikl: qadam testi (Python)",
+  "step": "sikl",
+  "language": "python",
+  "questions": [
+    {
+      "id": "py-sikl-001",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "s = 0\nfor i in range(4):\n    s += i\nprint(s)",
+      "options": [
+        "10",
+        "4",
+        "6",
+        "3"
+      ],
+      "correct": 2,
+      "explanation": "`range(4)` — 0, 1, 2, 3. Yig'indi: 0 + 1 + 2 + 3 = 6.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-sikl-002",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "`range(5)` qaysi sonlarni beradi?",
+      "options": [
+        "1, 2, 3, 4, 5",
+        "0, 1, 2, 3, 4, 5",
+        "1, 2, 3, 4",
+        "0, 1, 2, 3, 4"
+      ],
+      "correct": 3,
+      "explanation": "Hisob 0 dan boshlanadi, oxirgi son kirmaydi.",
+      "seconds": 20
+    },
+    {
+      "id": "py-sikl-003",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "k = 0\nwhile k < 10:\n    k += 3\nprint(k)",
+      "options": [
+        "12",
+        "9",
+        "10",
+        "3"
+      ],
+      "correct": 0,
+      "explanation": "k: 0, 3, 6, 9, 12. `12 < 10` yolg'on, sikl to'xtaydi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-sikl-004",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Cheksiz sikl ko'pincha nimadan chiqadi?",
+      "options": [
+        "`range` ishlatilganidan",
+        "Shart hech qachon yolg'on bo'lmasligidan",
+        "`print` yozilganidan",
+        "Funksiya borligidan"
+      ],
+      "correct": 1,
+      "explanation": "`while` ichida shartni o'zgartiradigan qator unutilsa, sikl tugamaydi.",
+      "seconds": 20
+    },
+    {
+      "id": "py-sikl-005",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "t = \"\"\nfor i in range(1, 4):\n    t += str(i * i)\nprint(t)",
+      "options": [
+        "14",
+        "9",
+        "149",
+        "1 4 9"
+      ],
+      "correct": 2,
+      "explanation": "Kvadratlar 1, 4, 9 matn sifatida ketma-ket ulanadi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-sikl-006",
+      "step": "sikl",
+      "language": "python",
+      "tags": [
+        "sikl"
+      ],
+      "prompt": "Natija nima?",
+      "code": "n = 0\nfor i in range(10):\n    if i == 4:\n        break\n    n += 1\nprint(n)",
+      "options": [
+        "10",
+        "5",
+        "3",
+        "4"
+      ],
+      "correct": 3,
+      "explanation": "`i` 0, 1, 2, 3 da `n` oshadi, 4 da `break` siklni to'xtatadi.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

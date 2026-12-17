@@ -1,0 +1,58 @@
+{
+  "slug": "teskari-matn",
+  "title": "Teskari matn",
+  "step": "matn",
+  "order": 2,
+  "difficulty": "easy",
+  "tags": [
+    "matn",
+    "sikl"
+  ],
+  "fn": {
+    "python": "teskari_matn",
+    "javascript": "teskariMatn"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "salom"
+      ],
+      "expected": "molas",
+      "sample": true
+    },
+    {
+      "args": [
+        "a"
+      ],
+      "expected": "a",
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": ""
+    },
+    {
+      "args": [
+        "ab cd"
+      ],
+      "expected": "dc ba"
+    },
+    {
+      "args": [
+        "Python"
+      ],
+      "expected": "nohtyP",
+      "secret": true
+    },
+    {
+      "args": [
+        "12345"
+      ],
+      "expected": "54321",
+      "secret": true
+    }
+  ]
+}

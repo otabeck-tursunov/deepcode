@@ -1,0 +1,58 @@
+{
+  "slug": "bosh-harf-katta",
+  "title": "Bosh harflar katta",
+  "step": "matn",
+  "order": 2,
+  "difficulty": "medium",
+  "tags": [
+    "matn",
+    "sikl"
+  ],
+  "fn": {
+    "python": "bosh_harf_katta",
+    "javascript": "boshHarfKatta"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "salom DUNYO"
+      ],
+      "expected": "Salom Dunyo",
+      "sample": true
+    },
+    {
+      "args": [
+        "python"
+      ],
+      "expected": "Python",
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": ""
+    },
+    {
+      "args": [
+        "a b c"
+      ],
+      "expected": "A B C"
+    },
+    {
+      "args": [
+        "kOd YOZISH qiziq"
+      ],
+      "expected": "Kod Yozish Qiziq",
+      "secret": true
+    },
+    {
+      "args": [
+        "X"
+      ],
+      "expected": "X",
+      "secret": true
+    }
+  ]
+}

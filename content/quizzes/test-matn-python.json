@@ -1,0 +1,124 @@
+{
+  "slug": "test-matn-python",
+  "title": "Matn: qadam testi (Python)",
+  "step": "matn",
+  "language": "python",
+  "questions": [
+    {
+      "id": "py-matn-001",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "s = \"kitob\"\nprint(len(s))",
+      "options": [
+        "4",
+        "6",
+        "kitob",
+        "5"
+      ],
+      "correct": 3,
+      "explanation": "`len` belgilar sonini beradi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-matn-002",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Matnning birinchi belgisi qaysi indeksda?",
+      "options": [
+        "0",
+        "1",
+        "-1",
+        "len(s)"
+      ],
+      "correct": 0,
+      "explanation": "Indekslar noldan boshlanadi.",
+      "seconds": 20
+    },
+    {
+      "id": "py-matn-003",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "s = \"Salom\"\nprint(s.upper())",
+      "options": [
+        "salom",
+        "SALOM",
+        "Salom",
+        "sALOM"
+      ],
+      "correct": 1,
+      "explanation": "`upper()` hamma harfni katta qiladi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-matn-004",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "s = \"abcdef\"\nprint(s[2:5])",
+      "options": [
+        "bcde",
+        "cdef",
+        "cde",
+        "bcd"
+      ],
+      "correct": 2,
+      "explanation": "Kesim 2-indeksdan boshlab, 5-indeks kirmaydi: c, d, e.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-matn-005",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "`strip()` nima qiladi?",
+      "options": [
+        "Hamma bo'shliqni o'chiradi",
+        "Harflarni katta qiladi",
+        "Matnni teskari qiladi",
+        "Chetdagi bo'shliqlarni olib tashlaydi"
+      ],
+      "correct": 3,
+      "explanation": "Faqat boshi va oxiridagi bo'shliqlar olinadi.",
+      "seconds": 20
+    },
+    {
+      "id": "py-matn-006",
+      "step": "matn",
+      "language": "python",
+      "tags": [
+        "matn"
+      ],
+      "prompt": "Natija nima?",
+      "code": "print(\"a,b,c\".split(\",\")[1])",
+      "options": [
+        "b",
+        "a",
+        "c",
+        "a,b,c"
+      ],
+      "correct": 0,
+      "explanation": "`split(\",\")` ro'yxat beradi: a, b, c. 1-indeks — b.",
+      "seconds": 25,
+      "verify": true
+    }
+  ]
+}

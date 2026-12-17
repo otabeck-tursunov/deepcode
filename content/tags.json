@@ -1,0 +1,57 @@
+[
+  {
+    "id": "asoslar",
+    "title": "Asoslar",
+    "step": "asoslar"
+  },
+  {
+    "id": "amallar",
+    "title": "Amallar",
+    "step": "asoslar"
+  },
+  {
+    "id": "shart",
+    "title": "Shart",
+    "step": "shart"
+  },
+  {
+    "id": "chegara-holati",
+    "title": "Chegara holati",
+    "step": "shart"
+  },
+  {
+    "id": "sikl",
+    "title": "Sikl",
+    "step": "sikl"
+  },
+  {
+    "id": "yigindi",
+    "title": "Yig'indi",
+    "step": "sikl"
+  },
+  {
+    "id": "qidirish",
+    "title": "Qidirish",
+    "step": "sikl"
+  },
+  {
+    "id": "sanash",
+    "title": "Sanash",
+    "step": "sikl"
+  },
+  {
+    "id": "matn",
+    "title": "Matn",
+    "step": "matn"
+  },
+  {
+    "id": "royxat",
+    "title": "Ro'yxat",
+    "step": "royxat"
+  },
+  {
+    "id": "lugat",
+    "title": "Lug'at",
+    "step": "lugat"
+  }
+]

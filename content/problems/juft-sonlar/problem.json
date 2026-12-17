@@ -1,0 +1,90 @@
+{
+  "slug": "juft-sonlar",
+  "title": "Juft sonlar",
+  "step": "royxat",
+  "order": 1,
+  "difficulty": "medium",
+  "tags": [
+    "royxat",
+    "shart"
+  ],
+  "fn": {
+    "python": "juft_sonlar",
+    "javascript": "juftSonlar"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      ],
+      "expected": [
+        2,
+        4,
+        6
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "expected": [],
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": []
+    },
+    {
+      "args": [
+        [
+          0,
+          8
+        ]
+      ],
+      "expected": [
+        0,
+        8
+      ]
+    },
+    {
+      "args": [
+        [
+          7,
+          10,
+          13,
+          16
+        ]
+      ],
+      "expected": [
+        10,
+        16
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          2
+        ]
+      ],
+      "expected": [
+        2
+      ],
+      "secret": true
+    }
+  ]
+}

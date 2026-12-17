@@ -1,0 +1,208 @@
+[
+  {
+    "id": "py-asoslar-001",
+    "type": "term",
+    "language": "python",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "`print` va `return` farqi nima?",
+    "back": "`print` natijani faqat ekranga chiqaradi. `return` qiymatni funksiyadan qaytaradi va uni boshqa joyda ishlatish mumkin."
+  },
+  {
+    "id": "py-asoslar-002",
+    "type": "term",
+    "language": "python",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "`//` va `%` nima qiladi?",
+    "back": "`//` — butun bo'linma, `%` — qoldiq.",
+    "code": "print(17 // 5, 17 % 5)  # 3 2"
+  },
+  {
+    "id": "py-asoslar-003",
+    "type": "output",
+    "language": "python",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "a = 7\nb = 2\nprint(a // b, a % b)",
+    "back": "3 1",
+    "explanation": "`7 // 2` — butun bo'linma 3, `7 % 2` — qoldiq 1."
+  },
+  {
+    "id": "py-asoslar-004",
+    "type": "output",
+    "language": "python",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "x = 3\nx = x * 2 + 1\nprint(x)",
+    "back": "7",
+    "explanation": "Avval o'ng tomon hisoblanadi: 3 * 2 + 1 = 7, keyin natija yana `x` ga yoziladi."
+  },
+  {
+    "id": "py-asoslar-005",
+    "type": "blank",
+    "language": "python",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "def kvadrat(n):\n    ___ n * n\n\nprint(kvadrat(4))",
+    "back": "def kvadrat(n):\n    return n * n\n\nprint(kvadrat(4))",
+    "explanation": "Natijani qaytarish uchun `return` kerak."
+  },
+  {
+    "id": "py-asoslar-006",
+    "type": "blank",
+    "language": "python",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "narx = 1500\nmiqdor = 4\nprint(narx ___ miqdor)",
+    "back": "narx = 1500\nmiqdor = 4\nprint(narx * miqdor)",
+    "explanation": "Ko'paytirish belgisi `*`."
+  },
+  {
+    "id": "js-asoslar-001",
+    "type": "term",
+    "language": "javascript",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "`let` va `const` farqi nima?",
+    "back": "`let` bilan e'lon qilingan qiymatni keyin o'zgartirish mumkin, `const` bilan e'lon qilinganini esa yo'q."
+  },
+  {
+    "id": "js-asoslar-002",
+    "type": "term",
+    "language": "javascript",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "JavaScript'da butun bo'linmani qanday olamiz?",
+    "back": "`Math.floor(a / b)` — bo'linmani pastga yaxlitlaymiz. Qoldiq uchun `%`.",
+    "code": "console.log(Math.floor(17 / 5), 17 % 5);  // 3 2"
+  },
+  {
+    "id": "js-asoslar-003",
+    "type": "output",
+    "language": "javascript",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "let a = 7;\nlet b = 2;\nconsole.log(Math.floor(a / b), a % b);",
+    "back": "3 1",
+    "explanation": "`Math.floor(7 / 2)` — 3, `7 % 2` — 1."
+  },
+  {
+    "id": "js-asoslar-004",
+    "type": "output",
+    "language": "javascript",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "let x = 3;\nx = x * 2 + 1;\nconsole.log(x);",
+    "back": "7",
+    "explanation": "Avval o'ng tomon hisoblanadi: 3 * 2 + 1 = 7, keyin natija yana `x` ga yoziladi."
+  },
+  {
+    "id": "js-asoslar-005",
+    "type": "blank",
+    "language": "javascript",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "function kvadrat(n) {\n  ___ n * n;\n}\nconsole.log(kvadrat(4));",
+    "back": "function kvadrat(n) {\n  return n * n;\n}\nconsole.log(kvadrat(4));",
+    "explanation": "Natijani qaytarish uchun `return` kerak."
+  },
+  {
+    "id": "js-asoslar-006",
+    "type": "blank",
+    "language": "javascript",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const narx = 1500;\nconst miqdor = 4;\nconsole.log(narx ___ miqdor);",
+    "back": "const narx = 1500;\nconst miqdor = 4;\nconsole.log(narx * miqdor);",
+    "explanation": "Ko'paytirish belgisi `*`."
+  },
+  {
+    "id": "cmp-asoslar-001",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "x = 5\nprint(x * 2)",
+    "back": "let x = 5;\nconsole.log(x * 2);",
+    "explanation": "Python'da `=` yetarli, JavaScript'da `let` yoki `const` yoziladi va qator oxirida `;` qo'yiladi."
+  },
+  {
+    "id": "cmp-asoslar-002",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "function qosh(a, b) {\n  return a + b;\n}\n\nconsole.log(qosh(2, 3));",
+    "back": "def qosh(a, b):\n    return a + b\n\nprint(qosh(2, 3))",
+    "explanation": "Pythonda `def` va ikki nuqta, tana to'rt bo'shliq bilan suriladi. JavaScript'da `function` va figurali qavs."
+  },
+  {
+    "id": "cmp-asoslar-003",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "print(17 // 5)",
+    "back": "console.log(Math.floor(17 / 5));",
+    "explanation": "Python'dagi `//` o'rniga JavaScript'da `Math.floor` ishlatiladi."
+  },
+  {
+    "id": "cmp-asoslar-004",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "asoslar",
+    "tags": [
+      "asoslar"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "ism = \"Ali\"\nprint(\"Salom,\", ism)",
+    "back": "const ism = \"Ali\";\nconsole.log(\"Salom,\", ism);",
+    "explanation": "Ekranga chiqarish: `print` ↔ `console.log`."
+  }
+]

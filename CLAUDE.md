@@ -1,0 +1,24 @@
+# Deepcode — loyiha qoidalari
+
+Asosiy hujjat: `SPEC.md`. Hozir **1- va 2-bosqich** bajarilgan; keyingi bosqichga tasdiqsiz o'tilmaydi.
+
+- Monorepo: `client` (React+Vite+Tailwind), `server` (Express+pg), `content` (masalalar), `scripts`.
+- Loyiha nomi faqat `client/src/config.js` da.
+- Chiqarilgan `slug` va `id` o'zgartirilmaydi.
+- `secret` testlar, `solution` fayllari va quiz javoblari brauzerga chiqmaydi (`server/src/services/content.js`).
+- Yangi kutubxona qo'shishdan oldin sabab aytiladi va ruxsat so'raladi.
+- Tekshiruv: `npm test` va `npm run check:content`.
+- `judge/` alohida paket (npm workspace'ga kirmaydi), uning muhitida baza manzili va maxfiy kalitlar bo'lmaydi. Testi: `cd judge && npm test`.
+
+## Holat (davom ettirish uchun)
+- 1–5-bosqich bajarilgan va sinalgan. Hamma 5 bosqich bajarilgan. Qolgan: haqiqiy Telegram bot bilan sinash, QR'ni telefon kamerasida skanerlab ko'rish, deploy (Render) va 16-bo'lim.
+- Dizayn: Inter + JetBrains Mono, ranglar tizimi `client/src/index.css`, ikonlar `components/Icons.jsx`. Bo'lim nomi "Kartochkalar" emas, **Takrorlash** (`/takrorlash`). Profil doim o'ngda.
+- 3-bosqich: o'quv yo'li (`/yol`), darslar (ishga tushiriladigan kod, `/dars/:qadam?til=`), takrorlash (ts-fsrs; "Bilmadim" 10 daqiqadan keyin shu kuni qaytadi), kunlik quiz, mashq, qadam testi (70%), "Bugun". Kontent: 12 dars, 100 kartochka, 72 savol; `check:content` ularni haqiqatan ishga tushirib tekshiradi.
+- Kunlik quiz savollari hamma uchun bir xil (spetsifikatsiya), shuning uchun Python o'quvchiga JavaScript savol tushishi mumkin; savolda til belgisi ko'rsatiladi.
+- Mahalliy muhit: PostgreSQL `C:\development\tools\pg` (`node start.mjs`), judge: `cd judge; $env:JUDGE_TOKEN="local-judge-token"; npm start`. `.env` dagi `APP_ORIGIN` Vite porti bilan bir xil bo'lishi shart (CSP).
+- 4-bosqich: jonli quiz. Xonalar **server xotirasida** turadi (`server/src/services/liveRoom.js`, `liveRegistry.js`, `sockets/live.js`): dars paytida deploy qilinmaydi. 6 ta jonli quiz (`content/quizzes/jonli-*.json`, har biri 10 savol). Duel: 2–4 kishi, ball yo'q, g'alaba soni profilda. Sinf: ustoz ochadi, ball faqat guruh reytingiga (qatnashish 5, 1–3-o'rin 15/10/5, kamida 4 o'yinchi bilan). Sinov: `server/test/live.test.js` (10 o'yinchili simulyatsiya; `LIVE_REVEAL_PAUSE_MS`, `LIVE_HOST_AWAY_MS` bilan tezlashtiriladi).
+- Hali yo'q (5-bosqichda): ustoz paneli, vazifalar, jadval, QR kod (kutubxona kerak, ruxsat so'raladi), Telegram.
+- Loyiha nomi **Deepcode** (`client/src/config.js`). Kalendar: oy bloklari (`client/src/lib/calendar.js`, testlanadi), 365 kun, kelajak kunlar yo'q. Profil rasmi (`users.avatar`, klientda 256 px ga kichraytiriladi, serverda magic-byte tekshiruvi) va bio. Telegram: bot orqali kirish (`services/telegram.js`, `routes/telegram.js`, soxta Telegram bilan test).
+- 5-bosqich: ustoz paneli (`server/src/routes/teacher.js`, `services/assignments.js`; sahifalar `client/src/pages/teacher/`). Ustoz faqat **o'z guruhini** ko'radi, begona guruh va mustaqil o'rganuvchi uchun 404. Vazifa: masala / qadam / kartochka to'plami; muddatida (oldin bajarilgani ham) 15 ball faqat guruh reytingiga. Eslatmalar (`services/reminders.js`): kartochkalar kuniga bir marta 10:00–20:00 (Toshkent, `REMINDER_HOUR`), vazifa muddatidan 24 soat oldin; `users.notify` bilan o'chiriladi. Sinov: `server/test/teacher.test.js`.
+- QR kod: `client/src/components/QrCode.jsx` (`qrcode-generator`, oddiy SVG, doim qora-oq). Guruh havolasi (kichik va proyektor) va jonli quiz xonasida ishlatiladi.
+- Deploy tayyorgarligi: `render.yaml` (web, judge, baza), `/api/health`, README'da yo'riqnoma. **Navbatdagi ish:** loyiha hali git repozitoriysi emas; Render faqat `otabek.log@gmail.com` akkauntida ishlatiladi (`otabecktursunov` limiti tugagan, Render konnektori o'sha akkauntga ulangan). Foydalanuvchi yo'lni tanlashi kerak: (1) GitHub'ga private repo + Render Blueprint'ni o'zi bosadi, (2) konnektorni almashtirish, (3) Chrome kengaytmasi orqali. Telegram bot `@deep_code_sign_bot` `.env` da; token suhbatda ochiq yozilgan, BotFather'da `/revoke` qilinishi kerak.

@@ -1,0 +1,208 @@
+{
+  "slug": "jonli-javascript-3",
+  "kind": "live",
+  "title": "Massiv va Obyekt (JavaScript)",
+  "language": "javascript",
+  "steps": [
+    "royxat",
+    "lugat"
+  ],
+  "questions": [
+    {
+      "id": "js-royxat-101",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const r = [3, 1, 2];\nr.push(r[0]);\nconsole.log(r.join(\",\"));",
+      "options": [
+        "3,1,2",
+        "3,1,2,1",
+        "1,2,3",
+        "3,1,2,3"
+      ],
+      "correct": 3,
+      "explanation": "`r[0]` = 3, u oxiriga qo'shiladi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-royxat-102",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const r = [10, 20, 30, 40];\nconsole.log(r.slice(1, 3).join(\",\"));",
+      "options": [
+        "10,20",
+        "20,30,40",
+        "20,30",
+        "10,20,30"
+      ],
+      "correct": 2,
+      "explanation": "`slice(1, 3)` — 1-indeksdan 3-indeksgacha, 3 kirmaydi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-royxat-103",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const r = [2, 4, 6];\nlet t = 0;\nfor (const x of r) {\n  if (x > 3) t += x;\n}\nconsole.log(t);",
+      "options": [
+        "12",
+        "10",
+        "6",
+        "4"
+      ],
+      "correct": 1,
+      "explanation": "3 dan kattalar: 4 va 6. Yig'indi 10.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-royxat-104",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Massiv uzunligi 5 bo'lsa, oxirgi element indeksi nechchi?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "-5"
+      ],
+      "correct": 0,
+      "explanation": "Indeks 0 dan boshlanadi: 0, 1, 2, 3, 4.",
+      "seconds": 15
+    },
+    {
+      "id": "js-royxat-105",
+      "step": "royxat",
+      "language": "javascript",
+      "tags": [
+        "royxat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const a = [1, 2];\nconst b = a.slice();\nb.push(3);\nconsole.log(a.length);",
+      "options": [
+        "3",
+        "1",
+        "0",
+        "2"
+      ],
+      "correct": 3,
+      "explanation": "`slice()` nusxa yasaydi, `a` o'zgarmaydi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-lugat-101",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const d = { a: 1, b: 2 };\nlet s = 0;\nfor (const k in d) {\n  s += d[k];\n}\nconsole.log(s);",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "ab"
+      ],
+      "correct": 2,
+      "explanation": "Sikl kalitlarni beradi, `d[k]` qiymatni: 1 + 2.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-lugat-102",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const d = { x: 1 };\nd[\"y\"] = d[\"x\"] + 1;\nconsole.log(d[\"y\"]);",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "x"
+      ],
+      "correct": 1,
+      "explanation": "Yangi kalit \"y\" ga 1 + 1 = 2 yozildi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-lugat-103",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Mavjud kalitga qayta qiymat yozsak nima bo'ladi?",
+      "options": [
+        "Eski qiymat yangisiga almashadi",
+        "Ikkala qiymat saqlanadi",
+        "Xato beradi",
+        "Yangi kalit paydo bo'ladi"
+      ],
+      "correct": 0,
+      "explanation": "Obyektda kalit takrorlanmaydi.",
+      "seconds": 15
+    },
+    {
+      "id": "js-lugat-104",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const sozlar = [\"a\", \"b\", \"a\", \"c\", \"a\"];\nconst d = {};\nfor (const s of sozlar) {\n  d[s] = (d[s] || 0) + 1;\n}\nconsole.log(d[\"a\"]);",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "correct": 3,
+      "explanation": "\"a\" uch marta uchraydi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-lugat-105",
+      "step": "lugat",
+      "language": "javascript",
+      "tags": [
+        "lugat"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const d = { a: 1 };\nconsole.log(\"b\" in d, \"a\" in d);",
+      "options": [
+        "true true",
+        "false false",
+        "false true",
+        "true false"
+      ],
+      "correct": 2,
+      "explanation": "`in` kalit borligini tekshiradi.",
+      "seconds": 20,
+      "verify": true
+    }
+  ]
+}

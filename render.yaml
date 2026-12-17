@@ -1,0 +1,47 @@
+# Render Blueprint: web (Express + klient), judge (Deno bilan kodni tekshirish) va PostgreSQL.
+# Bepul rejalar faqat sinov uchun (SPEC 16-bo'lim): haqiqiy foydalanuvchilar kirishidan oldin
+# web va bazani pullik rejaga o'tkazing, judge uchun kamida 1 GB xotira (Standard) tanlang.
+databases:
+  - name: deepcode-db
+    plan: free            # bepul baza 30 kundan keyin o'chadi: haqiqiy foydalanishdan oldin "basic" ga o'ting
+    databaseName: deepcode
+
+services:
+  - type: web
+    name: deepcode-web
+    runtime: node
+    plan: free            # real foydalanuvchilar uchun: starter yoki yuqori
+    buildCommand: npm ci && npm run build
+    startCommand: npm run migrate && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase: { name: deepcode-db, property: connectionString }
+      - key: JWT_SECRET
+        generateValue: true
+      - key: JUDGE_TOKEN
+        fromService: { type: web, name: deepcode-judge, envVarKey: JUDGE_TOKEN }
+      - key: JUDGE_URL           # judge birinchi deploydan keyin: https://deepcode-judge.onrender.com
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN  # BotFather bergan token
+        sync: false
+      - key: TELEGRAM_BOT_USERNAME
+        sync: false
+
+  - type: web
+    name: deepcode-judge
+    runtime: node
+    rootDir: judge           # alohida paket, workspace'ga kirmaydi
+    plan: free               # real: Standard (1 GB), Python jarayoni 175 MB oladi
+    buildCommand: npm ci
+    startCommand: node server.mjs
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.12.0
+      - key: JUDGE_TOKEN     # faqat shu kalit: baza manzili va boshqa sirlar judge'da yo'q
+        generateValue: true

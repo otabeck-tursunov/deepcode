@@ -1,0 +1,58 @@
+{
+  "slug": "palindrom-mi",
+  "title": "Palindrom",
+  "step": "matn",
+  "order": 1,
+  "difficulty": "medium",
+  "tags": [
+    "matn",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "palindrom_mi",
+    "javascript": "palindromMi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "Ana"
+      ],
+      "expected": true,
+      "sample": true
+    },
+    {
+      "args": [
+        "salom"
+      ],
+      "expected": false,
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "a b a"
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "Madam"
+      ],
+      "expected": true,
+      "secret": true
+    },
+    {
+      "args": [
+        "ab cc ba x"
+      ],
+      "expected": false,
+      "secret": true
+    }
+  ]
+}
