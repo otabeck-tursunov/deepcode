@@ -165,8 +165,10 @@ export default function Problem() {
           <div className="flex flex-col gap-3">
             <h2 className={`flex items-center gap-2 !text-lg ${tone === "ok" ? "text-ok-text" : tone === "bad" ? "text-bad-text" : "text-warn-text"}`}><Icon name={icon} size={20} />{label}</h2>
             {run.status === "time_limit" && <p className="text-sm">Cheksiz sikl bo'lishi mumkin.</p>}
-            {run.status === "wrong_answer" && test && (silent ? <p className="text-sm">Funksiya hech narsa qaytarmadi. <code>return</code> yozdingizmi?</p> : (
-              <pre className="pre"><span className="text-muted">Kirish     </span>{test.args.map(show).join(", ")}{"\n"}<span className="text-muted">Kutilgan   </span>{show(test.expected)}{"\n"}<span className="text-muted">Sizniki    </span>{show(bad.value)}</pre>))}
+            {run.status === "wrong_answer" && test && (<>
+              <pre className="pre"><span className="text-muted">Kirish     </span>{test.args.map(show).join(", ")}{"\n"}<span className="text-muted">Kutilgan   </span>{show(test.expected)}{"\n"}<span className="text-muted">Sizniki    </span>{show(bad.value)}</pre>
+              {silent && <p className="text-sm">Funksiya hech narsa qaytarmadi ({language === "python" ? "None" : "null/undefined"}). <code>return</code> yozdingizmi va <b>barcha holatda</b>, jumladan bo'sh kirishda ham, qiymat qaytaryaptimi?</p>}
+            </>)}
             {run.status === "runtime_error" && bad && (() => { const e = explainError(bad.noFunction ? `NameError: ${bad.error}` : bad.error); return (
               <div className="flex flex-col gap-2"><p className="text-sm">{bad.line ? <b>{bad.line}-qatorda: </b> : null}{bad.noFunction ? `«${bad.error}» nomli funksiya topilmadi. Funksiya nomini o'zgartirmang.` : e.uz}</p><pre className="pre !text-xs">{e.original}</pre></div>); })()}
             {run.status === "accepted" && <p className="text-sm">Barcha {run.kind === "check" ? "namuna" : "ochiq"} testlardan o'tdi <span className="text-muted tabular-nums">({run.results.length}/{run.tests.length})</span>.</p>}
