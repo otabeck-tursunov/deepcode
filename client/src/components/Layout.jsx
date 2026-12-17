@@ -8,6 +8,7 @@ import Avatar from "./Avatar.jsx";
 // Profil — doim o'ng tomonda: kompyuterda sarlavhaning o'ngida, telefonda pastki menyuning oxirida.
 const MAIN = [["/bugun", "Bugun", "today"], ["/masalalar", "Masalalar", "code"], ["/takrorlash", "Takrorlash", "repeat"], ["/reyting", "Reyting", "trophy"]];
 const TEACHER = ["/guruhlar", "Guruhlar", "users"];
+const ADMIN = ["/admin", "Admin", "shield"];
 
 function toggleTheme() {
   const dark = document.documentElement.classList.toggle("dark");
@@ -48,6 +49,7 @@ function UserMenu({ user, logout }) {
             <p className="truncate text-xs text-muted">{user.username.toUpperCase()}</p>
           </div>
           <Link role="menuitem" to="/profil" onClick={() => setOpen(false)} className="flex items-center gap-2 px-4 py-2.5 text-sm hover:bg-sunken"><Icon name="user" size={16} />Profil</Link>
+          {user.role === "admin" && <Link role="menuitem" to="/admin" onClick={() => setOpen(false)} className="flex items-center gap-2 px-4 py-2.5 text-sm hover:bg-sunken"><Icon name="shield" size={16} />Admin</Link>}
           <button role="menuitem" className="flex w-full items-center gap-2 px-4 py-2.5 text-left text-sm hover:bg-sunken"
             onClick={async () => { setOpen(false); await logout(); nav("/"); }}><Icon name="logout" size={16} />Chiqish</button>
         </div>
@@ -59,8 +61,10 @@ function UserMenu({ user, logout }) {
 export default function Layout() {
   const { user, logout } = useAuth();
   const isTeacher = ["teacher", "admin"].includes(user?.role);
-  const main = isTeacher ? [...MAIN, TEACHER] : MAIN;
-  const mobile = [...main, ["/profil", "Profil", "user"]];
+  const isAdmin = user?.role === "admin";
+  const main = [...MAIN, ...(isTeacher ? [TEACHER] : []), ...(isAdmin ? [ADMIN] : [])];
+  // Telefonda pastki menyu 5–6 ta tugma: Admin havolasi profil menyusida
+  const mobile = [...MAIN, ...(isTeacher ? [TEACHER] : []), ["/profil", "Profil", "user"]];
   const link = ({ isActive }) => `rounded-lg px-3 py-2 text-sm font-medium transition-colors ${isActive ? "bg-brand-soft text-brand-text" : "text-muted hover:bg-sunken hover:text-ink"}`;
   return (
     <div className="flex min-h-screen flex-col">
@@ -77,7 +81,7 @@ export default function Layout() {
         </div>
       </header>
       <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 pb-28 md:pb-10"><Outlet /></main>
-      <nav className={`fixed inset-x-0 bottom-0 z-20 grid ${isTeacher ? "grid-cols-6" : "grid-cols-5"} border-t border-line bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden`} aria-label="Pastki menyu">
+      <nav className={`fixed inset-x-0 bottom-0 z-20 grid ${mobile.length === 6 ? "grid-cols-6" : "grid-cols-5"} border-t border-line bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden`} aria-label="Pastki menyu">
         {mobile.map(([to, t, icon]) => (
           <NavLink key={to} to={to} className={({ isActive }) => `flex min-h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${isActive ? "text-brand-text" : "text-muted"}`}>
             {({ isActive }) => (<><span className={`grid h-7 w-12 place-items-center rounded-full transition-colors ${isActive ? "bg-brand-soft" : ""}`}><Icon name={icon} size={20} strokeWidth={isActive ? 2.1 : 1.75} /></span>{t}</>)}
