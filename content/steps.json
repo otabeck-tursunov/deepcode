@@ -28,5 +28,25 @@
     "id": "lugat",
     "title": "Lug'at / obyekt",
     "about": "Kalit-qiymat"
+  },
+  {
+    "id": "funksiya",
+    "title": "Funksiyalar",
+    "about": "Yordamchi funksiya, standart parametr"
+  },
+  {
+    "id": "matritsa",
+    "title": "Ichma-ich ro'yxatlar",
+    "about": "Matritsa va jadvallar"
+  },
+  {
+    "id": "toplam",
+    "title": "To'plam va juftliklar",
+    "about": "Set, noyob elementlar"
+  },
+  {
+    "id": "rekursiya",
+    "title": "Rekursiya",
+    "about": "Funksiya o'zini chaqiradi"
   }
 ]

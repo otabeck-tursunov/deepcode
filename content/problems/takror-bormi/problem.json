@@ -1,0 +1,85 @@
+{
+  "slug": "takror-bormi",
+  "title": "Takrorlanuvchi element bormi",
+  "step": "toplam",
+  "order": 2,
+  "difficulty": "easy",
+  "tags": [
+    "toplam",
+    "royxat",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "takror_bormi",
+    "javascript": "takrorBormi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          1
+        ]
+      ],
+      "expected": true,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": false,
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        [
+          7
+        ]
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        [
+          5,
+          5
+        ]
+      ],
+      "expected": true,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          10
+        ]
+      ],
+      "expected": true,
+      "secret": true
+    }
+  ]
+}

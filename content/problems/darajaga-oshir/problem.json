@@ -1,0 +1,62 @@
+{
+  "slug": "darajaga-oshir",
+  "title": "Darajaga oshirish",
+  "step": "funksiya",
+  "order": 2,
+  "difficulty": "easy",
+  "tags": [
+    "funksiya",
+    "amallar"
+  ],
+  "fn": {
+    "python": "darajaga_oshir",
+    "javascript": "darajagaOshir"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        3
+      ],
+      "expected": 9,
+      "sample": true
+    },
+    {
+      "args": [
+        2,
+        10
+      ],
+      "expected": 1024,
+      "sample": true
+    },
+    {
+      "args": [
+        5,
+        0
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        4,
+        3
+      ],
+      "expected": 64
+    },
+    {
+      "args": [
+        7
+      ],
+      "expected": 49,
+      "secret": true
+    },
+    {
+      "args": [
+        1,
+        100
+      ],
+      "expected": 1,
+      "secret": true
+    }
+  ]
+}

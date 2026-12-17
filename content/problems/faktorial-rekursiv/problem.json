@@ -1,0 +1,58 @@
+{
+  "slug": "faktorial-rekursiv",
+  "title": "Faktorial (rekursiya)",
+  "step": "rekursiya",
+  "order": 1,
+  "difficulty": "easy",
+  "tags": [
+    "rekursiya",
+    "amallar"
+  ],
+  "fn": {
+    "python": "faktorial_rekursiv",
+    "javascript": "faktorialRekursiv"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        5
+      ],
+      "expected": 120,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 1,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        10
+      ],
+      "expected": 3628800
+    },
+    {
+      "args": [
+        12
+      ],
+      "expected": 479001600,
+      "secret": true
+    },
+    {
+      "args": [
+        15
+      ],
+      "expected": 1307674368000,
+      "secret": true
+    }
+  ]
+}

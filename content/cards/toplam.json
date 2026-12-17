@@ -1,0 +1,206 @@
+[
+  {
+    "id": "py-toplam-001",
+    "type": "term",
+    "language": "python",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "`set([1, 1, 2])` nima beradi?",
+    "back": "`{1, 2}`: takrorlar olib tashlanadi. Tartib kafolatlanmaydi."
+  },
+  {
+    "id": "py-toplam-002",
+    "type": "term",
+    "language": "python",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bo'sh to'plam qanday yaratiladi?",
+    "back": "`set()`. `{}` esa bo'sh **lug'at**."
+  },
+  {
+    "id": "py-toplam-003",
+    "type": "output",
+    "language": "python",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "s = set([3, 1, 3, 2])\nprint(len(s))",
+    "back": "3",
+    "explanation": "Noyob elementlar: 3, 1, 2."
+  },
+  {
+    "id": "py-toplam-004",
+    "type": "output",
+    "language": "python",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(sorted(a & b))",
+    "back": "[2, 3]",
+    "explanation": "`&` — kesishma: ikkalasida bor elementlar. Natija tartiblab chiqarildi."
+  },
+  {
+    "id": "py-toplam-005",
+    "type": "blank",
+    "language": "python",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "s = set()\ns.___(5)\nprint(5 in s)",
+    "back": "s = set()\ns.add(5)\nprint(5 in s)",
+    "explanation": "To'plamga element `add` bilan qo'shiladi."
+  },
+  {
+    "id": "py-toplam-006",
+    "type": "blank",
+    "language": "python",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "a = {1, 2}\nb = {2, 3}\nprint(len(a ___ b))",
+    "back": "a = {1, 2}\nb = {2, 3}\nprint(len(a | b))",
+    "explanation": "`|` — birlashma: 1, 2, 3 — uchta element."
+  },
+  {
+    "id": "js-toplam-001",
+    "type": "term",
+    "language": "javascript",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "`new Set([1, 1, 2]).size` nima beradi?",
+    "back": "`2`: takrorlar olib tashlanadi. Elementlar soni `size` xususiyatida (`length` emas)."
+  },
+  {
+    "id": "js-toplam-002",
+    "type": "term",
+    "language": "javascript",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "To'plamda element borligini qanday tekshiramiz?",
+    "back": "`to'plam.has(element)`. Massivdagi `includes` o'rniga `has` tezroq."
+  },
+  {
+    "id": "js-toplam-003",
+    "type": "output",
+    "language": "javascript",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const s = new Set([3, 1, 3, 2]);\nconsole.log(s.size);",
+    "back": "3",
+    "explanation": "Noyob elementlar: 3, 1, 2."
+  },
+  {
+    "id": "js-toplam-004",
+    "type": "output",
+    "language": "javascript",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const a = new Set([1, 2, 3]);\nconst b = new Set([2, 3, 4]);\nconsole.log([...a].filter((x) => b.has(x)).join(\",\"));",
+    "back": "2,3",
+    "explanation": "Kesishma: `a` ning `b` da ham bor elementlari."
+  },
+  {
+    "id": "js-toplam-005",
+    "type": "blank",
+    "language": "javascript",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const s = new Set();\ns.___(5);\nconsole.log(s.has(5));",
+    "back": "const s = new Set();\ns.add(5);\nconsole.log(s.has(5));",
+    "explanation": "To'plamga element `add` bilan qo'shiladi."
+  },
+  {
+    "id": "js-toplam-006",
+    "type": "blank",
+    "language": "javascript",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const a = new Set([1, 2]);\nconsole.log(a.___);",
+    "back": "const a = new Set([1, 2]);\nconsole.log(a.size);",
+    "explanation": "To'plam o'lchami `size` xususiyatida, `length` emas."
+  },
+  {
+    "id": "cmp-toplam-001",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "print(len(set([1, 2, 2, 3, 3])))",
+    "back": "console.log(new Set([1, 2, 2, 3, 3]).size);",
+    "explanation": "`len(set(...))` ↔ `new Set(...).size`."
+  },
+  {
+    "id": "cmp-toplam-002",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "s = {1, 2, 3}\nif 2 in s:\n    print(\"bor\")",
+    "back": "const s = new Set([1, 2, 3]);\nif (s.has(2)) {\n  console.log(\"bor\");\n}",
+    "explanation": "`in` ↔ `has`."
+  },
+  {
+    "id": "cmp-toplam-003",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "a = {1, 2, 3}\nb = {3, 4}\nprint(len(a | b))",
+    "back": "const a = new Set([1, 2, 3]);\nconst b = new Set([3, 4]);\nconsole.log(new Set([...a, ...b]).size);",
+    "explanation": "Birlashma: Python'da `|`, JavaScript'da ikkala to'plamni bitta `Set` ga solish."
+  },
+  {
+    "id": "cmp-toplam-004",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "toplam",
+    "tags": [
+      "toplam"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "const nuqta = [3, 4];\nconst [x, y] = nuqta;\nconsole.log(x * y);",
+    "back": "nuqta = (3, 4)\nx, y = nuqta\nprint(x * y)",
+    "explanation": "JavaScript'da juftlik uchun massiv, Python'da kortej `( )`. Ikkalasi ham ajratib olinadi."
+  }
+]

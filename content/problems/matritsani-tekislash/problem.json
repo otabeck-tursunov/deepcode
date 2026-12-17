@@ -1,0 +1,108 @@
+{
+  "slug": "matritsani-tekislash",
+  "title": "Matritsani tekislash",
+  "step": "matritsa",
+  "order": 3,
+  "difficulty": "medium",
+  "tags": [
+    "matritsa",
+    "royxat",
+    "sikl"
+  ],
+  "fn": {
+    "python": "matritsani_tekislash",
+    "javascript": "matritsaniTekislash"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          [
+            1
+          ]
+        ]
+      ],
+      "expected": [
+        1
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": []
+    },
+    {
+      "args": [
+        [
+          [],
+          [
+            1
+          ],
+          []
+        ]
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "args": [
+        [
+          [
+            9,
+            8
+          ],
+          [
+            7,
+            6
+          ]
+        ]
+      ],
+      "expected": [
+        9,
+        8,
+        7,
+        6
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          [],
+          []
+        ]
+      ],
+      "expected": [],
+      "secret": true
+    }
+  ]
+}

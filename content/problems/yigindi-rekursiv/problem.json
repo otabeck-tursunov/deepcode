@@ -1,0 +1,58 @@
+{
+  "slug": "yigindi-rekursiv",
+  "title": "1 dan n gacha yig'indi (rekursiya)",
+  "step": "rekursiya",
+  "order": 2,
+  "difficulty": "easy",
+  "tags": [
+    "rekursiya",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "yigindi_rekursiv",
+    "javascript": "yigindiRekursiv"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        4
+      ],
+      "expected": 10,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        10
+      ],
+      "expected": 55
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": 5050,
+      "secret": true
+    },
+    {
+      "args": [
+        200
+      ],
+      "expected": 20100,
+      "secret": true
+    }
+  ]
+}

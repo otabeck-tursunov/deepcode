@@ -1,0 +1,106 @@
+{
+  "slug": "toplam-farqi",
+  "title": "Ikki ro'yxat farqi",
+  "step": "toplam",
+  "order": 2,
+  "difficulty": "medium",
+  "tags": [
+    "toplam",
+    "royxat",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "toplam_farqi",
+    "javascript": "toplamFarqi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "expected": [],
+      "sample": true
+    },
+    {
+      "args": [
+        [],
+        [
+          1
+        ]
+      ],
+      "expected": []
+    },
+    {
+      "args": [
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "expected": [
+        3
+      ]
+    },
+    {
+      "args": [
+        [
+          9,
+          8,
+          7
+        ],
+        [
+          8
+        ]
+      ],
+      "expected": [
+        7,
+        9
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          1,
+          2
+        ],
+        []
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "secret": true
+    }
+  ]
+}

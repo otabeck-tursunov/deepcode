@@ -1,0 +1,124 @@
+{
+  "slug": "test-matritsa-javascript",
+  "title": "Ichma-ich ro'yxatlar: qadam testi (JavaScript)",
+  "step": "matritsa",
+  "language": "javascript",
+  "questions": [
+    {
+      "id": "js-matritsa-001",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const m = [[1, 2, 3], [4, 5, 6]];\nconsole.log(m[1][2]);",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "correct": 3,
+      "explanation": "`m[1]` — ikkinchi qator `[4, 5, 6]`, uning `[2]` elementi — 6.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-matritsa-002",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const m = [[1, 2], [3, 4]];\nlet s = 0;\nfor (const qator of m) {\n  s += qator[0];\n}\nconsole.log(s);",
+      "options": [
+        "4",
+        "3",
+        "10",
+        "6"
+      ],
+      "correct": 0,
+      "explanation": "Har qatorning birinchi elementi qo'shildi: 1 + 3.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-matritsa-003",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "`new Array(3).fill([])` nima uchun xavfli?",
+      "options": [
+        "Xato beradi",
+        "Hamma qator bitta massivga ishora qiladi",
+        "Bo'sh matritsa yasaydi",
+        "Uch xil qator yasaydi"
+      ],
+      "correct": 1,
+      "explanation": "Birini o'zgartirsangiz, qolganlari ham o'zgaradi. Qatorlarni siklda alohida yasang.",
+      "seconds": 20
+    },
+    {
+      "id": "js-matritsa-004",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const m = [[1, 2, 3], [4, 5, 6]];\nconsole.log(m.length, m[0].length);",
+      "options": [
+        "3 2",
+        "2 2",
+        "2 3",
+        "6 1"
+      ],
+      "correct": 2,
+      "explanation": "2 ta qator, 3 ta ustun.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-matritsa-005",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const m = [[1, 2], [3, 4]];\nconst t = [];\nfor (let j = 0; j < 2; j++) {\n  t.push(m[0][j] + m[1][j]);\n}\nconsole.log(t.join(\",\"));",
+      "options": [
+        "3,7",
+        "1,4",
+        "10",
+        "4,6"
+      ],
+      "correct": 3,
+      "explanation": "Ustun yig'indilari: 1 + 3 = 4 va 2 + 4 = 6.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-matritsa-006",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "`m[2][0]` qaysi elementni bildiradi?",
+      "options": [
+        "3-qatorning birinchi elementi",
+        "2-qatorning 3-elementi",
+        "3-ustunning 2-elementi",
+        "Xato beradi"
+      ],
+      "correct": 0,
+      "explanation": "Avval qator, keyin ustun; indekslar noldan boshlanadi.",
+      "seconds": 20
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "diagonal-yigindisi",
+  "title": "Bosh diagonal yig'indisi",
+  "step": "matritsa",
+  "order": 2,
+  "difficulty": "easy",
+  "tags": [
+    "matritsa",
+    "royxat",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "diagonal_yigindisi",
+    "javascript": "diagonalYigindisi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "expected": 5,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          [
+            7
+          ]
+        ]
+      ],
+      "expected": 7,
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            9
+          ]
+        ]
+      ],
+      "expected": 15,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            0
+          ]
+        ]
+      ],
+      "expected": 0,
+      "secret": true
+    }
+  ]
+}

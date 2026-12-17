@@ -1,0 +1,111 @@
+{
+  "slug": "umumiy-elementlar",
+  "title": "Umumiy elementlar",
+  "step": "toplam",
+  "order": 3,
+  "difficulty": "easy",
+  "tags": [
+    "toplam",
+    "royxat",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "umumiy_elementlar",
+    "javascript": "umumiyElementlar"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "expected": [
+        3,
+        4
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "expected": [],
+      "sample": true
+    },
+    {
+      "args": [
+        [],
+        [
+          1
+        ]
+      ],
+      "expected": []
+    },
+    {
+      "args": [
+        [
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "expected": [
+        2
+      ]
+    },
+    {
+      "args": [
+        [
+          5,
+          1,
+          3
+        ],
+        [
+          3,
+          5,
+          7
+        ]
+      ],
+      "expected": [
+        3,
+        5
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          9
+        ],
+        [
+          9
+        ]
+      ],
+      "expected": [
+        9
+      ],
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "qatorlar-yigindisi",
+  "title": "Qatorlar yig'indisi",
+  "step": "matritsa",
+  "order": 3,
+  "difficulty": "easy",
+  "tags": [
+    "matritsa",
+    "royxat",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "qatorlar_yigindisi",
+    "javascript": "qatorlarYigindisi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "expected": [
+        3,
+        7
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          [
+            5
+          ]
+        ]
+      ],
+      "expected": [
+        5
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": []
+    },
+    {
+      "args": [
+        [
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      ],
+      "expected": [
+        0
+      ]
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            9
+          ]
+        ]
+      ],
+      "expected": [
+        6,
+        15,
+        24
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          [
+            -1,
+            1
+          ],
+          [
+            10,
+            -20
+          ]
+        ]
+      ],
+      "expected": [
+        0,
+        -10
+      ],
+      "secret": true
+    }
+  ]
+}

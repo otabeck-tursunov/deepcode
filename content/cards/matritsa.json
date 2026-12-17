@@ -1,0 +1,206 @@
+[
+  {
+    "id": "py-matritsa-001",
+    "type": "term",
+    "language": "python",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "`m[1][2]` nimani bildiradi?",
+    "back": "2-qatordagi 3-element (indekslar noldan boshlanadi): avval qator, keyin ustun."
+  },
+  {
+    "id": "py-matritsa-002",
+    "type": "term",
+    "language": "python",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Matritsada qatorlar va ustunlar soni qanday topiladi?",
+    "back": "Qatorlar: `len(m)`. Ustunlar: `len(m[0])` (birinchi qator uzunligi)."
+  },
+  {
+    "id": "py-matritsa-003",
+    "type": "output",
+    "language": "python",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "m = [[1, 2], [3, 4]]\nprint(m[1][0] + m[0][1])",
+    "back": "5",
+    "explanation": "`m[1][0]` = 3, `m[0][1]` = 2."
+  },
+  {
+    "id": "py-matritsa-004",
+    "type": "output",
+    "language": "python",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "m = [[1, 2, 3], [4, 5, 6]]\nprint(len(m), len(m[0]))",
+    "back": "2 3",
+    "explanation": "2 ta qator, har birida 3 ta element."
+  },
+  {
+    "id": "py-matritsa-005",
+    "type": "blank",
+    "language": "python",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "m = [[1, 2], [3, 4]]\nprint(m[___][1])",
+    "back": "m = [[1, 2], [3, 4]]\nprint(m[1][1])",
+    "explanation": "4 soni 2-qatorning 2-elementida: ikkala indeks ham 1."
+  },
+  {
+    "id": "py-matritsa-006",
+    "type": "blank",
+    "language": "python",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "m = [[1, 2], [3, 4]]\ns = 0\nfor i in range(2):\n    s += m[i][___]\nprint(s)",
+    "back": "m = [[1, 2], [3, 4]]\ns = 0\nfor i in range(2):\n    s += m[i][i]\nprint(s)",
+    "explanation": "Diagonaldagi elementning qator va ustun indeksi bir xil: `m[i][i]`."
+  },
+  {
+    "id": "js-matritsa-001",
+    "type": "term",
+    "language": "javascript",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "`m[1][2]` nimani bildiradi?",
+    "back": "2-qatordagi 3-element (indekslar noldan boshlanadi): avval qator, keyin ustun."
+  },
+  {
+    "id": "js-matritsa-002",
+    "type": "term",
+    "language": "javascript",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Matritsada qatorlar va ustunlar soni qanday topiladi?",
+    "back": "Qatorlar: `m.length`. Ustunlar: `m[0].length` (birinchi qator uzunligi)."
+  },
+  {
+    "id": "js-matritsa-003",
+    "type": "output",
+    "language": "javascript",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const m = [[1, 2], [3, 4]];\nconsole.log(m[1][0] + m[0][1]);",
+    "back": "5",
+    "explanation": "`m[1][0]` = 3, `m[0][1]` = 2."
+  },
+  {
+    "id": "js-matritsa-004",
+    "type": "output",
+    "language": "javascript",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "const m = [[1, 2, 3], [4, 5, 6]];\nconsole.log(m.length, m[0].length);",
+    "back": "2 3",
+    "explanation": "2 ta qator, har birida 3 ta element."
+  },
+  {
+    "id": "js-matritsa-005",
+    "type": "blank",
+    "language": "javascript",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const m = [[1, 2], [3, 4]];\nconsole.log(m[___][1]);",
+    "back": "const m = [[1, 2], [3, 4]];\nconsole.log(m[1][1]);",
+    "explanation": "4 soni 2-qatorning 2-elementida: ikkala indeks ham 1."
+  },
+  {
+    "id": "js-matritsa-006",
+    "type": "blank",
+    "language": "javascript",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "const m = [[1, 2], [3, 4]];\nlet s = 0;\nfor (let i = 0; i < 2; i++) {\n  s += m[i][___];\n}\nconsole.log(s);",
+    "back": "const m = [[1, 2], [3, 4]];\nlet s = 0;\nfor (let i = 0; i < 2; i++) {\n  s += m[i][i];\n}\nconsole.log(s);",
+    "explanation": "Diagonaldagi elementning qator va ustun indeksi bir xil: `m[i][i]`."
+  },
+  {
+    "id": "cmp-matritsa-001",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "m = [[1, 2], [3, 4]]\nprint(m[1][1])",
+    "back": "const m = [[1, 2], [3, 4]];\nconsole.log(m[1][1]);",
+    "explanation": "Ikki indeks bilan murojaat ikkala tilda bir xil."
+  },
+  {
+    "id": "cmp-matritsa-002",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "m = [[1, 2], [3, 4]]\ns = 0\nfor qator in m:\n    for x in qator:\n        s += x\nprint(s)",
+    "back": "const m = [[1, 2], [3, 4]];\nlet s = 0;\nfor (const qator of m) {\n  for (const x of qator) {\n    s += x;\n  }\n}\nconsole.log(s);",
+    "explanation": "Ichma-ich ikki sikl: Python'da `for ... in`, JavaScript'da `for (const ... of ...)`."
+  },
+  {
+    "id": "cmp-matritsa-003",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "m = [[1, 2, 3], [4, 5, 6]]\nprint(len(m) * len(m[0]))",
+    "back": "const m = [[1, 2, 3], [4, 5, 6]];\nconsole.log(m.length * m[0].length);",
+    "explanation": "`len(m)` ↔ `m.length`, `len(m[0])` ↔ `m[0].length`."
+  },
+  {
+    "id": "cmp-matritsa-004",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "matritsa",
+    "tags": [
+      "matritsa"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "const m = [];\nfor (let i = 0; i < 3; i++) {\n  m.push([i, i]);\n}\nconsole.log(m[2][1]);",
+    "back": "m = []\nfor i in range(3):\n    m.append([i, i])\nprint(m[2][1])",
+    "explanation": "Yangi qatorni siklda yasab, matritsaga qo'shish: `push` ↔ `append`."
+  }
+]

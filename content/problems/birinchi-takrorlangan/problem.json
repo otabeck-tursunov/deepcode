@@ -1,0 +1,88 @@
+{
+  "slug": "birinchi-takrorlangan",
+  "title": "Birinchi takrorlangan son",
+  "step": "toplam",
+  "order": 3,
+  "difficulty": "medium",
+  "tags": [
+    "toplam",
+    "royxat",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "birinchi_takrorlangan",
+    "javascript": "birinchiTakrorlangan"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": null,
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": null
+    },
+    {
+      "args": [
+        [
+          5,
+          5
+        ]
+      ],
+      "expected": 5
+    },
+    {
+      "args": [
+        [
+          3,
+          1,
+          4,
+          1,
+          5,
+          9,
+          2,
+          6,
+          5
+        ]
+      ],
+      "expected": 1,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          7,
+          8,
+          9,
+          8,
+          7
+        ]
+      ],
+      "expected": 8,
+      "secret": true
+    }
+  ]
+}

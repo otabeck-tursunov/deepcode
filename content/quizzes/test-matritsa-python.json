@@ -1,0 +1,124 @@
+{
+  "slug": "test-matritsa-python",
+  "title": "Ichma-ich ro'yxatlar: qadam testi (Python)",
+  "step": "matritsa",
+  "language": "python",
+  "questions": [
+    {
+      "id": "py-matritsa-001",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "m = [[1, 2, 3], [4, 5, 6]]\nprint(m[1][2])",
+      "options": [
+        "3",
+        "5",
+        "4",
+        "6"
+      ],
+      "correct": 3,
+      "explanation": "`m[1]` — ikkinchi qator `[4, 5, 6]`, uning `[2]` elementi — 6.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-matritsa-002",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "m = [[1, 2], [3, 4]]\ns = 0\nfor qator in m:\n    s += qator[0]\nprint(s)",
+      "options": [
+        "4",
+        "3",
+        "10",
+        "6"
+      ],
+      "correct": 0,
+      "explanation": "Har qatorning birinchi elementi qo'shildi: 1 + 3.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-matritsa-003",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "`[[0] * 3] * 2` nima uchun xavfli?",
+      "options": [
+        "Xato beradi",
+        "Ikkala qator bitta ro'yxatga ishora qiladi",
+        "Bo'sh matritsa yasaydi",
+        "Uchta qator yasaydi"
+      ],
+      "correct": 1,
+      "explanation": "Birini o'zgartirsangiz, ikkinchisi ham o'zgaradi. Qatorlarni siklda alohida yasang.",
+      "seconds": 20
+    },
+    {
+      "id": "py-matritsa-004",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "m = [[1, 2, 3], [4, 5, 6]]\nprint(len(m), len(m[0]))",
+      "options": [
+        "3 2",
+        "2 2",
+        "2 3",
+        "6 1"
+      ],
+      "correct": 2,
+      "explanation": "2 ta qator, 3 ta ustun.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-matritsa-005",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "m = [[1, 2], [3, 4]]\nt = []\nfor j in range(2):\n    t.append(m[0][j] + m[1][j])\nprint(t)",
+      "options": [
+        "[3, 7]",
+        "[1, 4]",
+        "[10]",
+        "[4, 6]"
+      ],
+      "correct": 3,
+      "explanation": "Ustun yig'indilari: 1 + 3 = 4 va 2 + 4 = 6.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-matritsa-006",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "`m[2][0]` qaysi elementni bildiradi?",
+      "options": [
+        "3-qatorning birinchi elementi",
+        "2-qatorning 3-elementi",
+        "3-ustunning 2-elementi",
+        "Xato beradi"
+      ],
+      "correct": 0,
+      "explanation": "Avval qator, keyin ustun; indekslar noldan boshlanadi.",
+      "seconds": 20
+    }
+  ]
+}

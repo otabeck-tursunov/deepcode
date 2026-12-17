@@ -1,0 +1,98 @@
+{
+  "slug": "yigindi-va-ortacha",
+  "title": "Yig'indi va o'rtacha",
+  "step": "funksiya",
+  "order": 2,
+  "difficulty": "medium",
+  "tags": [
+    "funksiya",
+    "royxat",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "yigindi_va_ortacha",
+    "javascript": "yigindiVaOrtacha"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": [
+        6,
+        2.0
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        3,
+        1.5
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          5
+        ]
+      ],
+      "expected": [
+        5,
+        5.0
+      ]
+    },
+    {
+      "args": [
+        [
+          0,
+          0,
+          10
+        ]
+      ],
+      "expected": [
+        10,
+        3.3333333333333335
+      ]
+    },
+    {
+      "args": [
+        [
+          2,
+          4,
+          6,
+          8
+        ]
+      ],
+      "expected": [
+        20,
+        5.0
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          -3,
+          3
+        ]
+      ],
+      "expected": [
+        0,
+        0.0
+      ],
+      "secret": true
+    }
+  ]
+}

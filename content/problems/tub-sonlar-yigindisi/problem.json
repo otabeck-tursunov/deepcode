@@ -1,0 +1,60 @@
+{
+  "slug": "tub-sonlar-yigindisi",
+  "title": "Tub sonlar yig'indisi",
+  "step": "funksiya",
+  "order": 1,
+  "difficulty": "hard",
+  "tags": [
+    "funksiya",
+    "sikl",
+    "yigindi",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "tub_sonlar_yigindisi",
+    "javascript": "tubSonlarYigindisi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        10
+      ],
+      "expected": 17,
+      "sample": true
+    },
+    {
+      "args": [
+        2
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        20
+      ],
+      "expected": 77
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": 1060,
+      "secret": true
+    },
+    {
+      "args": [
+        1000
+      ],
+      "expected": 76127,
+      "secret": true
+    }
+  ]
+}

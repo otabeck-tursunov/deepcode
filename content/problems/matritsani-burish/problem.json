@@ -1,0 +1,185 @@
+{
+  "slug": "matritsani-burish",
+  "title": "Matritsani 90° burish",
+  "step": "matritsa",
+  "order": 1,
+  "difficulty": "hard",
+  "tags": [
+    "matritsa",
+    "royxat",
+    "sikl"
+  ],
+  "fn": {
+    "python": "matritsani_burish",
+    "javascript": "matritsaniBurish"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          3,
+          1
+        ],
+        [
+          4,
+          2
+        ]
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            9
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          7,
+          4,
+          1
+        ],
+        [
+          8,
+          5,
+          2
+        ],
+        [
+          9,
+          6,
+          3
+        ]
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": []
+    },
+    {
+      "args": [
+        [
+          [
+            5
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            16
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          13,
+          9,
+          5,
+          1
+        ],
+        [
+          14,
+          10,
+          6,
+          2
+        ],
+        [
+          15,
+          11,
+          7,
+          3
+        ],
+        [
+          16,
+          12,
+          8,
+          4
+        ]
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      ],
+      "expected": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "secret": true
+    }
+  ]
+}

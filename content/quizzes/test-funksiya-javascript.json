@@ -1,0 +1,124 @@
+{
+  "slug": "test-funksiya-javascript",
+  "title": "Funksiyalar: qadam testi (JavaScript)",
+  "step": "funksiya",
+  "language": "javascript",
+  "questions": [
+    {
+      "id": "js-funksiya-001",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function f(a, b = 3) {\n  return a * b;\n}\nconsole.log(f(2), f(2, 5));",
+      "options": [
+        "6 6",
+        "2 5",
+        "6 10",
+        "10 6"
+      ],
+      "correct": 2,
+      "explanation": "Birinchi chaqirishda standart `b = 3`: 2·3 = 6. Ikkinchisida 2·5 = 10.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-funksiya-002",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function kv(n) {\n  return n * n;\n}\nfunction yig(a, b) {\n  return kv(a) + kv(b);\n}\nconsole.log(yig(1, 2));",
+      "options": [
+        "3",
+        "9",
+        "4",
+        "5"
+      ],
+      "correct": 3,
+      "explanation": "`kv(1)` = 1, `kv(2)` = 4. Yig'indi 5.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-funksiya-003",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "JavaScript'da standart parametr qanday yoziladi?",
+      "options": [
+        "parametr = qiymat",
+        "parametr: qiymat",
+        "parametr == qiymat",
+        "parametr -> qiymat"
+      ],
+      "correct": 0,
+      "explanation": "Masalan `function f(a, b = 2)`.",
+      "seconds": 20
+    },
+    {
+      "id": "js-funksiya-004",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function f(x) {\n  x * 2;\n}\nconsole.log(f(4));",
+      "options": [
+        "8",
+        "undefined",
+        "4",
+        "0"
+      ],
+      "correct": 1,
+      "explanation": "Funksiyada `return` yo'q, shuning uchun `undefined` qaytadi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-funksiya-005",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function mm(a, b) {\n  return [a + b, a - b];\n}\nconst [x, y] = mm(5, 2);\nconsole.log(x, y);",
+      "options": [
+        "3 7",
+        "7 -3",
+        "7 3",
+        "5 2"
+      ],
+      "correct": 2,
+      "explanation": "Funksiya massiv qaytardi, destrukturizatsiya uni ikki o'zgaruvchiga ajratdi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-funksiya-006",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Funksiya ichida `let` bilan e'lon qilingan o'zgaruvchi qayerda mavjud?",
+      "options": [
+        "Butun dasturda",
+        "Faqat tashqi funksiyada",
+        "Faqat keyingi qatorda",
+        "Faqat shu funksiya ichida"
+      ],
+      "correct": 3,
+      "explanation": "Funksiya ichidagi o'zgaruvchi tashqarida ko'rinmaydi.",
+      "seconds": 20
+    }
+  ]
+}

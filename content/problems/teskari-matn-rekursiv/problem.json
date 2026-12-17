@@ -1,0 +1,58 @@
+{
+  "slug": "teskari-matn-rekursiv",
+  "title": "Teskari matn (rekursiya)",
+  "step": "rekursiya",
+  "order": 2,
+  "difficulty": "medium",
+  "tags": [
+    "rekursiya",
+    "matn"
+  ],
+  "fn": {
+    "python": "teskari_matn_rekursiv",
+    "javascript": "teskariMatnRekursiv"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "salom"
+      ],
+      "expected": "molas",
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": "",
+      "sample": true
+    },
+    {
+      "args": [
+        "a"
+      ],
+      "expected": "a"
+    },
+    {
+      "args": [
+        "ab"
+      ],
+      "expected": "ba"
+    },
+    {
+      "args": [
+        "rekursiya"
+      ],
+      "expected": "ayisruker",
+      "secret": true
+    },
+    {
+      "args": [
+        "12345"
+      ],
+      "expected": "54321",
+      "secret": true
+    }
+  ]
+}

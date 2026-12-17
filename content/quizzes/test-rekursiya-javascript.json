@@ -1,0 +1,124 @@
+{
+  "slug": "test-rekursiya-javascript",
+  "title": "Rekursiya: qadam testi (JavaScript)",
+  "step": "rekursiya",
+  "language": "javascript",
+  "questions": [
+    {
+      "id": "js-rekursiya-001",
+      "step": "rekursiya",
+      "language": "javascript",
+      "tags": [
+        "rekursiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function f(n) {\n  if (n === 0) return 1;\n  return 2 * f(n - 1);\n}\nconsole.log(f(4));",
+      "options": [
+        "8",
+        "16",
+        "4",
+        "32"
+      ],
+      "correct": 1,
+      "explanation": "`f(4) = 2·2·2·2·f(0) = 16`.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-rekursiya-002",
+      "step": "rekursiya",
+      "language": "javascript",
+      "tags": [
+        "rekursiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function f(n) {\n  if (n <= 1) return n;\n  return f(n - 1) + f(n - 2);\n}\nconsole.log(f(6));",
+      "options": [
+        "6",
+        "13",
+        "8",
+        "5"
+      ],
+      "correct": 2,
+      "explanation": "Fibonachchi: 0, 1, 1, 2, 3, 5, 8. Oltinchisi — 8.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-rekursiya-003",
+      "step": "rekursiya",
+      "language": "javascript",
+      "tags": [
+        "rekursiya"
+      ],
+      "prompt": "Rekursiyada to'xtash sharti bo'lmasa nima bo'ladi?",
+      "options": [
+        "Natija 0 bo'ladi",
+        "Funksiya bir marta ishlaydi",
+        "Natija undefined bo'ladi",
+        "Cheksiz chaqirish va xato"
+      ],
+      "correct": 3,
+      "explanation": "Funksiya cheksiz o'zini chaqiradi va stek to'lib, `RangeError` chiqadi.",
+      "seconds": 20
+    },
+    {
+      "id": "js-rekursiya-004",
+      "step": "rekursiya",
+      "language": "javascript",
+      "tags": [
+        "rekursiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function f(s) {\n  if (s === \"\") return 0;\n  return 1 + f(s.slice(1));\n}\nconsole.log(f(\"salom\"));",
+      "options": [
+        "5",
+        "4",
+        "1",
+        "0"
+      ],
+      "correct": 0,
+      "explanation": "Har chaqirishda bitta belgi kesiladi: 5 ta belgi — 5 marta 1.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-rekursiya-005",
+      "step": "rekursiya",
+      "language": "javascript",
+      "tags": [
+        "rekursiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function f(n) {\n  if (n === 0) return \"x\";\n  return \"a\" + f(n - 1);\n}\nconsole.log(f(3));",
+      "options": [
+        "aax",
+        "aaax",
+        "aaaax",
+        "xaaa"
+      ],
+      "correct": 1,
+      "explanation": "Har qadamda oldiga \"a\" qo'shiladi, oxirida \"x\".",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-rekursiya-006",
+      "step": "rekursiya",
+      "language": "javascript",
+      "tags": [
+        "rekursiya"
+      ],
+      "prompt": "Eslab qolish (memoizatsiya) nimaga xizmat qiladi?",
+      "options": [
+        "Xatoni yashirishga",
+        "Kodni qisqartirishga",
+        "Hisoblangan natijani qayta hisoblamaslikka",
+        "Siklni almashtirishga"
+      ],
+      "correct": 2,
+      "explanation": "Fibonachchi kabi masalalarda bir xil hisobni millionlab marta takrorlashdan saqlaydi.",
+      "seconds": 20
+    }
+  ]
+}

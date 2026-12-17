@@ -1,0 +1,101 @@
+{
+  "slug": "ichma-ich-yigindi",
+  "title": "Ichma-ich ro'yxat yig'indisi",
+  "step": "rekursiya",
+  "order": 1,
+  "difficulty": "hard",
+  "tags": [
+    "rekursiya",
+    "royxat",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "ichma_ich_yigindi",
+    "javascript": "ichmaIchYigindi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          [
+            2,
+            [
+              3,
+              4
+            ]
+          ],
+          5
+        ]
+      ],
+      "expected": 15,
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          [],
+          [
+            []
+          ]
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        [
+          1,
+          [
+            2
+          ],
+          [
+            [
+              3
+            ]
+          ]
+        ]
+      ],
+      "expected": 6
+    },
+    {
+      "args": [
+        [
+          [
+            [
+              [
+                10
+              ]
+            ]
+          ],
+          -5,
+          [
+            5,
+            [
+              0
+            ]
+          ]
+        ]
+      ],
+      "expected": 10,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          7
+        ]
+      ],
+      "expected": 7,
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "toplam-birlashmasi",
+  "title": "Ikki ro'yxat birlashmasi",
+  "step": "toplam",
+  "order": 1,
+  "difficulty": "medium",
+  "tags": [
+    "toplam",
+    "royxat",
+    "sanash"
+  ],
+  "fn": {
+    "python": "toplam_birlashmasi",
+    "javascript": "toplamBirlashmasi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [],
+        []
+      ],
+      "expected": [],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          3,
+          1
+        ],
+        []
+      ],
+      "expected": [
+        1,
+        3
+      ]
+    },
+    {
+      "args": [
+        [
+          1,
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "expected": [
+        1
+      ]
+    },
+    {
+      "args": [
+        [
+          5,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "expected": [
+        3,
+        4,
+        5
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        -1,
+        0,
+        1
+      ],
+      "secret": true
+    }
+  ]
+}

@@ -53,5 +53,25 @@
     "id": "lugat",
     "title": "Lug'at",
     "step": "lugat"
+  },
+  {
+    "id": "funksiya",
+    "title": "Funksiya",
+    "step": "funksiya"
+  },
+  {
+    "id": "matritsa",
+    "title": "Matritsa",
+    "step": "matritsa"
+  },
+  {
+    "id": "toplam",
+    "title": "To'plam",
+    "step": "toplam"
+  },
+  {
+    "id": "rekursiya",
+    "title": "Rekursiya",
+    "step": "rekursiya"
   }
 ]

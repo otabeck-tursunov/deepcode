@@ -1,0 +1,206 @@
+[
+  {
+    "id": "py-funksiya-001",
+    "type": "term",
+    "language": "python",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Standart qiymatli parametr qayerda yoziladi?",
+    "back": "Oddiy parametrlardan keyin, oxirida: `def f(a, b=2)`."
+  },
+  {
+    "id": "py-funksiya-002",
+    "type": "term",
+    "language": "python",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Funksiya `return` yozilmasa nima qaytaradi?",
+    "back": "`None` — ya'ni hech narsa. Natijani ishlatmoqchi bo'lsangiz, `return` shart."
+  },
+  {
+    "id": "py-funksiya-003",
+    "type": "output",
+    "language": "python",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "def kv(n):\n    return n * n\n\nprint(kv(3) + kv(2))",
+    "back": "13",
+    "explanation": "`kv(3)` = 9, `kv(2)` = 4. Yordamchi funksiya ikki marta chaqirildi."
+  },
+  {
+    "id": "py-funksiya-004",
+    "type": "output",
+    "language": "python",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "def f(a, b=10):\n    return a + b\n\nprint(f(1), f(1, 2))",
+    "back": "11 3",
+    "explanation": "Birinchi chaqirishda `b` berilmadi, standart 10 olindi. Ikkinchisida `b = 2`."
+  },
+  {
+    "id": "py-funksiya-005",
+    "type": "blank",
+    "language": "python",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "def salom(ism, belgi=___):\n    return ism + belgi\n\nprint(salom(\"Ali\"))",
+    "back": "def salom(ism, belgi=\"!\"):\n    return ism + belgi\n\nprint(salom(\"Ali\"))",
+    "explanation": "Standart qiymat `=` bilan parametr nomidan keyin yoziladi."
+  },
+  {
+    "id": "py-funksiya-006",
+    "type": "blank",
+    "language": "python",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "def ikki(n):\n    ___ n * 2\n\nprint(ikki(4))",
+    "back": "def ikki(n):\n    return n * 2\n\nprint(ikki(4))",
+    "explanation": "Natijani funksiyadan qaytarish uchun `return` kerak."
+  },
+  {
+    "id": "js-funksiya-001",
+    "type": "term",
+    "language": "javascript",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "JavaScript'da standart parametr qanday yoziladi?",
+    "back": "`function f(a, b = 2)`: qiymat `=` bilan parametrdan keyin."
+  },
+  {
+    "id": "js-funksiya-002",
+    "type": "term",
+    "language": "javascript",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Funksiya `return` yozilmasa nima qaytaradi?",
+    "back": "`undefined`. Natijani ishlatmoqchi bo'lsangiz, `return` shart."
+  },
+  {
+    "id": "js-funksiya-003",
+    "type": "output",
+    "language": "javascript",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "function kv(n) {\n  return n * n;\n}\nconsole.log(kv(3) + kv(2));",
+    "back": "13",
+    "explanation": "`kv(3)` = 9, `kv(2)` = 4. Yordamchi funksiya ikki marta chaqirildi."
+  },
+  {
+    "id": "js-funksiya-004",
+    "type": "output",
+    "language": "javascript",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "function f(a, b = 10) {\n  return a + b;\n}\nconsole.log(f(1), f(1, 2));",
+    "back": "11 3",
+    "explanation": "Birinchi chaqirishda `b` berilmadi, standart 10 olindi. Ikkinchisida `b = 2`."
+  },
+  {
+    "id": "js-funksiya-005",
+    "type": "blank",
+    "language": "javascript",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "function salom(ism, belgi = ___) {\n  return ism + belgi;\n}\nconsole.log(salom(\"Ali\"));",
+    "back": "function salom(ism, belgi = \"!\") {\n  return ism + belgi;\n}\nconsole.log(salom(\"Ali\"));",
+    "explanation": "Standart qiymat `=` bilan parametr nomidan keyin yoziladi."
+  },
+  {
+    "id": "js-funksiya-006",
+    "type": "blank",
+    "language": "javascript",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "function ikki(n) {\n  ___ n * 2;\n}\nconsole.log(ikki(4));",
+    "back": "function ikki(n) {\n  return n * 2;\n}\nconsole.log(ikki(4));",
+    "explanation": "Natijani funksiyadan qaytarish uchun `return` kerak."
+  },
+  {
+    "id": "cmp-funksiya-001",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "def kv(n):\n    return n * n\n\nprint(kv(4))",
+    "back": "function kv(n) {\n  return n * n;\n}\n\nconsole.log(kv(4));",
+    "explanation": "Python'da `def` va ikki nuqta, JavaScript'da `function` va figurali qavs."
+  },
+  {
+    "id": "cmp-funksiya-002",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "def f(a, b=2):\n    return a * b\n\nprint(f(5))",
+    "back": "function f(a, b = 2) {\n  return a * b;\n}\n\nconsole.log(f(5));",
+    "explanation": "Standart parametr: Python'da `b=2`, JavaScript'da `b = 2` (bo'shliqlar bilan yoziladi, lekin ma'nosi bir xil)."
+  },
+  {
+    "id": "cmp-funksiya-003",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "def mm(a, b):\n    return min(a, b), max(a, b)\n\nx, y = mm(7, 3)\nprint(x, y)",
+    "back": "function mm(a, b) {\n  return [Math.min(a, b), Math.max(a, b)];\n}\n\nconst [x, y] = mm(7, 3);\nconsole.log(x, y);",
+    "explanation": "Bir nechta qiymat: Python'da vergul bilan, JavaScript'da massiv va destrukturizatsiya bilan."
+  },
+  {
+    "id": "cmp-funksiya-004",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "funksiya",
+    "tags": [
+      "funksiya"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "function yig(a, b) {\n  return a + b;\n}\n\nfunction koef(a, b) {\n  return yig(a, b) * 2;\n}\n\nconsole.log(koef(3, 5));",
+    "back": "def yig(a, b):\n    return a + b\n\n\ndef koef(a, b):\n    return yig(a, b) * 2\n\n\nprint(koef(3, 5))",
+    "explanation": "Yordamchi funksiyani boshqa funksiya ichidan chaqirish ikkala tilda bir xil."
+  }
+]

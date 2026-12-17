@@ -1,0 +1,80 @@
+{
+  "slug": "min-max-ayirma",
+  "title": "Eng katta va eng kichik ayirmasi",
+  "step": "funksiya",
+  "order": 3,
+  "difficulty": "easy",
+  "tags": [
+    "funksiya",
+    "royxat",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "min_max_ayirma",
+    "javascript": "minMaxAyirma"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          3,
+          1,
+          2
+        ]
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          5
+        ]
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          -1,
+          5
+        ]
+      ],
+      "expected": 6
+    },
+    {
+      "args": [
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        [
+          10,
+          4,
+          8,
+          1
+        ]
+      ],
+      "expected": 9,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          0,
+          100
+        ]
+      ],
+      "expected": 100,
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "fibonachchi-rekursiv",
+  "title": "Fibonachchi (eslab qolish bilan)",
+  "step": "rekursiya",
+  "order": 2,
+  "difficulty": "hard",
+  "tags": [
+    "rekursiya",
+    "sanash"
+  ],
+  "fn": {
+    "python": "fibonachchi_rekursiv",
+    "javascript": "fibonachchiRekursiv"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        10
+      ],
+      "expected": 55,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        2
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        50
+      ],
+      "expected": 12586269025,
+      "secret": true
+    },
+    {
+      "args": [
+        70
+      ],
+      "expected": 190392490709135,
+      "secret": true
+    },
+    {
+      "args": [
+        40
+      ],
+      "expected": 102334155,
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "mukammal-sonlar",
+  "title": "Mukammal sonlar",
+  "step": "funksiya",
+  "order": 2,
+  "difficulty": "hard",
+  "tags": [
+    "funksiya",
+    "sikl",
+    "sanash",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "mukammal_sonlar",
+    "javascript": "mukammalSonlar"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        5
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        6
+      ],
+      "expected": 1,
+      "sample": true
+    },
+    {
+      "args": [
+        28
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        500
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        10000
+      ],
+      "expected": 4,
+      "secret": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 0,
+      "secret": true
+    },
+    {
+      "args": [
+        8128
+      ],
+      "expected": 4,
+      "secret": true
+    }
+  ]
+}

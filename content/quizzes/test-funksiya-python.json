@@ -1,0 +1,124 @@
+{
+  "slug": "test-funksiya-python",
+  "title": "Funksiyalar: qadam testi (Python)",
+  "step": "funksiya",
+  "language": "python",
+  "questions": [
+    {
+      "id": "py-funksiya-001",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def f(a, b=3):\n    return a * b\n\nprint(f(2), f(2, 5))",
+      "options": [
+        "6 6",
+        "2 5",
+        "6 10",
+        "10 6"
+      ],
+      "correct": 2,
+      "explanation": "Birinchi chaqirishda standart `b = 3`: 2·3 = 6. Ikkinchisida 2·5 = 10.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-funksiya-002",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def kv(n):\n    return n * n\n\ndef yig(a, b):\n    return kv(a) + kv(b)\n\nprint(yig(1, 2))",
+      "options": [
+        "3",
+        "9",
+        "4",
+        "5"
+      ],
+      "correct": 3,
+      "explanation": "`kv(1)` = 1, `kv(2)` = 4. Yig'indi 5.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-funksiya-003",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Standart qiymatli parametr qayerda turishi kerak?",
+      "options": [
+        "Oddiy parametrlardan keyin",
+        "Hamma parametrlardan oldin",
+        "Faqat funksiya ichida",
+        "Har qayerda"
+      ],
+      "correct": 0,
+      "explanation": "Standart qiymatli parametrlar oxirida yoziladi.",
+      "seconds": 20
+    },
+    {
+      "id": "py-funksiya-004",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def f(x):\n    x * 2\n\nprint(f(4))",
+      "options": [
+        "8",
+        "None",
+        "4",
+        "0"
+      ],
+      "correct": 1,
+      "explanation": "Funksiyada `return` yo'q, shuning uchun u `None` qaytaradi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-funksiya-005",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def mm(a, b):\n    return a + b, a - b\n\nx, y = mm(5, 2)\nprint(x, y)",
+      "options": [
+        "3 7",
+        "7 -3",
+        "7 3",
+        "5 2"
+      ],
+      "correct": 2,
+      "explanation": "Funksiya ikki qiymat qaytardi: yig'indi 7 va ayirma 3.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "py-funksiya-006",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Funksiya ichida e'lon qilingan o'zgaruvchi qayerda mavjud?",
+      "options": [
+        "Butun dasturda",
+        "Faqat tashqi funksiyada",
+        "Faqat keyingi qatorda",
+        "Faqat shu funksiya ichida"
+      ],
+      "correct": 3,
+      "explanation": "Funksiya ichidagi o'zgaruvchi tashqarida ko'rinmaydi.",
+      "seconds": 20
+    }
+  ]
+}

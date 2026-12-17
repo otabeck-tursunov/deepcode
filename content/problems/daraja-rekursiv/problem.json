@@ -1,0 +1,64 @@
+{
+  "slug": "daraja-rekursiv",
+  "title": "Daraja (rekursiya)",
+  "step": "rekursiya",
+  "order": 3,
+  "difficulty": "easy",
+  "tags": [
+    "rekursiya",
+    "amallar"
+  ],
+  "fn": {
+    "python": "daraja_rekursiv",
+    "javascript": "darajaRekursiv"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        2,
+        3
+      ],
+      "expected": 8,
+      "sample": true
+    },
+    {
+      "args": [
+        5,
+        0
+      ],
+      "expected": 1,
+      "sample": true
+    },
+    {
+      "args": [
+        3,
+        4
+      ],
+      "expected": 81
+    },
+    {
+      "args": [
+        1,
+        20
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        2,
+        20
+      ],
+      "expected": 1048576,
+      "secret": true
+    },
+    {
+      "args": [
+        5,
+        10
+      ],
+      "expected": 9765625,
+      "secret": true
+    }
+  ]
+}

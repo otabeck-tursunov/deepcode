@@ -1,0 +1,124 @@
+{
+  "slug": "test-toplam-javascript",
+  "title": "To'plam va juftliklar: qadam testi (JavaScript)",
+  "step": "toplam",
+  "language": "javascript",
+  "questions": [
+    {
+      "id": "js-toplam-001",
+      "step": "toplam",
+      "language": "javascript",
+      "tags": [
+        "toplam"
+      ],
+      "prompt": "Natija nima?",
+      "code": "console.log(new Set([1, 2, 2, 3, 3, 3]).size);",
+      "options": [
+        "3",
+        "6",
+        "2",
+        "1"
+      ],
+      "correct": 0,
+      "explanation": "Noyob elementlar: 1, 2, 3.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-toplam-002",
+      "step": "toplam",
+      "language": "javascript",
+      "tags": [
+        "toplam"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const a = new Set([1, 2, 3, 4]);\nconst b = new Set([3, 4, 5]);\nconsole.log([...a].filter((x) => !b.has(x)).join(\",\"));",
+      "options": [
+        "3,4",
+        "1,2",
+        "5",
+        "1,2,5"
+      ],
+      "correct": 1,
+      "explanation": "`a` da bor, `b` da yo'q elementlar: 1 va 2.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-toplam-003",
+      "step": "toplam",
+      "language": "javascript",
+      "tags": [
+        "toplam"
+      ],
+      "prompt": "To'plamdagi elementlar sonini qaysi xususiyat beradi?",
+      "options": [
+        "length",
+        "count",
+        "size",
+        "len"
+      ],
+      "correct": 2,
+      "explanation": "`Set` da `length` yo'q, o'lcham `size` da.",
+      "seconds": 20
+    },
+    {
+      "id": "js-toplam-004",
+      "step": "toplam",
+      "language": "javascript",
+      "tags": [
+        "toplam"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const s = new Set();\nfor (const x of [5, 3, 5, 1]) {\n  s.add(x);\n}\nconsole.log(s.size);",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "3"
+      ],
+      "correct": 3,
+      "explanation": "5 ikki marta qo'shildi, lekin to'plamda bir marta turadi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-toplam-005",
+      "step": "toplam",
+      "language": "javascript",
+      "tags": [
+        "toplam"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const a = new Set([1, 2]);\nconst b = new Set([2, 3]);\nconsole.log([...new Set([...a, ...b])].join(\",\"));",
+      "options": [
+        "1,2,3",
+        "2",
+        "1,3",
+        "1,2,2,3"
+      ],
+      "correct": 0,
+      "explanation": "Ikkala to'plam elementlari bitta `Set` ga solindi, takrorlar olib tashlandi.",
+      "seconds": 25,
+      "verify": true
+    },
+    {
+      "id": "js-toplam-006",
+      "step": "toplam",
+      "language": "javascript",
+      "tags": [
+        "toplam"
+      ],
+      "prompt": "`Set` da elementni tekshirish usuli qaysi?",
+      "options": [
+        "includes",
+        "has",
+        "contains",
+        "exists"
+      ],
+      "correct": 1,
+      "explanation": "`to'plam.has(element)` — tez tekshiruv.",
+      "seconds": 20
+    }
+  ]
+}

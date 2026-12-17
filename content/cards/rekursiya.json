@@ -1,0 +1,206 @@
+[
+  {
+    "id": "py-rekursiya-001",
+    "type": "term",
+    "language": "python",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Rekursiyada to'xtash sharti nima uchun kerak?",
+    "back": "U bo'lmasa funksiya cheksiz o'zini chaqiradi va dastur xato (`RecursionError`) bilan to'xtaydi."
+  },
+  {
+    "id": "py-rekursiya-002",
+    "type": "term",
+    "language": "python",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Eslab qolish (memoizatsiya) nima?",
+    "back": "Hisoblangan natijalarni (masalan lug'atda) saqlab, bir xil masalani qayta hisoblamaslik."
+  },
+  {
+    "id": "py-rekursiya-003",
+    "type": "output",
+    "language": "python",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "def f(n):\n    if n == 0:\n        return 0\n    return n + f(n - 1)\n\nprint(f(4))",
+    "back": "10",
+    "explanation": "4 + 3 + 2 + 1 + 0 = 10."
+  },
+  {
+    "id": "py-rekursiya-004",
+    "type": "output",
+    "language": "python",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "def f(n):\n    if n <= 1:\n        return 1\n    return n * f(n - 1)\n\nprint(f(5))",
+    "back": "120",
+    "explanation": "5 · 4 · 3 · 2 · 1. To'xtash sharti `n <= 1`."
+  },
+  {
+    "id": "py-rekursiya-005",
+    "type": "blank",
+    "language": "python",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "def f(n):\n    if n == 0:\n        return 1\n    return n * f(___)\n\nprint(f(3))",
+    "back": "def f(n):\n    if n == 0:\n        return 1\n    return n * f(n - 1)\n\nprint(f(3))",
+    "explanation": "Masala har qadamda kichrayishi kerak: `n - 1`."
+  },
+  {
+    "id": "py-rekursiya-006",
+    "type": "blank",
+    "language": "python",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "def f(n):\n    if ___:\n        return 0\n    return 1 + f(n - 1)\n\nprint(f(3))",
+    "back": "def f(n):\n    if n == 0:\n        return 0\n    return 1 + f(n - 1)\n\nprint(f(3))",
+    "explanation": "To'xtash sharti: `n == 0`. Funksiya `n` marta chaqirilib, 1 ni `n` marta qo'shadi."
+  },
+  {
+    "id": "js-rekursiya-001",
+    "type": "term",
+    "language": "javascript",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Rekursiyada to'xtash sharti nima uchun kerak?",
+    "back": "U bo'lmasa funksiya cheksiz o'zini chaqiradi va dastur `RangeError: Maximum call stack size exceeded` bilan to'xtaydi."
+  },
+  {
+    "id": "js-rekursiya-002",
+    "type": "term",
+    "language": "javascript",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Eslab qolish (memoizatsiya) nima?",
+    "back": "Hisoblangan natijalarni (masalan obyektda) saqlab, bir xil masalani qayta hisoblamaslik."
+  },
+  {
+    "id": "js-rekursiya-003",
+    "type": "output",
+    "language": "javascript",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "function f(n) {\n  if (n === 0) return 0;\n  return n + f(n - 1);\n}\nconsole.log(f(4));",
+    "back": "10",
+    "explanation": "4 + 3 + 2 + 1 + 0 = 10."
+  },
+  {
+    "id": "js-rekursiya-004",
+    "type": "output",
+    "language": "javascript",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bu kod nima chiqaradi?",
+    "code": "function f(n) {\n  if (n <= 1) return 1;\n  return n * f(n - 1);\n}\nconsole.log(f(5));",
+    "back": "120",
+    "explanation": "5 · 4 · 3 · 2 · 1. To'xtash sharti `n <= 1`."
+  },
+  {
+    "id": "js-rekursiya-005",
+    "type": "blank",
+    "language": "javascript",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "function f(n) {\n  if (n === 0) return 1;\n  return n * f(___);\n}\nconsole.log(f(3));",
+    "back": "function f(n) {\n  if (n === 0) return 1;\n  return n * f(n - 1);\n}\nconsole.log(f(3));",
+    "explanation": "Masala har qadamda kichrayishi kerak: `n - 1`."
+  },
+  {
+    "id": "js-rekursiya-006",
+    "type": "blank",
+    "language": "javascript",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bo'sh joyni to'ldiring (___)",
+    "code": "function f(n) {\n  if (___) return 0;\n  return 1 + f(n - 1);\n}\nconsole.log(f(3));",
+    "back": "function f(n) {\n  if (n === 0) return 0;\n  return 1 + f(n - 1);\n}\nconsole.log(f(3));",
+    "explanation": "To'xtash sharti: `n === 0`. Funksiya `n` marta chaqirilib, 1 ni `n` marta qo'shadi."
+  },
+  {
+    "id": "cmp-rekursiya-001",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "def f(n):\n    if n == 0:\n        return 1\n    return n * f(n - 1)\n\nprint(f(4))",
+    "back": "function f(n) {\n  if (n === 0) return 1;\n  return n * f(n - 1);\n}\n\nconsole.log(f(4));",
+    "explanation": "Rekursiya mantig'i ikkala tilda bir xil: to'xtash sharti va kichraytirib chaqirish."
+  },
+  {
+    "id": "cmp-rekursiya-002",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "def y(n):\n    if n == 0:\n        return 0\n    return n + y(n - 1)\n\nprint(y(5))",
+    "back": "function y(n) {\n  if (n === 0) return 0;\n  return n + y(n - 1);\n}\n\nconsole.log(y(5));",
+    "explanation": "1 dan `n` gacha yig'indi: `y(n) = n + y(n - 1)`."
+  },
+  {
+    "id": "cmp-rekursiya-003",
+    "type": "compare",
+    "language": "python",
+    "backLanguage": "javascript",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "def d(a, n):\n    if n == 0:\n        return 1\n    return a * d(a, n - 1)\n\nprint(d(2, 5))",
+    "back": "function d(a, n) {\n  if (n === 0) return 1;\n  return a * d(a, n - 1);\n}\n\nconsole.log(d(2, 5));",
+    "explanation": "Daraja: `aⁿ = a · aⁿ⁻¹`, `a⁰ = 1`."
+  },
+  {
+    "id": "cmp-rekursiya-004",
+    "type": "compare",
+    "language": "javascript",
+    "backLanguage": "python",
+    "step": "rekursiya",
+    "tags": [
+      "rekursiya"
+    ],
+    "front": "Bu kod ikkinchi tilda qanday yoziladi?",
+    "code": "function t(s) {\n  if (s === \"\") return \"\";\n  return t(s.slice(1)) + s[0];\n}\n\nconsole.log(t(\"abc\"));",
+    "back": "def t(s):\n    if s == \"\":\n        return \"\"\n    return t(s[1:]) + s[0]\n\n\nprint(t(\"abc\"))",
+    "explanation": "Kesim: Python'da `s[1:]`, JavaScript'da `s.slice(1)`."
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "slug": "uchlik-yigindisi-nol",
+  "title": "Yig'indisi nol bo'lgan uchliklar",
+  "step": "toplam",
+  "order": 2,
+  "difficulty": "hard",
+  "tags": [
+    "toplam",
+    "royxat",
+    "sikl",
+    "sanash"
+  ],
+  "fn": {
+    "python": "uchlik_yigindisi_nol",
+    "javascript": "uchlikYigindisiNol"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          -1,
+          0,
+          1,
+          2,
+          -1,
+          -4
+        ]
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          -3
+        ]
+      ],
+      "expected": 1,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          -2,
+          0,
+          1,
+          1,
+          2
+        ]
+      ],
+      "expected": 2,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          3,
+          -1,
+          -2,
+          0,
+          0,
+          0,
+          5,
+          -5
+        ]
+      ],
+      "expected": 3,
+      "secret": true
+    }
+  ]
+}
