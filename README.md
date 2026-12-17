@@ -28,5 +28,6 @@ Boshqa buyruqlar: `npm test`, `cd judge && npm test`, `npm run check:content`, `
 
 1. Loyihani GitHub'ga joylang (Render Git'dan deploy qiladi).
 2. Render'da **New → Blueprint** ni tanlab, shu repozitoriyni ulang: `render.yaml` uchta resursni yaratadi (`deepcode-web`, `deepcode-judge`, `deepcode-db`).
-3. Birinchi deploydan keyin `deepcode-web` ga `JUDGE_URL` (judge manzili), `TELEGRAM_BOT_TOKEN` va `TELEGRAM_BOT_USERNAME` ni kiriting.
+3. Birinchi admin: avval saytda ro'yxatdan o'ting (yoki Telegram orqali kiring), so'ng `deepcode-web` ga `ADMIN_LOGINS=<loginingiz>` muhit o'zgaruvchisini qo'shing. Server ishga tushganda shu akkaunt admin bo'ladi.
+4. Birinchi deploydan keyin `deepcode-web` ga `JUDGE_URL` (judge manzili), `TELEGRAM_BOT_TOKEN` va `TELEGRAM_BOT_USERNAME` ni kiriting.
 4. Deploy oldidan: `npm test` va `npm run check:content`. Haqiqiy foydalanuvchilardan oldin web va bazani pullik rejaga o'tkazing, kunlik zaxira nusxani yoqing, judge uchun kamida 1 GB xotira tanlang. Jonli quiz xonalari server xotirasida turadi: dars paytida deploy qilmang.
