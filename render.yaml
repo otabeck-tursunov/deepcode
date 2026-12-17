@@ -11,7 +11,7 @@ services:
     name: deepcode-web
     runtime: node
     plan: free            # real foydalanuvchilar uchun: starter yoki yuqori
-    buildCommand: npm ci && npm run build
+    buildCommand: npm ci --include=dev && npm run build   # NODE_ENV=production bo'lsa ham vite o'rnatilsin
     startCommand: npm run migrate && npm start
     healthCheckPath: /api/health
     envVars:
