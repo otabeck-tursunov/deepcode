@@ -1,0 +1,58 @@
+{
+  "slug": "birinchi-va-oxirgi",
+  "title": "Birinchi va oxirgi belgi",
+  "step": "matn",
+  "order": 3,
+  "difficulty": "easy",
+  "tags": [
+    "matn",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "birinchi_va_oxirgi",
+    "javascript": "birinchiVaOxirgi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "salom"
+      ],
+      "expected": "sm",
+      "sample": true
+    },
+    {
+      "args": [
+        "a"
+      ],
+      "expected": "aa",
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": ""
+    },
+    {
+      "args": [
+        "ab"
+      ],
+      "expected": "ab"
+    },
+    {
+      "args": [
+        "Python"
+      ],
+      "expected": "Pn",
+      "secret": true
+    },
+    {
+      "args": [
+        "xyz"
+      ],
+      "expected": "xz",
+      "secret": true
+    }
+  ]
+}

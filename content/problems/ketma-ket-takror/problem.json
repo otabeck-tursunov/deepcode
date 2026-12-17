@@ -1,0 +1,59 @@
+{
+  "slug": "ketma-ket-takror",
+  "title": "Eng uzun takror",
+  "step": "matn",
+  "order": 5,
+  "difficulty": "medium",
+  "tags": [
+    "matn",
+    "sanash",
+    "sikl"
+  ],
+  "fn": {
+    "python": "ketma_ket_takror",
+    "javascript": "ketmaKetTakror"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "aabbbc"
+      ],
+      "expected": 3,
+      "sample": true
+    },
+    {
+      "args": [
+        "abc"
+      ],
+      "expected": 1,
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        "a"
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        "xxxyyyyzz"
+      ],
+      "expected": 4,
+      "secret": true
+    },
+    {
+      "args": [
+        "aaaa"
+      ],
+      "expected": 4,
+      "secret": true
+    }
+  ]
+}

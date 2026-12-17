@@ -1,0 +1,72 @@
+{
+  "slug": "lugat-yigindisi",
+  "title": "Lug'at qiymatlari yig'indisi",
+  "step": "lugat",
+  "order": 3,
+  "difficulty": "easy",
+  "tags": [
+    "lugat",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "lugat_yigindisi",
+    "javascript": "lugatYigindisi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        {
+          "a": 1,
+          "b": 2
+        }
+      ],
+      "expected": 3,
+      "sample": true
+    },
+    {
+      "args": [
+        {
+          "x": 10
+        }
+      ],
+      "expected": 10,
+      "sample": true
+    },
+    {
+      "args": [
+        {}
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        {
+          "p": -3,
+          "q": 3
+        }
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        {
+          "olma": 5,
+          "anor": 8,
+          "nok": 2
+        }
+      ],
+      "expected": 15,
+      "secret": true
+    },
+    {
+      "args": [
+        {
+          "k": 0
+        }
+      ],
+      "expected": 0,
+      "secret": true
+    }
+  ]
+}

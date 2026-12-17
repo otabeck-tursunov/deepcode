@@ -1,0 +1,96 @@
+{
+  "slug": "royxatni-teskarila",
+  "title": "Ro'yxatni teskarilash",
+  "step": "royxat",
+  "order": 4,
+  "difficulty": "easy",
+  "tags": [
+    "royxat",
+    "sikl"
+  ],
+  "fn": {
+    "python": "royxatni_teskarila",
+    "javascript": "royxatniTeskarila"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "expected": [
+        3,
+        2,
+        1
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          "a",
+          "b"
+        ]
+      ],
+      "expected": [
+        "b",
+        "a"
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": []
+    },
+    {
+      "args": [
+        [
+          7
+        ]
+      ],
+      "expected": [
+        7
+      ]
+    },
+    {
+      "args": [
+        [
+          5,
+          4,
+          3,
+          2,
+          1
+        ]
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          1,
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        2,
+        1,
+        1
+      ],
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "bosh-harflar-soni",
+  "title": "Bosh harflar soni",
+  "step": "matn",
+  "order": 4,
+  "difficulty": "easy",
+  "tags": [
+    "matn",
+    "sanash"
+  ],
+  "fn": {
+    "python": "bosh_harflar_soni",
+    "javascript": "boshHarflarSoni"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "Salom Dunyo"
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        "salom"
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        "ABC"
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        "Kod Yozish Qiziq"
+      ],
+      "expected": 3,
+      "secret": true
+    },
+    {
+      "args": [
+        "a1B2"
+      ],
+      "expected": 1,
+      "secret": true
+    }
+  ]
+}

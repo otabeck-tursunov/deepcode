@@ -1,0 +1,59 @@
+{
+  "slug": "matnni-siqish",
+  "title": "Matnni siqish",
+  "step": "matn",
+  "order": 1,
+  "difficulty": "hard",
+  "tags": [
+    "matn",
+    "sikl",
+    "sanash"
+  ],
+  "fn": {
+    "python": "matnni_siqish",
+    "javascript": "matnniSiqish"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "aaabcc"
+      ],
+      "expected": "a3b1c2",
+      "sample": true
+    },
+    {
+      "args": [
+        "a"
+      ],
+      "expected": "a1",
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": ""
+    },
+    {
+      "args": [
+        "abc"
+      ],
+      "expected": "a1b1c1"
+    },
+    {
+      "args": [
+        "zzzzzzzzzzzz"
+      ],
+      "expected": "z12",
+      "secret": true
+    },
+    {
+      "args": [
+        "aabbaa"
+      ],
+      "expected": "a2b2a2",
+      "secret": true
+    }
+  ]
+}

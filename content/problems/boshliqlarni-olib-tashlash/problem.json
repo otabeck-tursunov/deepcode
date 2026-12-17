@@ -1,0 +1,58 @@
+{
+  "slug": "boshliqlarni-olib-tashlash",
+  "title": "Bo'shliqlarni olib tashlash",
+  "step": "matn",
+  "order": 5,
+  "difficulty": "easy",
+  "tags": [
+    "matn",
+    "sikl"
+  ],
+  "fn": {
+    "python": "boshliqlarni_olib_tashlash",
+    "javascript": "boshliqlarniOlibTashlash"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "a b c"
+      ],
+      "expected": "abc",
+      "sample": true
+    },
+    {
+      "args": [
+        "salom"
+      ],
+      "expected": "salom",
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": ""
+    },
+    {
+      "args": [
+        "   "
+      ],
+      "expected": ""
+    },
+    {
+      "args": [
+        "bir ikki uch"
+      ],
+      "expected": "birikkiuch",
+      "secret": true
+    },
+    {
+      "args": [
+        " x "
+      ],
+      "expected": "x",
+      "secret": true
+    }
+  ]
+}

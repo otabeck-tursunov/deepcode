@@ -1,0 +1,103 @@
+{
+  "slug": "eng-kop-uchragan-son",
+  "title": "Eng ko'p uchragan son",
+  "step": "lugat",
+  "order": 3,
+  "difficulty": "hard",
+  "tags": [
+    "lugat",
+    "sanash",
+    "royxat"
+  ],
+  "fn": {
+    "python": "eng_kop_uchragan_son",
+    "javascript": "engKopUchraganSon"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          2,
+          3,
+          3
+        ]
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          5
+        ]
+      ],
+      "expected": 5,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          4,
+          4,
+          1,
+          1,
+          4
+        ]
+      ],
+      "expected": 4
+    },
+    {
+      "args": [
+        [
+          7,
+          8,
+          8,
+          7,
+          9
+        ]
+      ],
+      "expected": 7
+    },
+    {
+      "args": [
+        [
+          -1,
+          -1,
+          2
+        ]
+      ],
+      "expected": -1,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          3,
+          3,
+          2,
+          2,
+          1
+        ]
+      ],
+      "expected": 2,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          10,
+          20,
+          20,
+          10,
+          30,
+          30
+        ]
+      ],
+      "expected": 10,
+      "secret": true
+    }
+  ]
+}

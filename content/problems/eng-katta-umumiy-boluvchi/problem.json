@@ -1,0 +1,65 @@
+{
+  "slug": "eng-katta-umumiy-boluvchi",
+  "title": "Eng katta umumiy bo'luvchi",
+  "step": "sikl",
+  "order": 4,
+  "difficulty": "medium",
+  "tags": [
+    "sikl",
+    "qidirish",
+    "amallar"
+  ],
+  "fn": {
+    "python": "eng_katta_umumiy_boluvchi",
+    "javascript": "engKattaUmumiyBoluvchi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        12,
+        18
+      ],
+      "expected": 6,
+      "sample": true
+    },
+    {
+      "args": [
+        7,
+        13
+      ],
+      "expected": 1,
+      "sample": true
+    },
+    {
+      "args": [
+        10,
+        10
+      ],
+      "expected": 10
+    },
+    {
+      "args": [
+        100,
+        75
+      ],
+      "expected": 25
+    },
+    {
+      "args": [
+        17,
+        51
+      ],
+      "expected": 17,
+      "secret": true
+    },
+    {
+      "args": [
+        1,
+        999
+      ],
+      "expected": 1,
+      "secret": true
+    }
+  ]
+}

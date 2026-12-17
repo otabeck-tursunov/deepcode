@@ -1,0 +1,64 @@
+{
+  "slug": "ikki-sonni-solishtir",
+  "title": "Ikki sonni solishtirish",
+  "step": "shart",
+  "order": 4,
+  "difficulty": "easy",
+  "tags": [
+    "shart",
+    "amallar"
+  ],
+  "fn": {
+    "python": "ikki_sonni_solishtir",
+    "javascript": "ikkiSonniSolishtir"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        5,
+        3
+      ],
+      "expected": "birinchi katta",
+      "sample": true
+    },
+    {
+      "args": [
+        2,
+        9
+      ],
+      "expected": "ikkinchi katta",
+      "sample": true
+    },
+    {
+      "args": [
+        4,
+        4
+      ],
+      "expected": "teng"
+    },
+    {
+      "args": [
+        -1,
+        -2
+      ],
+      "expected": "birinchi katta"
+    },
+    {
+      "args": [
+        0,
+        0
+      ],
+      "expected": "teng",
+      "secret": true
+    },
+    {
+      "args": [
+        -5,
+        5
+      ],
+      "expected": "ikkinchi katta",
+      "secret": true
+    }
+  ]
+}

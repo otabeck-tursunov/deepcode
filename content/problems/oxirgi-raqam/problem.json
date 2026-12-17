@@ -1,0 +1,58 @@
+{
+  "slug": "oxirgi-raqam",
+  "title": "Sonning oxirgi raqami",
+  "step": "asoslar",
+  "order": 7,
+  "difficulty": "easy",
+  "tags": [
+    "asoslar",
+    "amallar"
+  ],
+  "fn": {
+    "python": "oxirgi_raqam",
+    "javascript": "oxirgiRaqam"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        123
+      ],
+      "expected": 3,
+      "sample": true
+    },
+    {
+      "args": [
+        7
+      ],
+      "expected": 7,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        98765
+      ],
+      "expected": 5,
+      "secret": true
+    },
+    {
+      "args": [
+        10
+      ],
+      "expected": 0,
+      "secret": true
+    }
+  ]
+}

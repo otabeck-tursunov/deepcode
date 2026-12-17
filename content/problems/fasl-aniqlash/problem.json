@@ -1,0 +1,72 @@
+{
+  "slug": "fasl-aniqlash",
+  "title": "Oy bo'yicha fasl",
+  "step": "shart",
+  "order": 3,
+  "difficulty": "medium",
+  "tags": [
+    "shart",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "fasl_aniqlash",
+    "javascript": "faslAniqlash"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        1
+      ],
+      "expected": "qish",
+      "sample": true
+    },
+    {
+      "args": [
+        7
+      ],
+      "expected": "yoz",
+      "sample": true
+    },
+    {
+      "args": [
+        3
+      ],
+      "expected": "bahor"
+    },
+    {
+      "args": [
+        11
+      ],
+      "expected": "kuz"
+    },
+    {
+      "args": [
+        12
+      ],
+      "expected": "qish",
+      "secret": true
+    },
+    {
+      "args": [
+        8
+      ],
+      "expected": "yoz",
+      "secret": true
+    },
+    {
+      "args": [
+        5
+      ],
+      "expected": "bahor",
+      "secret": true
+    },
+    {
+      "args": [
+        9
+      ],
+      "expected": "kuz",
+      "secret": true
+    }
+  ]
+}

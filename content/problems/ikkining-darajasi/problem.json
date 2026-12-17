@@ -1,0 +1,58 @@
+{
+  "slug": "ikkining-darajasi",
+  "title": "Ikkining darajasi",
+  "step": "sikl",
+  "order": 4,
+  "difficulty": "easy",
+  "tags": [
+    "sikl",
+    "amallar"
+  ],
+  "fn": {
+    "python": "ikkining_darajasi",
+    "javascript": "ikkiningDarajasi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        3
+      ],
+      "expected": 8,
+      "sample": true
+    },
+    {
+      "args": [
+        10
+      ],
+      "expected": 1024,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        30
+      ],
+      "expected": 1073741824,
+      "secret": true
+    },
+    {
+      "args": [
+        20
+      ],
+      "expected": 1048576,
+      "secret": true
+    }
+  ]
+}

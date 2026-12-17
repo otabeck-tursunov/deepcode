@@ -1,0 +1,66 @@
+{
+  "slug": "tub-sonlar-soni",
+  "title": "Tub sonlar soni",
+  "step": "sikl",
+  "order": 1,
+  "difficulty": "hard",
+  "tags": [
+    "sikl",
+    "sanash",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "tub_sonlar_soni",
+    "javascript": "tubSonlarSoni"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        10
+      ],
+      "expected": 4,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        2
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": 25
+    },
+    {
+      "args": [
+        1000
+      ],
+      "expected": 168,
+      "secret": true
+    },
+    {
+      "args": [
+        5000
+      ],
+      "expected": 669,
+      "secret": true
+    },
+    {
+      "args": [
+        10000
+      ],
+      "expected": 1229,
+      "secret": true
+    }
+  ]
+}

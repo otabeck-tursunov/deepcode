@@ -1,0 +1,64 @@
+{
+  "slug": "anagramma-mi",
+  "title": "Anagramma",
+  "step": "matn",
+  "order": 2,
+  "difficulty": "hard",
+  "tags": [
+    "matn",
+    "sanash"
+  ],
+  "fn": {
+    "python": "anagramma_mi",
+    "javascript": "anagrammaMi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "listen",
+        "silent"
+      ],
+      "expected": true,
+      "sample": true
+    },
+    {
+      "args": [
+        "abc",
+        "abd"
+      ],
+      "expected": false,
+      "sample": true
+    },
+    {
+      "args": [
+        "",
+        ""
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "Dormitory",
+        "Dirty room"
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "a",
+        "aa"
+      ],
+      "expected": false,
+      "secret": true
+    },
+    {
+      "args": [
+        "Astronomer",
+        "Moon starer"
+      ],
+      "expected": true,
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "sozlar-soni",
+  "title": "Matndagi so'zlar soni",
+  "step": "matn",
+  "order": 3,
+  "difficulty": "medium",
+  "tags": [
+    "matn",
+    "sanash"
+  ],
+  "fn": {
+    "python": "sozlar_soni",
+    "javascript": "sozlarSoni"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "salom dunyo"
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        "bir"
+      ],
+      "expected": 1,
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        "  a  b "
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        "kod  yozish   qiziq"
+      ],
+      "expected": 3,
+      "secret": true
+    },
+    {
+      "args": [
+        "     "
+      ],
+      "expected": 0,
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+`n` (1 dan 1000 gacha) berilgan. `n`-tub sonni qaytaring: 2, 3, 5, 7, 11, ...
+
+**Misol:** `n = 1` → `2`, `n = 5` → `11`.

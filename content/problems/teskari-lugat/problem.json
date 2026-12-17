@@ -1,0 +1,86 @@
+{
+  "slug": "teskari-lugat",
+  "title": "Teskari lug'at",
+  "step": "lugat",
+  "order": 2,
+  "difficulty": "medium",
+  "tags": [
+    "lugat",
+    "sikl"
+  ],
+  "fn": {
+    "python": "teskari_lugat",
+    "javascript": "teskariLugat"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        {
+          "a": "x",
+          "b": "y"
+        }
+      ],
+      "expected": {
+        "x": "a",
+        "y": "b"
+      },
+      "sample": true
+    },
+    {
+      "args": [
+        {
+          "salom": "hello"
+        }
+      ],
+      "expected": {
+        "hello": "salom"
+      },
+      "sample": true
+    },
+    {
+      "args": [
+        {}
+      ],
+      "expected": {}
+    },
+    {
+      "args": [
+        {
+          "i": "ii",
+          "j": "jj",
+          "k": "kk"
+        }
+      ],
+      "expected": {
+        "ii": "i",
+        "jj": "j",
+        "kk": "k"
+      }
+    },
+    {
+      "args": [
+        {
+          "olma": "apple",
+          "anor": "pomegranate"
+        }
+      ],
+      "expected": {
+        "apple": "olma",
+        "pomegranate": "anor"
+      },
+      "secret": true
+    },
+    {
+      "args": [
+        {
+          "u": "v"
+        }
+      ],
+      "expected": {
+        "v": "u"
+      },
+      "secret": true
+    }
+  ]
+}

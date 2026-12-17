@@ -1,0 +1,78 @@
+{
+  "slug": "eng-katta-qiymat-kaliti",
+  "title": "Eng katta qiymatli kalit",
+  "step": "lugat",
+  "order": 1,
+  "difficulty": "medium",
+  "tags": [
+    "lugat",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "eng_katta_qiymat_kaliti",
+    "javascript": "engKattaQiymatKaliti"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        {
+          "a": 1,
+          "b": 5,
+          "c": 3
+        }
+      ],
+      "expected": "b",
+      "sample": true
+    },
+    {
+      "args": [
+        {
+          "x": 2,
+          "y": 2
+        }
+      ],
+      "expected": "x",
+      "sample": true
+    },
+    {
+      "args": [
+        {
+          "k": 0
+        }
+      ],
+      "expected": "k"
+    },
+    {
+      "args": [
+        {
+          "u": 7,
+          "v": 1,
+          "w": 9
+        }
+      ],
+      "expected": "w"
+    },
+    {
+      "args": [
+        {
+          "p": -1,
+          "q": -5
+        }
+      ],
+      "expected": "p",
+      "secret": true
+    },
+    {
+      "args": [
+        {
+          "a": 3,
+          "b": 3,
+          "c": 3
+        }
+      ],
+      "expected": "a",
+      "secret": true
+    }
+  ]
+}

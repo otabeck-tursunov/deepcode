@@ -1,0 +1,108 @@
+{
+  "slug": "ikkita-son-yigindisi",
+  "title": "Yig'indisi maqsadga teng ikki son",
+  "step": "royxat",
+  "order": 2,
+  "difficulty": "hard",
+  "tags": [
+    "royxat",
+    "qidirish",
+    "sikl",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "ikkita_son_yigindisi",
+    "javascript": "ikkitaSonYigindisi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          2,
+          7,
+          11,
+          15
+        ],
+        9
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          3,
+          2,
+          4
+        ],
+        6
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          1,
+          2
+        ],
+        10
+      ],
+      "expected": []
+    },
+    {
+      "args": [
+        [
+          3,
+          3
+        ],
+        6
+      ],
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "args": [
+        [
+          1,
+          5,
+          3,
+          7
+        ],
+        8
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [],
+        5
+      ],
+      "expected": [],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          4
+        ],
+        8
+      ],
+      "expected": [],
+      "secret": true
+    }
+  ]
+}

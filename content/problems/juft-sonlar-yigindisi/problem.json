@@ -1,0 +1,58 @@
+{
+  "slug": "juft-sonlar-yigindisi",
+  "title": "Juft sonlar yig'indisi",
+  "step": "sikl",
+  "order": 3,
+  "difficulty": "easy",
+  "tags": [
+    "sikl",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "juft_sonlar_yigindisi",
+    "javascript": "juftSonlarYigindisi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        10
+      ],
+      "expected": 30,
+      "sample": true
+    },
+    {
+      "args": [
+        9
+      ],
+      "expected": 20,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": 2550,
+      "secret": true
+    },
+    {
+      "args": [
+        2
+      ],
+      "expected": 2,
+      "secret": true
+    }
+  ]
+}

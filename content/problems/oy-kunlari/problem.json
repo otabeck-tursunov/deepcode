@@ -1,0 +1,81 @@
+{
+  "slug": "oy-kunlari",
+  "title": "Oyda necha kun bor",
+  "step": "shart",
+  "order": 1,
+  "difficulty": "hard",
+  "tags": [
+    "shart",
+    "chegara-holati",
+    "amallar"
+  ],
+  "fn": {
+    "python": "oy_kunlari",
+    "javascript": "oyKunlari"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        2,
+        2024
+      ],
+      "expected": 29,
+      "sample": true
+    },
+    {
+      "args": [
+        2,
+        2023
+      ],
+      "expected": 28,
+      "sample": true
+    },
+    {
+      "args": [
+        4,
+        2023
+      ],
+      "expected": 30
+    },
+    {
+      "args": [
+        12,
+        2023
+      ],
+      "expected": 31
+    },
+    {
+      "args": [
+        2,
+        1900
+      ],
+      "expected": 28,
+      "secret": true
+    },
+    {
+      "args": [
+        2,
+        2000
+      ],
+      "expected": 29,
+      "secret": true
+    },
+    {
+      "args": [
+        9,
+        2024
+      ],
+      "expected": 30,
+      "secret": true
+    },
+    {
+      "args": [
+        1,
+        2024
+      ],
+      "expected": 31,
+      "secret": true
+    }
+  ]
+}

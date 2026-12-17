@@ -1,0 +1,106 @@
+{
+  "slug": "royxatdan-lugat",
+  "title": "Ikki ro'yxatdan lug'at",
+  "step": "lugat",
+  "order": 2,
+  "difficulty": "easy",
+  "tags": [
+    "lugat",
+    "royxat"
+  ],
+  "fn": {
+    "python": "royxatdan_lugat",
+    "javascript": "royxatdanLugat"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          "a",
+          "b"
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": {
+        "a": 1,
+        "b": 2
+      },
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          "ism"
+        ],
+        [
+          "Ali"
+        ]
+      ],
+      "expected": {
+        "ism": "Ali"
+      },
+      "sample": true
+    },
+    {
+      "args": [
+        [],
+        []
+      ],
+      "expected": {}
+    },
+    {
+      "args": [
+        [
+          "x",
+          "y",
+          "z"
+        ],
+        [
+          10,
+          20,
+          30
+        ]
+      ],
+      "expected": {
+        "x": 10,
+        "y": 20,
+        "z": 30
+      }
+    },
+    {
+      "args": [
+        [
+          "olma",
+          "anor"
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "expected": {
+        "olma": 5,
+        "anor": 8
+      },
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          "k"
+        ],
+        [
+          0
+        ]
+      ],
+      "expected": {
+        "k": 0
+      },
+      "secret": true
+    }
+  ]
+}

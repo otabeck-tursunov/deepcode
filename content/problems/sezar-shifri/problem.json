@@ -1,0 +1,65 @@
+{
+  "slug": "sezar-shifri",
+  "title": "Sezar shifri",
+  "step": "matn",
+  "order": 4,
+  "difficulty": "medium",
+  "tags": [
+    "matn",
+    "sikl",
+    "amallar"
+  ],
+  "fn": {
+    "python": "sezar_shifri",
+    "javascript": "sezarShifri"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "abc",
+        1
+      ],
+      "expected": "bcd",
+      "sample": true
+    },
+    {
+      "args": [
+        "xyz",
+        3
+      ],
+      "expected": "abc",
+      "sample": true
+    },
+    {
+      "args": [
+        "salom dunyo",
+        0
+      ],
+      "expected": "salom dunyo"
+    },
+    {
+      "args": [
+        "a b",
+        2
+      ],
+      "expected": "c d"
+    },
+    {
+      "args": [
+        "zebra",
+        25
+      ],
+      "expected": "ydaqz",
+      "secret": true
+    },
+    {
+      "args": [
+        "hello world",
+        13
+      ],
+      "expected": "uryyb jbeyq",
+      "secret": true
+    }
+  ]
+}

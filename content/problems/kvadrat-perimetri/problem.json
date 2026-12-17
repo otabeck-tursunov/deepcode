@@ -1,0 +1,58 @@
+{
+  "slug": "kvadrat-perimetri",
+  "title": "Kvadrat perimetri",
+  "step": "asoslar",
+  "order": 4,
+  "difficulty": "easy",
+  "tags": [
+    "asoslar",
+    "amallar"
+  ],
+  "fn": {
+    "python": "kvadrat_perimetri",
+    "javascript": "kvadratPerimetri"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        5
+      ],
+      "expected": 20,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 4,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        12
+      ],
+      "expected": 48
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": 400,
+      "secret": true
+    },
+    {
+      "args": [
+        7
+      ],
+      "expected": 28,
+      "secret": true
+    }
+  ]
+}

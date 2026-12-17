@@ -1,0 +1,59 @@
+{
+  "slug": "raqamlar-yigindisi",
+  "title": "Raqamlar yig'indisi",
+  "step": "sikl",
+  "order": 5,
+  "difficulty": "easy",
+  "tags": [
+    "sikl",
+    "yigindi",
+    "amallar"
+  ],
+  "fn": {
+    "python": "raqamlar_yigindisi",
+    "javascript": "raqamlarYigindisi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        123
+      ],
+      "expected": 6,
+      "sample": true
+    },
+    {
+      "args": [
+        9
+      ],
+      "expected": 9,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        1000
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        99999
+      ],
+      "expected": 45,
+      "secret": true
+    },
+    {
+      "args": [
+        4096
+      ],
+      "expected": 19,
+      "secret": true
+    }
+  ]
+}

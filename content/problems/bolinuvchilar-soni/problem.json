@@ -1,0 +1,59 @@
+{
+  "slug": "bolinuvchilar-soni",
+  "title": "Bo'luvchilar soni",
+  "step": "sikl",
+  "order": 3,
+  "difficulty": "medium",
+  "tags": [
+    "sikl",
+    "sanash",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "boluvchilar_soni",
+    "javascript": "boluvchilarSoni"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        12
+      ],
+      "expected": 6,
+      "sample": true
+    },
+    {
+      "args": [
+        7
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        36
+      ],
+      "expected": 9
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": 9,
+      "secret": true
+    },
+    {
+      "args": [
+        97
+      ],
+      "expected": 2,
+      "secret": true
+    }
+  ]
+}

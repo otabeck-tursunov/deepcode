@@ -1,0 +1,119 @@
+{
+  "slug": "sozlarni-guruhlash",
+  "title": "So'zlarni bosh harf bo'yicha guruhlash",
+  "step": "lugat",
+  "order": 2,
+  "difficulty": "hard",
+  "tags": [
+    "lugat",
+    "royxat",
+    "matn"
+  ],
+  "fn": {
+    "python": "sozlarni_guruhlash",
+    "javascript": "sozlarniGuruhlash"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          "olma",
+          "anor",
+          "ol",
+          "nok"
+        ]
+      ],
+      "expected": {
+        "o": [
+          "olma",
+          "ol"
+        ],
+        "a": [
+          "anor"
+        ],
+        "n": [
+          "nok"
+        ]
+      },
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          "bir"
+        ]
+      ],
+      "expected": {
+        "b": [
+          "bir"
+        ]
+      },
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": {}
+    },
+    {
+      "args": [
+        [
+          "ali",
+          "vali",
+          "anvar",
+          "vahid"
+        ]
+      ],
+      "expected": {
+        "a": [
+          "ali",
+          "anvar"
+        ],
+        "v": [
+          "vali",
+          "vahid"
+        ]
+      }
+    },
+    {
+      "args": [
+        [
+          "kod",
+          "kitob",
+          "kamera",
+          "bit"
+        ]
+      ],
+      "expected": {
+        "k": [
+          "kod",
+          "kitob",
+          "kamera"
+        ],
+        "b": [
+          "bit"
+        ]
+      },
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          "z",
+          "z",
+          "z"
+        ]
+      ],
+      "expected": {
+        "z": [
+          "z",
+          "z",
+          "z"
+        ]
+      },
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "kollats-qadamlari",
+  "title": "Kollats qadamlari",
+  "step": "sikl",
+  "order": 5,
+  "difficulty": "medium",
+  "tags": [
+    "sikl",
+    "sanash",
+    "shart"
+  ],
+  "fn": {
+    "python": "kollats_qadamlari",
+    "javascript": "kollatsQadamlari"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        6
+      ],
+      "expected": 8,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        7
+      ],
+      "expected": 16
+    },
+    {
+      "args": [
+        27
+      ],
+      "expected": 111
+    },
+    {
+      "args": [
+        97
+      ],
+      "expected": 118,
+      "secret": true
+    },
+    {
+      "args": [
+        3
+      ],
+      "expected": 7,
+      "secret": true
+    },
+    {
+      "args": [
+        2
+      ],
+      "expected": 1,
+      "secret": true
+    }
+  ]
+}

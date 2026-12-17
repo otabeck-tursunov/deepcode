@@ -1,0 +1,80 @@
+{
+  "slug": "uchburchak-turi",
+  "title": "Uchburchak turi",
+  "step": "shart",
+  "order": 2,
+  "difficulty": "medium",
+  "tags": [
+    "shart",
+    "chegara-holati",
+    "amallar"
+  ],
+  "fn": {
+    "python": "uchburchak_turi",
+    "javascript": "uchburchakTuri"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        3,
+        3,
+        3
+      ],
+      "expected": "teng tomonli",
+      "sample": true
+    },
+    {
+      "args": [
+        3,
+        4,
+        5
+      ],
+      "expected": "turli tomonli",
+      "sample": true
+    },
+    {
+      "args": [
+        5,
+        5,
+        8
+      ],
+      "expected": "teng yonli"
+    },
+    {
+      "args": [
+        1,
+        2,
+        3
+      ],
+      "expected": "uchburchak emas"
+    },
+    {
+      "args": [
+        2,
+        2,
+        4
+      ],
+      "expected": "uchburchak emas",
+      "secret": true
+    },
+    {
+      "args": [
+        7,
+        10,
+        5
+      ],
+      "expected": "turli tomonli",
+      "secret": true
+    },
+    {
+      "args": [
+        2,
+        3,
+        2
+      ],
+      "expected": "teng yonli",
+      "secret": true
+    }
+  ]
+}

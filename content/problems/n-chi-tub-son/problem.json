@@ -1,0 +1,66 @@
+{
+  "slug": "n-chi-tub-son",
+  "title": "N-chi tub son",
+  "step": "sikl",
+  "order": 2,
+  "difficulty": "hard",
+  "tags": [
+    "sikl",
+    "qidirish",
+    "sanash"
+  ],
+  "fn": {
+    "python": "n_chi_tub_son",
+    "javascript": "nChiTubSon"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        1
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        5
+      ],
+      "expected": 11,
+      "sample": true
+    },
+    {
+      "args": [
+        2
+      ],
+      "expected": 3
+    },
+    {
+      "args": [
+        10
+      ],
+      "expected": 29
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": 541,
+      "secret": true
+    },
+    {
+      "args": [
+        168
+      ],
+      "expected": 997,
+      "secret": true
+    },
+    {
+      "args": [
+        1000
+      ],
+      "expected": 7919,
+      "secret": true
+    }
+  ]
+}

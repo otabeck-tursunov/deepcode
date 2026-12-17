@@ -1,0 +1,58 @@
+{
+  "slug": "musbat-manfiy-nol",
+  "title": "Musbat, manfiy yoki nol",
+  "step": "shart",
+  "order": 3,
+  "difficulty": "easy",
+  "tags": [
+    "shart",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "musbat_manfiy_nol",
+    "javascript": "musbatManfiyNol"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        5
+      ],
+      "expected": "musbat",
+      "sample": true
+    },
+    {
+      "args": [
+        -3
+      ],
+      "expected": "manfiy",
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": "nol"
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": "musbat"
+    },
+    {
+      "args": [
+        -1
+      ],
+      "expected": "manfiy",
+      "secret": true
+    },
+    {
+      "args": [
+        1000000
+      ],
+      "expected": "musbat",
+      "secret": true
+    }
+  ]
+}

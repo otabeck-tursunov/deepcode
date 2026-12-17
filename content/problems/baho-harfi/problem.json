@@ -1,0 +1,65 @@
+{
+  "slug": "baho-harfi",
+  "title": "Ball bo'yicha baho",
+  "step": "shart",
+  "order": 5,
+  "difficulty": "easy",
+  "tags": [
+    "shart",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "baho_harfi",
+    "javascript": "bahoHarfi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        95
+      ],
+      "expected": "A",
+      "sample": true
+    },
+    {
+      "args": [
+        80
+      ],
+      "expected": "B",
+      "sample": true
+    },
+    {
+      "args": [
+        60
+      ],
+      "expected": "C"
+    },
+    {
+      "args": [
+        59
+      ],
+      "expected": "D"
+    },
+    {
+      "args": [
+        90
+      ],
+      "expected": "A",
+      "secret": true
+    },
+    {
+      "args": [
+        74
+      ],
+      "expected": "C",
+      "secret": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": "D",
+      "secret": true
+    }
+  ]
+}

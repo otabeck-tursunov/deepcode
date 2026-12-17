@@ -1,0 +1,64 @@
+{
+  "slug": "ortacha-qiymat",
+  "title": "Ikki sonning o'rtachasi",
+  "step": "asoslar",
+  "order": 5,
+  "difficulty": "easy",
+  "tags": [
+    "asoslar",
+    "amallar"
+  ],
+  "fn": {
+    "python": "ortacha_qiymat",
+    "javascript": "ortachaQiymat"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        3,
+        4
+      ],
+      "expected": 3.5,
+      "sample": true
+    },
+    {
+      "args": [
+        10,
+        20
+      ],
+      "expected": 15.0,
+      "sample": true
+    },
+    {
+      "args": [
+        0,
+        0
+      ],
+      "expected": 0.0
+    },
+    {
+      "args": [
+        1,
+        2
+      ],
+      "expected": 1.5
+    },
+    {
+      "args": [
+        100,
+        101
+      ],
+      "expected": 100.5,
+      "secret": true
+    },
+    {
+      "args": [
+        -4,
+        4
+      ],
+      "expected": 0.0,
+      "secret": true
+    }
+  ]
+}
