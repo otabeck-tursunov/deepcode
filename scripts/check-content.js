@@ -164,10 +164,10 @@ for (const quiz of quizzes) {
   if (quiz.slug.startsWith("test-") && quiz.questions.length < 5) err(`quizzes/${quiz.slug}`, "qadam testida kamida 5 savol kerak");
 }
 for (const step of steps) for (const lang of ["python", "javascript"]) if (!quizzes.some((q) => q.slug === `test-${step.id}-${lang}`)) err("quizzes", `test-${step.id}-${lang} yo'q`);
-// Jonli quizlar: har biri 10 savol, 3 ta Python va 3 ta JavaScript
+// Jonli quizlar: har biri 10 savol, 5 ta Python va 5 ta JavaScript
 const live = quizzes.filter((q) => q.kind === "live");
 for (const quiz of live) if (quiz.questions.length !== 10) err(`quizzes/${quiz.slug}`, `jonli quizda 10 savol kerak (${quiz.questions.length})`);
-for (const lang of ["python", "javascript"]) if (live.filter((q) => q.language === lang).length !== 3) err("quizzes", `${lang} uchun 3 ta jonli quiz kerak`);
+for (const lang of ["python", "javascript"]) if (live.filter((q) => q.language === lang).length !== 5) err("quizzes", `${lang} uchun 5 ta jonli quiz kerak`);
 
 if (errors.length) {
   console.error(`\n✗ ${errors.length} ta xato:\n` + errors.map((e) => "  - " + e).join("\n"));

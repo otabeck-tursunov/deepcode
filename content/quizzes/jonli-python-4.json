@@ -1,0 +1,208 @@
+{
+  "slug": "jonli-python-4",
+  "kind": "live",
+  "title": "Funksiyalar va Matritsa (Python)",
+  "language": "python",
+  "steps": [
+    "funksiya",
+    "matritsa"
+  ],
+  "questions": [
+    {
+      "id": "py-funksiya-101",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def f(a, b=2):\n    return a ** b\n\nprint(f(3), f(2, 3))",
+      "options": [
+        "9 8",
+        "6 6",
+        "9 6",
+        "3 2"
+      ],
+      "correct": 0,
+      "explanation": "Birinchi chaqirishda standart `b = 2`: 3² = 9. Ikkinchisida 2³ = 8.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-funksiya-102",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def yig(a, b):\n    return a + b\n\ndef ikki(a, b):\n    return yig(a, b) * 2\n\nprint(ikki(1, 3))",
+      "options": [
+        "4",
+        "7",
+        "6",
+        "8"
+      ],
+      "correct": 3,
+      "explanation": "`yig(1, 3)` = 4, ikkiga ko'paytirilsa 8.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-funksiya-103",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def f(x):\n    y = x + 1\n\nprint(f(1))",
+      "options": [
+        "2",
+        "1",
+        "None",
+        "xato"
+      ],
+      "correct": 2,
+      "explanation": "`return` yo'q, shuning uchun `None` qaytadi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-funksiya-104",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Funksiya natijani qanday qaytaradi?",
+      "options": [
+        "`print` bilan",
+        "`return` bilan",
+        "`give` bilan",
+        "Avtomatik"
+      ],
+      "correct": 1,
+      "explanation": "`print` faqat ekranga chiqaradi, qaytarmaydi.",
+      "seconds": 15
+    },
+    {
+      "id": "py-funksiya-105",
+      "step": "funksiya",
+      "language": "python",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "def mm(a, b):\n    return min(a, b), max(a, b)\n\nx, y = mm(9, 4)\nprint(x - y)",
+      "options": [
+        "-5",
+        "5",
+        "13",
+        "4"
+      ],
+      "correct": 0,
+      "explanation": "x = 4, y = 9. 4 − 9 = −5.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-matritsa-101",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "m = [[1, 2, 3], [4, 5, 6]]\nprint(m[1][0] + m[0][2])",
+      "options": [
+        "5",
+        "9",
+        "6",
+        "7"
+      ],
+      "correct": 3,
+      "explanation": "`m[1][0]` = 4, `m[0][2]` = 3.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-matritsa-102",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "m = [[1, 2], [3, 4], [5, 6]]\nprint(len(m), len(m[0]))",
+      "options": [
+        "2 3",
+        "3 3",
+        "3 2",
+        "6 1"
+      ],
+      "correct": 2,
+      "explanation": "3 ta qator, har birida 2 ta element.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-matritsa-103",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "m = [[1, 2], [3, 4]]\ns = 0\nfor i in range(2):\n    s += m[i][1 - i]\nprint(s)",
+      "options": [
+        "4",
+        "5",
+        "10",
+        "3"
+      ],
+      "correct": 1,
+      "explanation": "`m[0][1]` = 2 va `m[1][0]` = 3: yon diagonal.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "py-matritsa-104",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "`m[i][j]` da `i` nimani bildiradi?",
+      "options": [
+        "Qator raqamini",
+        "Ustun raqamini",
+        "Elementning qiymatini",
+        "Matritsa uzunligini"
+      ],
+      "correct": 0,
+      "explanation": "Avval qator, keyin ustun.",
+      "seconds": 15
+    },
+    {
+      "id": "py-matritsa-105",
+      "step": "matritsa",
+      "language": "python",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "m = [[1, 2], [3, 4]]\nt = [[m[j][i] for j in range(2)] for i in range(2)]\nprint(t[0][1])",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "3"
+      ],
+      "correct": 3,
+      "explanation": "Transponirlashda `t[0][1] = m[1][0] = 3`.",
+      "seconds": 20,
+      "verify": true
+    }
+  ]
+}

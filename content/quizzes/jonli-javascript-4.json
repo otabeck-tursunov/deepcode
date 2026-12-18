@@ -1,0 +1,208 @@
+{
+  "slug": "jonli-javascript-4",
+  "kind": "live",
+  "title": "Funksiyalar va Matritsa (JavaScript)",
+  "language": "javascript",
+  "steps": [
+    "funksiya",
+    "matritsa"
+  ],
+  "questions": [
+    {
+      "id": "js-funksiya-101",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function f(a, b = 2) {\n  return a ** b;\n}\nconsole.log(f(3), f(2, 3));",
+      "options": [
+        "9 8",
+        "6 6",
+        "9 6",
+        "3 2"
+      ],
+      "correct": 0,
+      "explanation": "Birinchi chaqirishda standart `b = 2`: 3² = 9. Ikkinchisida 2³ = 8.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-funksiya-102",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function yig(a, b) {\n  return a + b;\n}\nfunction ikki(a, b) {\n  return yig(a, b) * 2;\n}\nconsole.log(ikki(1, 3));",
+      "options": [
+        "4",
+        "7",
+        "6",
+        "8"
+      ],
+      "correct": 3,
+      "explanation": "`yig(1, 3)` = 4, ikkiga ko'paytirilsa 8.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-funksiya-103",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function f(x) {\n  const y = x + 1;\n}\nconsole.log(f(1));",
+      "options": [
+        "2",
+        "1",
+        "undefined",
+        "null"
+      ],
+      "correct": 2,
+      "explanation": "`return` yo'q, shuning uchun `undefined` qaytadi.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-funksiya-104",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Funksiya natijani qanday qaytaradi?",
+      "options": [
+        "`console.log` bilan",
+        "`return` bilan",
+        "`give` bilan",
+        "Avtomatik"
+      ],
+      "correct": 1,
+      "explanation": "`console.log` faqat ekranga chiqaradi, qaytarmaydi.",
+      "seconds": 15
+    },
+    {
+      "id": "js-funksiya-105",
+      "step": "funksiya",
+      "language": "javascript",
+      "tags": [
+        "funksiya"
+      ],
+      "prompt": "Natija nima?",
+      "code": "function mm(a, b) {\n  return [Math.min(a, b), Math.max(a, b)];\n}\nconst [x, y] = mm(9, 4);\nconsole.log(x - y);",
+      "options": [
+        "-5",
+        "5",
+        "13",
+        "4"
+      ],
+      "correct": 0,
+      "explanation": "x = 4, y = 9. 4 − 9 = −5.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-matritsa-101",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const m = [[1, 2, 3], [4, 5, 6]];\nconsole.log(m[1][0] + m[0][2]);",
+      "options": [
+        "5",
+        "9",
+        "6",
+        "7"
+      ],
+      "correct": 3,
+      "explanation": "`m[1][0]` = 4, `m[0][2]` = 3.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-matritsa-102",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const m = [[1, 2], [3, 4], [5, 6]];\nconsole.log(m.length, m[0].length);",
+      "options": [
+        "2 3",
+        "3 3",
+        "3 2",
+        "6 1"
+      ],
+      "correct": 2,
+      "explanation": "3 ta qator, har birida 2 ta element.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-matritsa-103",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const m = [[1, 2], [3, 4]];\nlet s = 0;\nfor (let i = 0; i < 2; i++) {\n  s += m[i][1 - i];\n}\nconsole.log(s);",
+      "options": [
+        "4",
+        "5",
+        "10",
+        "3"
+      ],
+      "correct": 1,
+      "explanation": "`m[0][1]` = 2 va `m[1][0]` = 3: yon diagonal.",
+      "seconds": 20,
+      "verify": true
+    },
+    {
+      "id": "js-matritsa-104",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "`m[i][j]` da `i` nimani bildiradi?",
+      "options": [
+        "Qator raqamini",
+        "Ustun raqamini",
+        "Elementning qiymatini",
+        "Matritsa uzunligini"
+      ],
+      "correct": 0,
+      "explanation": "Avval qator, keyin ustun.",
+      "seconds": 15
+    },
+    {
+      "id": "js-matritsa-105",
+      "step": "matritsa",
+      "language": "javascript",
+      "tags": [
+        "matritsa"
+      ],
+      "prompt": "Natija nima?",
+      "code": "const m = [[1, 2], [3, 4]];\nconst t = [[m[0][0], m[1][0]], [m[0][1], m[1][1]]];\nconsole.log(t[0][1]);",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "3"
+      ],
+      "correct": 3,
+      "explanation": "Transponirlashda `t[0][1] = m[1][0] = 3`.",
+      "seconds": 20,
+      "verify": true
+    }
+  ]
+}
