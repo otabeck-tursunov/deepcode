@@ -1,0 +1,58 @@
+{
+  "slug": "raqamlar-yigindisi-rekursiv",
+  "title": "Raqamlar yig'indisi (rekursiya)",
+  "step": "rekursiya",
+  "order": 4,
+  "difficulty": "easy",
+  "tags": [
+    "rekursiya",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "raqamlar_yigindisi_rekursiv",
+    "javascript": "raqamlarYigindisiRekursiv"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        1234
+      ],
+      "expected": 10,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        9
+      ],
+      "expected": 9
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        987654321
+      ],
+      "expected": 45,
+      "secret": true
+    },
+    {
+      "args": [
+        1000000000
+      ],
+      "expected": 1,
+      "secret": true
+    }
+  ]
+}

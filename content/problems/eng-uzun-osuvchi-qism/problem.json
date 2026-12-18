@@ -1,0 +1,103 @@
+{
+  "slug": "eng-uzun-osuvchi-qism",
+  "title": "Eng uzun o'suvchi ketma-ketlik",
+  "step": "royxat",
+  "order": 4,
+  "difficulty": "hard",
+  "tags": [
+    "royxat",
+    "sikl",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "eng_uzun_osuvchi_qism",
+    "javascript": "engUzunOsuvchiQism"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          10,
+          9,
+          2,
+          5,
+          3,
+          7,
+          101,
+          18
+        ]
+      ],
+      "expected": 4,
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          5
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          5,
+          4,
+          3,
+          2
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "expected": 5,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          0,
+          8,
+          4,
+          12,
+          2,
+          10,
+          6,
+          14,
+          1,
+          9
+        ]
+      ],
+      "expected": 4,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "expected": 1,
+      "secret": true
+    }
+  ]
+}

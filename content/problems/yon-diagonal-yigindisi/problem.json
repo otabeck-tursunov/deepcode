@@ -1,0 +1,128 @@
+{
+  "slug": "yon-diagonal-yigindisi",
+  "title": "Yon diagonal yig'indisi",
+  "step": "matritsa",
+  "order": 4,
+  "difficulty": "medium",
+  "tags": [
+    "matritsa",
+    "yigindi"
+  ],
+  "fn": {
+    "python": "yon_diagonal_yigindisi",
+    "javascript": "yonDiagonalYigindisi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      ],
+      "expected": 5,
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          [
+            7
+          ]
+        ]
+      ],
+      "expected": 7
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            7,
+            8,
+            9
+          ]
+        ]
+      ],
+      "expected": 15
+    },
+    {
+      "args": [
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ]
+      ],
+      "expected": 7,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12
+          ],
+          [
+            13,
+            14,
+            15,
+            16
+          ]
+        ]
+      ],
+      "expected": 34,
+      "secret": true
+    }
+  ]
+}

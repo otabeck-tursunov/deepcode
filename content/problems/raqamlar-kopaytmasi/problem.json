@@ -1,0 +1,58 @@
+{
+  "slug": "raqamlar-kopaytmasi",
+  "title": "Raqamlar ko'paytmasi",
+  "step": "sikl",
+  "order": 6,
+  "difficulty": "easy",
+  "tags": [
+    "sikl",
+    "amallar"
+  ],
+  "fn": {
+    "python": "raqamlar_kopaytmasi",
+    "javascript": "raqamlarKopaytmasi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        234
+      ],
+      "expected": 24,
+      "sample": true
+    },
+    {
+      "args": [
+        7
+      ],
+      "expected": 7,
+      "sample": true
+    },
+    {
+      "args": [
+        105
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        99
+      ],
+      "expected": 81
+    },
+    {
+      "args": [
+        987654321
+      ],
+      "expected": 362880,
+      "secret": true
+    },
+    {
+      "args": [
+        1000000000
+      ],
+      "expected": 0,
+      "secret": true
+    }
+  ]
+}

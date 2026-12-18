@@ -1,0 +1,82 @@
+{
+  "slug": "anagramma-guruhlari-soni",
+  "title": "Anagramma guruhlari soni",
+  "step": "lugat",
+  "order": 4,
+  "difficulty": "hard",
+  "tags": [
+    "lugat",
+    "matn",
+    "sanash"
+  ],
+  "fn": {
+    "python": "anagramma_guruhlari_soni",
+    "javascript": "anagrammaGuruhlariSoni"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          "eat",
+          "tea",
+          "tan",
+          "ate",
+          "nat",
+          "bat"
+        ]
+      ],
+      "expected": 3,
+      "sample": true
+    },
+    {
+      "args": [
+        []
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          "a"
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          "ab",
+          "ba",
+          "ab"
+        ]
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        [
+          "listen",
+          "silent",
+          "enlist",
+          "google",
+          "gogole"
+        ]
+      ],
+      "expected": 2,
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          "abc",
+          "def",
+          "ghi"
+        ]
+      ],
+      "expected": 3,
+      "secret": true
+    }
+  ]
+}

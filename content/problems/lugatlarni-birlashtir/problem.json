@@ -1,0 +1,98 @@
+{
+  "slug": "lugatlarni-birlashtir",
+  "title": "Ikki lug'atni birlashtirish",
+  "step": "lugat",
+  "order": 4,
+  "difficulty": "easy",
+  "tags": [
+    "lugat",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "lugatlarni_birlashtir",
+    "javascript": "lugatlarniBirlashtir"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        {
+          "x": 1,
+          "y": 2
+        },
+        {
+          "y": 5,
+          "z": 7
+        }
+      ],
+      "expected": {
+        "x": 1,
+        "y": 5,
+        "z": 7
+      },
+      "sample": true
+    },
+    {
+      "args": [
+        {},
+        {
+          "a": 1
+        }
+      ],
+      "expected": {
+        "a": 1
+      },
+      "sample": true
+    },
+    {
+      "args": [
+        {
+          "a": 1
+        },
+        {}
+      ],
+      "expected": {
+        "a": 1
+      }
+    },
+    {
+      "args": [
+        {},
+        {}
+      ],
+      "expected": {}
+    },
+    {
+      "args": [
+        {
+          "a": 1,
+          "b": 2
+        },
+        {
+          "a": 9
+        }
+      ],
+      "expected": {
+        "a": 9,
+        "b": 2
+      },
+      "secret": true
+    },
+    {
+      "args": [
+        {
+          "k": 0
+        },
+        {
+          "m": 4,
+          "k": 3
+        }
+      ],
+      "expected": {
+        "k": 3,
+        "m": 4
+      },
+      "secret": true
+    }
+  ]
+}

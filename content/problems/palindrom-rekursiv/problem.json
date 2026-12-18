@@ -1,0 +1,65 @@
+{
+  "slug": "palindrom-rekursiv",
+  "title": "Palindrom (rekursiya)",
+  "step": "rekursiya",
+  "order": 4,
+  "difficulty": "medium",
+  "tags": [
+    "rekursiya",
+    "matn"
+  ],
+  "fn": {
+    "python": "palindrom_rekursiv",
+    "javascript": "palindromRekursiv"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "level"
+      ],
+      "expected": true,
+      "sample": true
+    },
+    {
+      "args": [
+        "abca"
+      ],
+      "expected": false,
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "a"
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        "abba"
+      ],
+      "expected": true,
+      "secret": true
+    },
+    {
+      "args": [
+        "abcdcba"
+      ],
+      "expected": true,
+      "secret": true
+    },
+    {
+      "args": [
+        "ab"
+      ],
+      "expected": false,
+      "secret": true
+    }
+  ]
+}

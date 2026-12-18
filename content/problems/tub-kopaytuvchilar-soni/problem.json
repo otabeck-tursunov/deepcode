@@ -1,0 +1,66 @@
+{
+  "slug": "tub-kopaytuvchilar-soni",
+  "title": "Turli tub ko'paytuvchilar soni",
+  "step": "sikl",
+  "order": 3,
+  "difficulty": "hard",
+  "tags": [
+    "sikl",
+    "sanash",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "tub_kopaytuvchilar_soni",
+    "javascript": "tubKopaytuvchilarSoni"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        12
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        30
+      ],
+      "expected": 3,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        49
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        999983
+      ],
+      "expected": 1,
+      "secret": true
+    },
+    {
+      "args": [
+        510510
+      ],
+      "expected": 7,
+      "secret": true
+    },
+    {
+      "args": [
+        1000000
+      ],
+      "expected": 2,
+      "secret": true
+    }
+  ]
+}

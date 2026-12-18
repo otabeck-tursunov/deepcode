@@ -1,0 +1,58 @@
+{
+  "slug": "selsiy-farengeyt",
+  "title": "Selsiydan Farengeytga",
+  "step": "asoslar",
+  "order": 9,
+  "difficulty": "easy",
+  "tags": [
+    "asoslar",
+    "amallar"
+  ],
+  "fn": {
+    "python": "selsiy_farengeyt",
+    "javascript": "selsiyFarengeyt"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        100
+      ],
+      "expected": 212.0,
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": 32.0,
+      "sample": true
+    },
+    {
+      "args": [
+        -40
+      ],
+      "expected": -40.0
+    },
+    {
+      "args": [
+        20
+      ],
+      "expected": 68.0
+    },
+    {
+      "args": [
+        10
+      ],
+      "expected": 50.0,
+      "secret": true
+    },
+    {
+      "args": [
+        -10
+      ],
+      "expected": 14.0,
+      "secret": true
+    }
+  ]
+}

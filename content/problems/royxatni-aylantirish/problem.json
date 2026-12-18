@@ -1,0 +1,122 @@
+{
+  "slug": "royxatni-aylantirish",
+  "title": "Ro'yxatni aylantirish",
+  "step": "royxat",
+  "order": 5,
+  "difficulty": "medium",
+  "tags": [
+    "royxat",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "royxatni_aylantirish",
+    "javascript": "royxatniAylantirish"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        2
+      ],
+      "expected": [
+        4,
+        5,
+        1,
+        2,
+        3
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        3
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [],
+        3
+      ],
+      "expected": []
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        3
+      ],
+      "expected": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3
+        ],
+        10
+      ],
+      "expected": [
+        3,
+        1,
+        2
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          7
+        ],
+        5
+      ],
+      "expected": [
+        7
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        1
+      ],
+      "expected": [
+        4,
+        1,
+        2,
+        3
+      ],
+      "secret": true
+    }
+  ]
+}

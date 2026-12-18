@@ -1,0 +1,58 @@
+{
+  "slug": "unli-undosh-farqi",
+  "title": "Unlilar va undoshlar farqi",
+  "step": "matn",
+  "order": 6,
+  "difficulty": "easy",
+  "tags": [
+    "matn",
+    "sanash"
+  ],
+  "fn": {
+    "python": "unli_undosh_farqi",
+    "javascript": "unliUndoshFarqi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "hello world"
+      ],
+      "expected": -4,
+      "sample": true
+    },
+    {
+      "args": [
+        "aeiou"
+      ],
+      "expected": 5,
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        "bcd"
+      ],
+      "expected": -3
+    },
+    {
+      "args": [
+        "salom dunyo"
+      ],
+      "expected": -2,
+      "secret": true
+    },
+    {
+      "args": [
+        "a b c"
+      ],
+      "expected": -1,
+      "secret": true
+    }
+  ]
+}

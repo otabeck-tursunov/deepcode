@@ -1,0 +1,76 @@
+{
+  "slug": "kvadrat-va-kub",
+  "title": "Kvadrat va kub",
+  "step": "funksiya",
+  "order": 4,
+  "difficulty": "easy",
+  "tags": [
+    "funksiya",
+    "amallar"
+  ],
+  "fn": {
+    "python": "kvadrat_va_kub",
+    "javascript": "kvadratVaKub"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        3
+      ],
+      "expected": [
+        9,
+        27
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ]
+    },
+    {
+      "args": [
+        -2
+      ],
+      "expected": [
+        4,
+        -8
+      ]
+    },
+    {
+      "args": [
+        10
+      ],
+      "expected": [
+        100,
+        1000
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        7
+      ],
+      "expected": [
+        49,
+        343
+      ],
+      "secret": true
+    }
+  ]
+}

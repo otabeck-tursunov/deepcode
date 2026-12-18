@@ -1,0 +1,66 @@
+{
+  "slug": "eng-uzun-takrorsiz-qism",
+  "title": "Takrorsiz eng uzun qism",
+  "step": "matn",
+  "order": 3,
+  "difficulty": "hard",
+  "tags": [
+    "matn",
+    "qidirish",
+    "sikl"
+  ],
+  "fn": {
+    "python": "eng_uzun_takrorsiz_qism",
+    "javascript": "engUzunTakrorsizQism"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "abcabcbb"
+      ],
+      "expected": 3,
+      "sample": true
+    },
+    {
+      "args": [
+        "bbbb"
+      ],
+      "expected": 1,
+      "sample": true
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        "abcdef"
+      ],
+      "expected": 6
+    },
+    {
+      "args": [
+        "pwwkew"
+      ],
+      "expected": 3,
+      "secret": true
+    },
+    {
+      "args": [
+        "dvdf"
+      ],
+      "expected": 3,
+      "secret": true
+    },
+    {
+      "args": [
+        "abba"
+      ],
+      "expected": 2,
+      "secret": true
+    }
+  ]
+}

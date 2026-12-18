@@ -1,0 +1,110 @@
+{
+  "slug": "ikki-yigindi-indekslari",
+  "title": "Yig'indisi berilgan ikki son",
+  "step": "lugat",
+  "order": 3,
+  "difficulty": "medium",
+  "tags": [
+    "lugat",
+    "qidirish"
+  ],
+  "fn": {
+    "python": "ikki_yigindi_indekslari",
+    "javascript": "ikkiYigindiIndekslari"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        [
+          2,
+          7,
+          11,
+          15
+        ],
+        9
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          3,
+          2,
+          4
+        ],
+        6
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        [
+          3,
+          3
+        ],
+        6
+      ],
+      "expected": [
+        0,
+        1
+      ]
+    },
+    {
+      "args": [
+        [
+          1,
+          5,
+          9,
+          14
+        ],
+        23
+      ],
+      "expected": [
+        2,
+        3
+      ]
+    },
+    {
+      "args": [
+        [
+          10,
+          20,
+          30,
+          40,
+          50
+        ],
+        90
+      ],
+      "expected": [
+        3,
+        4
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        [
+          -3,
+          4,
+          3,
+          90
+        ],
+        0
+      ],
+      "expected": [
+        0,
+        2
+      ],
+      "secret": true
+    }
+  ]
+}

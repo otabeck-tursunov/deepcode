@@ -1,0 +1,93 @@
+{
+  "slug": "ekub-ekuk",
+  "title": "EKUB va EKUK",
+  "step": "funksiya",
+  "order": 4,
+  "difficulty": "medium",
+  "tags": [
+    "funksiya",
+    "sikl"
+  ],
+  "fn": {
+    "python": "ekub_ekuk",
+    "javascript": "ekubEkuk"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        12,
+        18
+      ],
+      "expected": [
+        6,
+        36
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        7,
+        5
+      ],
+      "expected": [
+        1,
+        35
+      ],
+      "sample": true
+    },
+    {
+      "args": [
+        10,
+        10
+      ],
+      "expected": [
+        10,
+        10
+      ]
+    },
+    {
+      "args": [
+        1,
+        1000
+      ],
+      "expected": [
+        1,
+        1000
+      ]
+    },
+    {
+      "args": [
+        84,
+        36
+      ],
+      "expected": [
+        12,
+        252
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        999,
+        27
+      ],
+      "expected": [
+        27,
+        999
+      ],
+      "secret": true
+    },
+    {
+      "args": [
+        48,
+        180
+      ],
+      "expected": [
+        12,
+        720
+      ],
+      "secret": true
+    }
+  ]
+}

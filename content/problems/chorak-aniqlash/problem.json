@@ -1,0 +1,58 @@
+{
+  "slug": "chorak-aniqlash",
+  "title": "Yil choragi",
+  "step": "shart",
+  "order": 6,
+  "difficulty": "easy",
+  "tags": [
+    "shart",
+    "amallar"
+  ],
+  "fn": {
+    "python": "chorak_aniqlash",
+    "javascript": "chorakAniqlash"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        5
+      ],
+      "expected": 2,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 1,
+      "sample": true
+    },
+    {
+      "args": [
+        3
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        4
+      ],
+      "expected": 2
+    },
+    {
+      "args": [
+        12
+      ],
+      "expected": 4,
+      "secret": true
+    },
+    {
+      "args": [
+        9
+      ],
+      "expected": 3,
+      "secret": true
+    }
+  ]
+}

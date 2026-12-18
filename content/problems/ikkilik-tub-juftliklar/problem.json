@@ -1,0 +1,59 @@
+{
+  "slug": "ikkilik-tub-juftliklar",
+  "title": "Egizak tub sonlar",
+  "step": "funksiya",
+  "order": 3,
+  "difficulty": "hard",
+  "tags": [
+    "funksiya",
+    "sikl",
+    "sanash"
+  ],
+  "fn": {
+    "python": "egizak_tublar",
+    "javascript": "egizakTublar"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        13
+      ],
+      "expected": 3,
+      "sample": true
+    },
+    {
+      "args": [
+        5
+      ],
+      "expected": 1,
+      "sample": true
+    },
+    {
+      "args": [
+        2
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        100
+      ],
+      "expected": 8
+    },
+    {
+      "args": [
+        2000
+      ],
+      "expected": 61,
+      "secret": true
+    },
+    {
+      "args": [
+        1000
+      ],
+      "expected": 35,
+      "secret": true
+    }
+  ]
+}

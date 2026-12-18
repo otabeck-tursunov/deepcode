@@ -1,0 +1,88 @@
+{
+  "slug": "sana-togrimi",
+  "title": "Sana to'g'rimi",
+  "step": "shart",
+  "order": 2,
+  "difficulty": "hard",
+  "tags": [
+    "shart",
+    "chegara-holati"
+  ],
+  "fn": {
+    "python": "sana_togrimi",
+    "javascript": "sanaTogrimi"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        29,
+        2,
+        2024
+      ],
+      "expected": true,
+      "sample": true
+    },
+    {
+      "args": [
+        29,
+        2,
+        2023
+      ],
+      "expected": false,
+      "sample": true
+    },
+    {
+      "args": [
+        31,
+        4,
+        2024
+      ],
+      "expected": false
+    },
+    {
+      "args": [
+        31,
+        12,
+        2023
+      ],
+      "expected": true
+    },
+    {
+      "args": [
+        29,
+        2,
+        1900
+      ],
+      "expected": false,
+      "secret": true
+    },
+    {
+      "args": [
+        29,
+        2,
+        2000
+      ],
+      "expected": true,
+      "secret": true
+    },
+    {
+      "args": [
+        0,
+        5,
+        2020
+      ],
+      "expected": false,
+      "secret": true
+    },
+    {
+      "args": [
+        15,
+        13,
+        2020
+      ],
+      "expected": false,
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "sekunddan-vaqtga",
+  "title": "Sekunddan vaqtga",
+  "step": "asoslar",
+  "order": 1,
+  "difficulty": "medium",
+  "tags": [
+    "asoslar",
+    "amallar"
+  ],
+  "fn": {
+    "python": "sekunddan_vaqtga",
+    "javascript": "sekunddanVaqtga"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        3661
+      ],
+      "expected": "01:01:01",
+      "sample": true
+    },
+    {
+      "args": [
+        59
+      ],
+      "expected": "00:00:59",
+      "sample": true
+    },
+    {
+      "args": [
+        0
+      ],
+      "expected": "00:00:00"
+    },
+    {
+      "args": [
+        3600
+      ],
+      "expected": "01:00:00"
+    },
+    {
+      "args": [
+        86399
+      ],
+      "expected": "23:59:59",
+      "secret": true
+    },
+    {
+      "args": [
+        359999
+      ],
+      "expected": "99:59:59",
+      "secret": true
+    }
+  ]
+}

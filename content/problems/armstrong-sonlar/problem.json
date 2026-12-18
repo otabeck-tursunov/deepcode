@@ -1,0 +1,58 @@
+{
+  "slug": "armstrong-sonlar",
+  "title": "Armstrong sonlari",
+  "step": "sikl",
+  "order": 6,
+  "difficulty": "medium",
+  "tags": [
+    "sikl",
+    "sanash"
+  ],
+  "fn": {
+    "python": "armstrong_sonlar",
+    "javascript": "armstrongSonlar"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        10
+      ],
+      "expected": 9,
+      "sample": true
+    },
+    {
+      "args": [
+        200
+      ],
+      "expected": 10,
+      "sample": true
+    },
+    {
+      "args": [
+        1
+      ],
+      "expected": 1
+    },
+    {
+      "args": [
+        500
+      ],
+      "expected": 13
+    },
+    {
+      "args": [
+        10000
+      ],
+      "expected": 16,
+      "secret": true
+    },
+    {
+      "args": [
+        1700
+      ],
+      "expected": 14,
+      "secret": true
+    }
+  ]
+}

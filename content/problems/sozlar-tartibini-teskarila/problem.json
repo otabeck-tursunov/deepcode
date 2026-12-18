@@ -1,0 +1,58 @@
+{
+  "slug": "sozlar-tartibini-teskarila",
+  "title": "So'zlar tartibini teskarilash",
+  "step": "matn",
+  "order": 6,
+  "difficulty": "medium",
+  "tags": [
+    "matn",
+    "sikl"
+  ],
+  "fn": {
+    "python": "sozlar_tartibini_teskarila",
+    "javascript": "sozlarTartibiniTeskarila"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        "men kod yozaman"
+      ],
+      "expected": "yozaman kod men",
+      "sample": true
+    },
+    {
+      "args": [
+        "salom"
+      ],
+      "expected": "salom",
+      "sample": true
+    },
+    {
+      "args": [
+        "a b"
+      ],
+      "expected": "b a"
+    },
+    {
+      "args": [
+        ""
+      ],
+      "expected": ""
+    },
+    {
+      "args": [
+        "bir ikki uch to'rt"
+      ],
+      "expected": "to'rt uch ikki bir",
+      "secret": true
+    },
+    {
+      "args": [
+        "x y z"
+      ],
+      "expected": "z y x",
+      "secret": true
+    }
+  ]
+}

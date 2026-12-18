@@ -1,0 +1,65 @@
+{
+  "slug": "soliq-hisobla",
+  "title": "Soliq hisoblash",
+  "step": "shart",
+  "order": 4,
+  "difficulty": "medium",
+  "tags": [
+    "shart",
+    "amallar"
+  ],
+  "fn": {
+    "python": "soliq_hisobla",
+    "javascript": "soliqHisobla"
+  },
+  "timeLimitMs": 2000,
+  "tests": [
+    {
+      "args": [
+        3000
+      ],
+      "expected": 200,
+      "sample": true
+    },
+    {
+      "args": [
+        500
+      ],
+      "expected": 0,
+      "sample": true
+    },
+    {
+      "args": [
+        1000
+      ],
+      "expected": 0
+    },
+    {
+      "args": [
+        5000
+      ],
+      "expected": 400
+    },
+    {
+      "args": [
+        6000
+      ],
+      "expected": 600,
+      "secret": true
+    },
+    {
+      "args": [
+        12345
+      ],
+      "expected": 1869,
+      "secret": true
+    },
+    {
+      "args": [
+        1999
+      ],
+      "expected": 99,
+      "secret": true
+    }
+  ]
+}
