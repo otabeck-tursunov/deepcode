@@ -1,5 +1,5 @@
 self.onmessage = ({ data }) => {
-  const { code, fn, tests } = data;
+  const { code, fn, tests, io } = data;
   let out = "";
   const log = (...args) => {
     if (out.length < 10000)
@@ -19,9 +19,17 @@ self.onmessage = ({ data }) => {
     out = "";
     self.postMessage({ type: "start", i });
     try {
-      const solve = new Function("console", source)(userConsole);
-      if (!solve) return self.postMessage({ type: "result", i, noFunction: true, error: fn, out });
-      const value = solve(...structuredClone(test.args));
+      // io: har bir kirish qiymati alohida qator, input() ularni navbat bilan beradi
+      const lines = io ? test.args.map(String) : [];
+      const input = () => {
+        if (!lines.length) throw new Error("EOFError: kirish tugadi");
+        return lines.shift();
+      };
+      const solve = io ? new Function("console", "input", source)(userConsole, input) : new Function("console", source)(userConsole);
+      const printed = io ? out : "";
+      if (!solve && !printed.trim()) return self.postMessage({ type: "result", i, noFunction: true, error: fn, out });
+      const value = solve ? solve(...structuredClone(test.args)) : undefined;
+      if (value === undefined && printed.trim()) return self.postMessage({ type: "result", i, stdout: printed, out: "" });
       self.postMessage({ type: "result", i, json: JSON.stringify(value) ?? null, out });
     } catch (e) {
       self.postMessage({ type: "result", i, error: String(e), line: lineOf(e), out });

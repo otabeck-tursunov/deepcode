@@ -87,3 +87,17 @@ test("Python: kod natijani soxtalashtira olmaydi", async () => {
   assert.equal(res.length, 1);
   assert.equal(res[0].json, "1");
 });
+
+test("input()/print() usuli: ikkala tilda chop etilgan javob qaytadi, funksiya usuli ham ishlaydi", async () => {
+  const py = async (code) => results(await job("python", code, [[2, 3]], { io: true, timeLimitMs: 15000 }))[0];
+  const js = async (code) => results(await job("javascript", code, [[2, 3]], { io: true }))[0];
+  // Boshlang'ich kod (bo'sh funksiya) o'chirilmasa ham chop etilgan javob olinadi
+  assert.equal((await py("def f(a, b):\n    pass\na = int(input())\nb = int(input('b: '))\nprint(a + b)\n")).stdout, "5\n");
+  assert.equal((await js("function f(a, b) {}\nconst a = Number(input());\nconst b = Number(input());\nconsole.log(a + b);")).stdout, "5\n");
+  assert.equal((await py("def f(a, b):\n    return a + b\n")).json, "5");
+  assert.equal((await js("function f(a, b) { return a + b }")).json, "5");
+  // Funksiya ichidagi print return o'rnini bosmaydi
+  assert.equal((await py("def f(a, b):\n    print(a + b)\n")).json, null);
+  assert.ok((await py("x = 1\n")).noFunction);
+  assert.match((await py("input()\ninput()\ninput()\n")).error, /EOFError/);
+});

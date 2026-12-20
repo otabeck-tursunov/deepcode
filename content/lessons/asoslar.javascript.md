@@ -46,6 +46,8 @@ console.log(natija);
 
 Ko'p boshlovchilar `console.log` va `return` ni adashtiradi. `console.log` faqat ekranga yozadi, uning natijasini boshqa joyda ishlatib bo'lmaydi. `return` esa qiymatni qaytaradi, uni o'zgaruvchiga saqlash yoki boshqa funksiyaga berish mumkin. Bizning masalalarda natijani doim `return` bilan qaytarasiz: tizim funksiyangizni turli kirishlar bilan chaqirib, qaytgan qiymatni tekshiradi. Funksiya hech narsa qaytarmasa, natija `undefined` bo'ladi, ya'ni "aniqlanmagan".
 
+Shu qadamdagi masalalarni funksiyasiz ham yechish mumkin: har bir qiymatni `Number(input())` bilan o'qib, javobni `console.log` bilan chiqarasiz. `input()` JavaScript'ning o'zida yo'q, uni shu sayt beradi. Keyingi qadamlarda esa faqat funksiya yoziladi.
+
 Endi masalalarga o'ting. Xato qilishdan qo'rqmang: har bir urinish o'rgatadi.
 
 ## Ko'p uchraydigan xatolar

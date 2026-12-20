@@ -12,6 +12,7 @@
     "python": "soat_va_daqiqa",
     "javascript": "soatVaDaqiqa"
   },
+  "io": true,
   "timeLimitMs": 2000,
   "tests": [
     {

@@ -12,6 +12,7 @@
     "python": "oxirgi_raqam",
     "javascript": "oxirgiRaqam"
   },
+  "io": true,
   "timeLimitMs": 2000,
   "tests": [
     {

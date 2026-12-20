@@ -26,10 +26,10 @@ export const server = http.createServer(async (req, res) => {
   if (tooBig) return send(413, { error: "too large" });
   let job;
   try { job = JSON.parse(body); } catch { return send(400, { error: "bad json" }); }
-  const { language, code, fn, args, timeLimitMs } = job;
+  const { language, code, fn, args, timeLimitMs, io } = job;
   if (!["python", "javascript"].includes(language) || typeof code !== "string" || code.length > 20_000 || typeof fn !== "string" || !/^[A-Za-z_]\w*$/.test(fn) || !Array.isArray(args))
     return send(400, { error: "bad job" });
-  const result = await enqueue(() => runJob({ language, code, fn, args, timeLimitMs: Math.min(Number(timeLimitMs) || 2000, 10_000) }));
+  const result = await enqueue(() => runJob({ language, code, fn, args, io: io === true, timeLimitMs: Math.min(Number(timeLimitMs) || 2000, 10_000) }));
   console.log(`job ${language} ${fn}: ${result.status}, natijalar=${result.results.length}${result.err ? ", stderr=" + JSON.stringify(result.err.slice(0, 200)) : ""}`);
   send(200, result);
 });

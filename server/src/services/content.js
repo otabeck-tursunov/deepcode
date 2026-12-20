@@ -51,6 +51,7 @@ export function publicProblem(p, { withStatement = false } = {}) {
   return {
     ...base,
     fn: p.fn,
+    io: !!p.io,
     timeLimitMs: p.timeLimitMs,
     statement: p.statement,
     starter: p.starter,

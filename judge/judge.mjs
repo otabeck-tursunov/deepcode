@@ -21,7 +21,7 @@ function findDeno() {
 const DENO = findDeno();
 const PYODIDE = fs.existsSync(path.join(HERE, "node_modules/pyodide")) ? fs.realpathSync(path.join(HERE, "node_modules/pyodide")) : path.join(HERE, "node_modules/pyodide");
 
-export function runJob({ language, code, fn, args, timeLimitMs = 2000, memoryLimitMb = 400 }) {
+export function runJob({ language, code, fn, args, io = false, timeLimitMs = 2000, memoryLimitMb = 400 }) {
   return new Promise((resolve) => {
     const file = path.join(HERE, language === "python" ? "child-py.mjs" : "child-js.mjs");
     const flags = ["run", "--quiet", "--no-prompt", "--no-remote", "--no-config", "--no-lock", "--v8-flags=--max-old-space-size=128"];
@@ -61,6 +61,6 @@ export function runJob({ language, code, fn, args, timeLimitMs = 2000, memoryLim
       if (status === "crashed" && started) status = /out of memory/i.test(err) ? "memory_limit" : "runtime_error";
       resolve({ status, results, err: err.slice(0, 300) });
     });
-    child.stdin.end(JSON.stringify({ code, fn, args }));
+    child.stdin.end(JSON.stringify({ code, fn, args, io }));
   });
 }

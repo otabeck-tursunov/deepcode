@@ -12,6 +12,7 @@
     "python": "ikki_son_yigindisi",
     "javascript": "ikkiSonYigindisi"
   },
+  "io": true,
   "timeLimitMs": 2000,
   "tests": [
     {

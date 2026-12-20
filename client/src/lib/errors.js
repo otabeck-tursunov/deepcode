@@ -1,5 +1,6 @@
 // Ko'p uchraydigan xatolarga o'zbekcha bir qatorlik izoh.
 const RULES = [
+  [/EOFError/, "Kirishda boshqa qiymat qolmadi: `input()` kerakidan ko'p chaqirilgan."],
   [/IndentationError/, "Qatorlar boshidagi bo'shliqlar (indent) noto'g'ri. Bir blok ichidagi qatorlar bir xil surilgan bo'lishi kerak."],
   [/SyntaxError/, "Yozuvda sintaksis xatosi bor: qavs, qo'shtirnoq yoki ikki nuqta (:) tushib qolgan bo'lishi mumkin."],
   [/NameError|ReferenceError/, "Noma'lum nom ishlatilgan. O'zgaruvchi yoki funksiya nomi to'g'ri yozilganini va oldin e'lon qilinganini tekshiring."],

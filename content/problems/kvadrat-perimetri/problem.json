@@ -12,6 +12,7 @@
     "python": "kvadrat_perimetri",
     "javascript": "kvadratPerimetri"
   },
+  "io": true,
   "timeLimitMs": 2000,
   "tests": [
     {

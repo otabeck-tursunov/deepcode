@@ -31,7 +31,7 @@ export async function judgeSubmission(sub, judge = callJudge) {
   const tests = problem.tests;
   let judged;
   try {
-    judged = await judge({ language: sub.language, code: sub.code, fn: problem.fn[sub.language], args: tests.map((t) => t.args), timeLimitMs: problem.timeLimitMs });
+    judged = await judge({ language: sub.language, code: sub.code, fn: problem.fn[sub.language], args: tests.map((t) => t.args), io: !!problem.io, timeLimitMs: problem.timeLimitMs });
   } catch (e) {
     console.warn(`judge so'rovi muvaffaqiyatsiz (yechim ${sub.id}): ${e.message}`);
     await query("update submissions set judge_tries = judge_tries + 1 where id = $1", [sub.id]);

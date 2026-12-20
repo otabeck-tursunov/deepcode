@@ -69,7 +69,7 @@ export default function Problem() {
     setRun({ busy: true, kind });
     setTab("natija");
     let res;
-    try { res = await getRunner().run({ code, fn: p.fn[language], tests, timeLimitMs: p.timeLimitMs }); }
+    try { res = await getRunner().run({ code, fn: p.fn[language], tests, timeLimitMs: p.timeLimitMs, io: p.io }); }
     catch (e) { setRun({ kind, status: "runtime_error", results: [{ error: String(e.message), out: "" }], tests }); return; }
     let saved = null;
     if (kind === "submit") {
@@ -133,6 +133,13 @@ export default function Problem() {
         <div className="flex flex-col gap-2">{p.tests.filter((t) => t.sample).map((t, i) => (
           <pre key={i} className="pre"><span className="text-muted">Kirish   </span>{t.args.map(show).join(", ")}{"\n"}<span className="text-muted">Chiqish  </span>{show(t.expected)}</pre>))}</div>
       </div>
+      {p.io && (
+        <div className="flex flex-col gap-2 text-sm">
+          <h2 className="eyebrow !text-[13px]">Funksiyasiz ham yechsa bo'ladi</h2>
+          <p>Boshlang'ich kodni o'chirib, qiymatlarni <code>input()</code> bilan o'qing va javobni <code>{language === "python" ? "print()" : "console.log()"}</code> bilan chiqaring. Har bir qiymat alohida qatorda keladi. Javobda bir nechta son bo'lsa, ularni bo'shliq bilan ajrating.</p>
+          <pre className="pre">{language === "python" ? "x = int(input())" : "const x = Number(input());"}</pre>
+        </div>
+      )}
       <div className="flex flex-col gap-3 border-t border-line pt-4">
         <div className="flex flex-wrap gap-2">
           <button className="btn btn-ghost btn-sm" onClick={() => setShowTags(!showTags)} aria-expanded={showTags}><Icon name="tag" size={15} />{showTags ? "Teglarni yashirish" : "Teglarni ko'rsatish"}</button>
@@ -160,17 +167,19 @@ export default function Problem() {
         const bad = failIdx >= 0 ? run.results[failIdx] : null;
         const test = bad ? run.tests[bad.i ?? failIdx] : null;
         const out = run.results.map((r) => r.out).filter(Boolean).join("");
-        const silent = run.status === "wrong_answer" && bad && bad.json == null && !bad.error;
+        const silent = run.status === "wrong_answer" && bad && bad.json == null && bad.stdout == null && !bad.error;
         return (
           <div className="flex flex-col gap-3">
             <h2 className={`flex items-center gap-2 !text-lg ${tone === "ok" ? "text-ok-text" : tone === "bad" ? "text-bad-text" : "text-warn-text"}`}><Icon name={icon} size={20} />{label}</h2>
             {run.status === "time_limit" && <p className="text-sm">Cheksiz sikl bo'lishi mumkin.</p>}
-            {run.status === "wrong_answer" && test && (<>
+            {run.status === "wrong_answer" && test && bad.stdout != null && (
+              <pre className="pre"><span className="text-muted">Kirish     </span>{test.args.join("\n           ")}{"\n"}<span className="text-muted">Kutilgan   </span>{[test.expected].flat().join(" ")}{"\n"}<span className="text-muted">Sizniki    </span>{bad.value}</pre>)}
+            {run.status === "wrong_answer" && test && bad.stdout == null && (<>
               <pre className="pre"><span className="text-muted">Kirish     </span>{test.args.map(show).join(", ")}{"\n"}<span className="text-muted">Kutilgan   </span>{show(test.expected)}{"\n"}<span className="text-muted">Sizniki    </span>{show(bad.value)}</pre>
               {silent && <p className="text-sm">Funksiya hech narsa qaytarmadi ({language === "python" ? "None" : "null/undefined"}). <code>return</code> yozdingizmi va <b>barcha holatda</b>, jumladan bo'sh kirishda ham, qiymat qaytaryaptimi?</p>}
             </>)}
             {run.status === "runtime_error" && bad && (() => { const e = explainError(bad.noFunction ? `NameError: ${bad.error}` : bad.error); return (
-              <div className="flex flex-col gap-2"><p className="text-sm">{bad.line ? <b>{bad.line}-qatorda: </b> : null}{bad.noFunction ? `«${bad.error}» nomli funksiya topilmadi. Funksiya nomini o'zgartirmang.` : e.uz}</p><pre className="pre !text-xs">{e.original}</pre></div>); })()}
+              <div className="flex flex-col gap-2"><p className="text-sm">{bad.line ? <b>{bad.line}-qatorda: </b> : null}{bad.noFunction ? (p.io ? `«${bad.error}» funksiyasi ham topilmadi, ekranga javob ham chiqarilmadi.` : `«${bad.error}» nomli funksiya topilmadi. Funksiya nomini o'zgartirmang.`) : e.uz}</p><pre className="pre !text-xs">{e.original}</pre></div>); })()}
             {run.status === "accepted" && <p className="text-sm">Barcha {run.kind === "check" ? "namuna" : "ochiq"} testlardan o'tdi <span className="text-muted tabular-nums">({run.results.length}/{run.tests.length})</span>.</p>}
             {out && <div><h3 className="eyebrow mb-1 !text-xs">Chop etilgan</h3><pre className="pre">{out.slice(0, 10000)}</pre></div>}
 

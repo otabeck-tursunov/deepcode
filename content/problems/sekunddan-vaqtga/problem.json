@@ -12,6 +12,7 @@
     "python": "sekunddan_vaqtga",
     "javascript": "sekunddanVaqtga"
   },
+  "io": true,
   "timeLimitMs": 2000,
   "tests": [
     {

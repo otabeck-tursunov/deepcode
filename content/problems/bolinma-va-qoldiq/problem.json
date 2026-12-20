@@ -12,6 +12,7 @@
     "python": "bolinma_va_qoldiq",
     "javascript": "bolinmaVaQoldiq"
   },
+  "io": true,
   "timeLimitMs": 2000,
   "tests": [
     {

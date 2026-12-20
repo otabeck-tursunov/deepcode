@@ -10,6 +10,15 @@ export function isSame(a, b) {
   return a === b;
 }
 
+// input()/print() usuli: chop etilgan matn kutilgan javobga mosmi (server/compare.js va client/runner.js da bir xil)
+export function matchOutput(out, expected) {
+  const text = String(out).trim();
+  if (typeof expected === "string") return text === expected;
+  const parts = text ? text.split(/\s+/) : [];
+  const want = Array.isArray(expected) ? expected : [expected];
+  return parts.length === want.length && parts.every((part, i) => isSame(Number(part), want[i]));
+}
+
 export function createRunner(language) {
   let worker;
   let ready;
@@ -35,7 +44,7 @@ export function createRunner(language) {
   return {
     ready: () => ready,
     dispose: () => worker.terminate(),
-    async run({ code, fn, tests, timeLimitMs }) {
+    async run({ code, fn, tests, timeLimitMs, io = false }) {
       await ready;
       return new Promise((resolve) => {
         const results = [];
@@ -54,8 +63,10 @@ export function createRunner(language) {
           clearTimeout(timer);
           if (data.type === "start") timer = setTimeout(() => finish("time_limit"), timeLimitMs);
           if (data.type === "result") {
-            const value = data.json == null ? null : JSON.parse(data.json);
-            results.push({ ...data, value, passed: !data.error && isSame(value, tests[data.i].expected) });
+            const printed = typeof data.stdout === "string";
+            const value = printed ? data.stdout.trimEnd() : data.json == null ? null : JSON.parse(data.json);
+            const same = printed ? matchOutput(data.stdout, tests[data.i].expected) : isSame(value, tests[data.i].expected);
+            results.push({ ...data, value, passed: !data.error && same });
           }
           if (data.type === "done") {
             if (results.some((r) => r.error)) finish("runtime_error");
@@ -63,7 +74,7 @@ export function createRunner(language) {
           }
         };
         // Kutilgan javoblar worker'ga yuborilmaydi
-        worker.postMessage({ code, fn, tests: tests.map(({ args }) => ({ args })) });
+        worker.postMessage({ code, fn, io, tests: tests.map(({ args }) => ({ args })) });
       });
     },
   };

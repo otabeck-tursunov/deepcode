@@ -45,6 +45,8 @@ print(natija)
 
 Ko'p boshlovchilar `print` va `return` ni adashtiradi. `print` faqat ekranga yozadi, uning natijasini boshqa joyda ishlatib bo'lmaydi. `return` esa qiymatni qaytaradi, uni o'zgaruvchiga saqlash yoki boshqa funksiyaga berish mumkin. Bizning masalalarda natijani doim `return` bilan qaytarasiz: tizim funksiyangizni turli kirishlar bilan chaqirib, qaytgan qiymatni tekshiradi. Funksiya hech narsa qaytarmasa, Python `None` beradi, ya'ni "hech narsa".
 
+Shu qadamdagi masalalarni funksiyasiz ham yechish mumkin: har bir qiymatni `int(input())` bilan o'qib, javobni `print` bilan chiqarasiz. Keyingi qadamlarda esa faqat funksiya yoziladi.
+
 Endi masalalarga o'ting. Xato qilishdan qo'rqmang: har bir urinish o'rgatadi.
 
 ## Ko'p uchraydigan xatolar

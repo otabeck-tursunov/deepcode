@@ -31,6 +31,8 @@ for (const slug of slugs) {
     if (!tag) err(slug, `teg ro'yxatda yo'q: ${t}`);
     else if (stepIdx[tag.step] > stepIdx[p.step]) err(slug, `teg "${t}" (${tag.step}) masala qadamidan (${p.step}) keyin`);
   }
+  // input()/print() usulida har bir argument bitta qator bo'ladi: hozircha faqat sonlar
+  if (p.io && !p.tests.every((t) => t.args.every((a) => typeof a === "number"))) err(slug, "io masalada argumentlar faqat son bo'lishi kerak");
   const sample = p.tests.filter((t) => t.sample).length;
   const secret = p.tests.filter((t) => t.secret).length;
   const plain = p.tests.length - sample - secret;

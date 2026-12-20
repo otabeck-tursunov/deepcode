@@ -12,6 +12,7 @@
     "python": "selsiy_farengeyt",
     "javascript": "selsiyFarengeyt"
   },
+  "io": true,
   "timeLimitMs": 2000,
   "tests": [
     {
