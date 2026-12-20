@@ -99,3 +99,12 @@
 .cm-scroller { font-family: var(--font-mono) !important; line-height: 1.65 !important; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* ---------- Yangi yil bezagi (mavsumiy, lib/season.js) ---------- */
+.garland { border-top: 1px solid var(--line-strong); }
+.garland span { animation: twinkle 1.8s ease-in-out infinite; }
+.snow span { position: absolute; top: -10px; border-radius: 999px; background: #8fb4d9; opacity: .55; animation: snowfall linear infinite; }
+.dark .snow span { background: #fff; opacity: .45; }
+@keyframes twinkle { 50% { opacity: .3; } }
+@keyframes snowfall { to { transform: translate3d(24px, 102vh, 0); } }
+@media (prefers-reduced-motion: reduce) { .snow { display: none; } .garland span { animation: none; } }

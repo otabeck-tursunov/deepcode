@@ -1,9 +1,11 @@
 import { useEffect, useRef, useState } from "react";
-import { NavLink, Link, Outlet, useNavigate } from "react-router-dom";
+import { NavLink, Link, Outlet, useNavigate, useLocation } from "react-router-dom";
 import { APP_NAME } from "../config.js";
 import { useAuth } from "../lib/auth.jsx";
 import Icon, { Logo } from "./Icons.jsx";
 import Avatar from "./Avatar.jsx";
+import { Garland, Greeting, Hat, Snow } from "./NewYear.jsx";
+import { newYear } from "../lib/season.js";
 
 // Profil — doim o'ng tomonda: kompyuterda sarlavhaning o'ngida, telefonda pastki menyuning oxirida.
 const MAIN = [["/bugun", "Bugun", "today"], ["/masalalar", "Masalalar", "code"], ["/takrorlash", "Takrorlash", "repeat"], ["/reyting", "Reyting", "trophy"]];
@@ -66,11 +68,16 @@ export default function Layout() {
   // Telefonda pastki menyu 5–6 ta tugma: Admin havolasi profil menyusida
   const mobile = [...MAIN, ...(isTeacher ? [TEACHER] : []), ["/profil", "Profil", "user"]];
   const link = ({ isActive }) => `rounded-lg px-3 py-2 text-sm font-medium transition-colors ${isActive ? "bg-brand-soft text-brand-text" : "text-muted hover:bg-sunken hover:text-ink"}`;
+  const { pathname } = useLocation();
+  const year = newYear();
+  // Kod yozish, dars va quiz paytida qor chalg'itmasin
+  const focus = /^\/(masalalar\/|dars\/|quiz\/|test\/|xona\/|takrorlash|admin)/.test(pathname);
   return (
     <div className="flex min-h-screen flex-col">
+      {year && !focus && <Snow />}
       <header className="sticky top-0 z-20 border-b border-line bg-surface/85 backdrop-blur">
         <div className="mx-auto flex h-14 max-w-6xl items-center gap-2 px-4">
-          <Link to="/" className="flex items-center gap-2 rounded-lg pr-2 text-[17px] font-bold tracking-tight"><Logo />{APP_NAME}</Link>
+          <Link to="/" className="flex items-center gap-2 rounded-lg pr-2 text-[17px] font-bold tracking-tight"><span className="relative"><Logo />{year && <Hat />}</span>{APP_NAME}</Link>
           <nav className="ml-3 hidden gap-1 md:flex" aria-label="Asosiy menyu">{main.map(([to, t]) => <NavLink key={to} to={to} className={link}>{t}</NavLink>)}</nav>
           <div className="ml-auto flex items-center gap-1.5">
             <ThemeButton />
@@ -79,8 +86,9 @@ export default function Layout() {
             )}
           </div>
         </div>
+        {year && <Garland />}
       </header>
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 pb-28 md:pb-10"><Outlet /></main>
+      <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 pb-28 md:pb-10">{year && (pathname === "/" || pathname === "/bugun") && <Greeting year={year} />}<Outlet /></main>
       <nav className={`fixed inset-x-0 bottom-0 z-20 grid ${mobile.length === 6 ? "grid-cols-6" : "grid-cols-5"} border-t border-line bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden`} aria-label="Pastki menyu">
         {mobile.map(([to, t, icon]) => (
           <NavLink key={to} to={to} className={({ isActive }) => `flex min-h-14 flex-col items-center justify-center gap-0.5 text-[11px] font-medium ${isActive ? "text-brand-text" : "text-muted"}`}>
