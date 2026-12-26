@@ -1,0 +1,6 @@
+# Windows`da ham qator oxiri LF: dars fayllarini o`qish va testlar shunga tayanadi
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff2 binary

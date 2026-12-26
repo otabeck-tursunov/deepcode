@@ -53,7 +53,7 @@ Sayt: http://localhost:5173
 Birinchi admin: saytda ro'yxatdan o'ting, `.env` ga `ADMIN_LOGINS=<login>` yozing va serverni qayta ishga tushiring.
 
 ## 5. Tekshiruv
-Testlar uchun baza ishlab turishi kerak:
+Testlar uchun baza ishlab turishi va `npm run migrate` bir marta bajarilgan bo'lishi kerak:
 ```powershell
 $env:DATABASE_URL="postgres://postgres:postgres@localhost:5432/yechim"; npm test
 ```
