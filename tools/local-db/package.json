@@ -1,0 +1,16 @@
+{
+  "name": "deepcode-local-db",
+  "version": "1.0.0",
+  "description": "Mahalliy PostgreSQL (faqat ishlab chiqish uchun)",
+  "scripts": {
+    "start": "node start.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "embedded-postgres": "^19.0.0-beta.20"
+  },
+  "private": true
+}

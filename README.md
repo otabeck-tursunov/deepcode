@@ -2,6 +2,8 @@
 
 Python va JavaScript'ni o'zbek tilida o'rganish tizimi. Texnik topshiriq: [SPEC.md](SPEC.md).
 
+Yangi kompyuterda boshlash: [docs/YANGI-KOMPYUTER.md](docs/YANGI-KOMPYUTER.md).
+
 ## Ishga tushirish (ishlab chiqish)
 
 1. `npm install`
